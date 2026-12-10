@@ -1,1 +1,267 @@
-{"schemaVersion":{"patch":0,"minor":3,"major":0},"variants":[{"traits":[{"interfaceLanguage":"swift"}],"paths":["\/documentation\/maplayr\/coordinateannotationlayer\/elements"]}],"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayer"]]},"kind":"symbol","primaryContentSections":[{"declarations":[{"tokens":[{"text":"@","kind":"attribute"},{"text":"MainActor","kind":"attribute","preciseIdentifier":"s:ScM"},{"text":" ","kind":"text"},{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"elements","kind":"identifier"},{"text":": ","kind":"text"},{"text":"Set","kind":"typeIdentifier","preciseIdentifier":"s:Sh"},{"text":"<","kind":"text"},{"text":"Element","kind":"typeIdentifier"},{"text":"> { ","kind":"text"},{"text":"get","kind":"keyword"},{"text":" ","kind":"text"},{"text":"set","kind":"keyword"},{"text":" }","kind":"text"}],"platforms":["iOS"],"languages":["swift"]}],"kind":"declarations"}],"metadata":{"fragments":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"elements","kind":"identifier"},{"text":": ","kind":"text"},{"preciseIdentifier":"s:Sh","text":"Set","kind":"typeIdentifier"},{"text":"<","kind":"text"},{"text":"Element","kind":"typeIdentifier"},{"text":">","kind":"text"}],"roleHeading":"Instance Property","role":"symbol","symbolKind":"property","externalID":"s:15MapLayrInternal25CoordinateAnnotationLayerC8elementsShyxGvp","title":"elements","modules":[{"name":"MapLayr"}]},"abstract":[{"text":"The complete set of elements.","type":"text"}],"identifier":{"url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayer\/elements","interfaceLanguage":"swift"},"sections":[],"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/CoordinateAnnotationLayer/elements":{"title":"elements","fragments":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"elements","kind":"identifier"},{"text":": ","kind":"text"},{"text":"Set","preciseIdentifier":"s:Sh","kind":"typeIdentifier"},{"text":"<","kind":"text"},{"text":"Element","kind":"typeIdentifier"},{"text":">","kind":"text"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayer\/elements","abstract":[{"type":"text","text":"The complete set of elements."}],"url":"\/documentation\/maplayr\/coordinateannotationlayer\/elements","kind":"symbol","role":"symbol","type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/CoordinateAnnotationLayer":{"abstract":[{"text":"A layer for displaying annotations at single coordinates, where each coordinate is represented by a custom element.","type":"text"}],"kind":"symbol","fragments":[{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"CoordinateAnnotationLayer","kind":"identifier"}],"url":"\/documentation\/maplayr\/coordinateannotationlayer","type":"topic","title":"CoordinateAnnotationLayer","role":"symbol","navigatorTitle":[{"text":"CoordinateAnnotationLayer","kind":"identifier"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayer"},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]}}}
+{
+  "abstract" : [
+    {
+      "text" : "The complete set of elements.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayer"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayer\/elements"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal25CoordinateAnnotationLayerC8elementsShyxGvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "elements"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sh",
+        "text" : "Set"
+      },
+      {
+        "kind" : "text",
+        "text" : "<"
+      },
+      {
+        "kind" : "typeIdentifier",
+        "text" : "Element"
+      },
+      {
+        "kind" : "text",
+        "text" : ">"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "elements"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "elements"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sh",
+              "text" : "Set"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Element"
+            },
+            {
+              "kind" : "text",
+              "text" : "> { "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "get"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "set"
+            },
+            {
+              "kind" : "text",
+              "text" : " }"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/coordinateannotationlayer\/elements"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/CoordinateAnnotationLayer": {
+  "abstract" : [
+    {
+      "text" : "A layer for displaying annotations at single coordinates, where each coordinate is represented by a custom element.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "CoordinateAnnotationLayer"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayer",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "CoordinateAnnotationLayer"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "CoordinateAnnotationLayer",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/coordinateannotationlayer"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/CoordinateAnnotationLayer/elements": {
+  "abstract" : [
+    {
+      "text" : "The complete set of elements.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "elements"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Element"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayer\/elements",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "elements",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/coordinateannotationlayer\/elements"
+}
+}
+}

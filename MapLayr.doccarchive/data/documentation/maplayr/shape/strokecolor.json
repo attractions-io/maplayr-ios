@@ -1,1 +1,222 @@
-{"kind":"symbol","metadata":{"symbolKind":"property","fragments":[{"kind":"keyword","text":"var"},{"kind":"text","text":" "},{"kind":"identifier","text":"strokeColor"},{"kind":"text","text":": "},{"kind":"typeIdentifier","preciseIdentifier":"c:@T@CGColorRef","text":"CGColor"}],"role":"symbol","externalID":"s:15MapLayrInternal5ShapeC11strokeColorSo10CGColorRefavp","title":"strokeColor","modules":[{"name":"MapLayr"}],"roleHeading":"Instance Property"},"identifier":{"interfaceLanguage":"swift","url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Shape\/strokeColor"},"schemaVersion":{"major":0,"patch":0,"minor":3},"primaryContentSections":[{"kind":"declarations","declarations":[{"platforms":["iOS"],"tokens":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"strokeColor","kind":"identifier"},{"text":": ","kind":"text"},{"preciseIdentifier":"c:@T@CGColorRef","text":"CGColor","kind":"typeIdentifier"},{"text":" { ","kind":"text"},{"text":"get","kind":"keyword"},{"text":" ","kind":"text"},{"text":"set","kind":"keyword"},{"text":" }","kind":"text"}],"languages":["swift"]}]}],"abstract":[{"text":"The colour used to stroke the path.","type":"text"}],"variants":[{"paths":["\/documentation\/maplayr\/shape\/strokecolor"],"traits":[{"interfaceLanguage":"swift"}]}],"sections":[],"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Shape"]]},"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/Shape/strokeColor":{"kind":"symbol","role":"symbol","fragments":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"strokeColor","kind":"identifier"},{"text":": ","kind":"text"},{"text":"CGColor","kind":"typeIdentifier","preciseIdentifier":"c:@T@CGColorRef"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Shape\/strokeColor","abstract":[{"type":"text","text":"The colour used to stroke the path."}],"url":"\/documentation\/maplayr\/shape\/strokecolor","type":"topic","title":"strokeColor"},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/Shape":{"kind":"symbol","abstract":[{"text":"An outlined shape which can be drawn directly onto a terrain layer.","type":"text"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Shape","title":"Shape","type":"topic","role":"symbol","navigatorTitle":[{"text":"Shape","kind":"identifier"}],"fragments":[{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"Shape","kind":"identifier"}],"url":"\/documentation\/maplayr\/shape"}}}
+{
+  "abstract" : [
+    {
+      "text" : "The colour used to stroke the path.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Shape"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Shape\/strokeColor"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal5ShapeC11strokeColorSo10CGColorRefavp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "strokeColor"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "c:@T@CGColorRef",
+        "text" : "CGColor"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "strokeColor"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "strokeColor"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "c:@T@CGColorRef",
+              "text" : "CGColor"
+            },
+            {
+              "kind" : "text",
+              "text" : " { "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "get"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "set"
+            },
+            {
+              "kind" : "text",
+              "text" : " }"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/shape\/strokecolor"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Shape": {
+  "abstract" : [
+    {
+      "text" : "An outlined shape which can be drawn directly onto a terrain layer.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Shape"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Shape",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Shape"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Shape",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/shape"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Shape/strokeColor": {
+  "abstract" : [
+    {
+      "text" : "The colour used to stroke the path.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "strokeColor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@T@CGColorRef",
+      "text" : "CGColor"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Shape\/strokeColor",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "strokeColor",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/shape\/strokecolor"
+}
+}
+}

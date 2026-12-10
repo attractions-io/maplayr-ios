@@ -1,1 +1,703 @@
-{"schemaVersion":{"major":0,"minor":3,"patch":0},"abstract":[{"text":"A protocol that defines methods for receiving map view updates and events.","type":"text"}],"sections":[],"topicSections":[{"anchor":"Instance-Methods","title":"Instance Methods","generated":true,"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/buildingDidBecomeFocused(building:in:)","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/buildingDidBecomeUnfocused(building:in:)","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidBeginTransitioningLayers(_:)","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidChangeCameraOrientationProvider(_:orientationProvider:oldProvider:)","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidChangeCameraPositionProvider(_:positionProvider:oldProvider:)","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidEndTransitioningLayers(_:)","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidMove(_:)"]}],"primaryContentSections":[{"kind":"declarations","declarations":[{"tokens":[{"text":"@","kind":"attribute"},{"preciseIdentifier":"s:ScM","text":"MainActor","kind":"attribute"},{"text":" ","kind":"text"},{"text":"protocol","kind":"keyword"},{"text":" ","kind":"text"},{"text":"MapViewDelegate","kind":"identifier"},{"text":" : AnyObject","kind":"text"}],"languages":["swift"],"platforms":["iOS"]}]},{"kind":"content","content":[{"level":2,"type":"heading","text":"Overview","anchor":"overview"},{"inlineContent":[{"text":"The map view delegate is notified when significant changes occur in the map view, such as camera movements, building focus changes, and layer transitions.","type":"text"}],"type":"paragraph"}]}],"identifier":{"url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate","interfaceLanguage":"swift"},"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr"]]},"metadata":{"title":"MapViewDelegate","modules":[{"name":"MapLayr"}],"role":"symbol","fragments":[{"text":"protocol","kind":"keyword"},{"text":" ","kind":"text"},{"text":"MapViewDelegate","kind":"identifier"}],"navigatorTitle":[{"text":"MapViewDelegate","kind":"identifier"}],"externalID":"s:15MapLayrInternal0A12ViewDelegateP","roleHeading":"Protocol","symbolKind":"protocol"},"seeAlsoSections":[{"anchor":"Essential-Types","title":"Essential Types","generated":true,"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView"]}],"variants":[{"traits":[{"interfaceLanguage":"swift"}],"paths":["\/documentation\/maplayr\/mapviewdelegate"]}],"kind":"symbol","references":{"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate":{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate","type":"topic","abstract":[{"text":"A protocol that defines methods for receiving map view updates and events.","type":"text"}],"role":"symbol","title":"MapViewDelegate","fragments":[{"text":"protocol","kind":"keyword"},{"text":" ","kind":"text"},{"text":"MapViewDelegate","kind":"identifier"}],"navigatorTitle":[{"text":"MapViewDelegate","kind":"identifier"}],"url":"\/documentation\/maplayr\/mapviewdelegate","kind":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate/buildingDidBecomeUnfocused(building:in:)":{"defaultImplementations":1,"kind":"symbol","abstract":[{"text":"Tells the delegate that the camera has left the given building’s area of influence.","type":"text"}],"role":"symbol","fragments":[{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"buildingDidBecomeUnfocused","kind":"identifier"},{"text":"(","kind":"text"},{"text":"building","kind":"externalParam"},{"text":": ","kind":"text"},{"text":"Building","preciseIdentifier":"s:15MapLayrInternal8BuildingC","kind":"typeIdentifier"},{"text":", ","kind":"text"},{"text":"in","kind":"externalParam"},{"text":": ","kind":"text"},{"text":"MapView","preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView","kind":"typeIdentifier"},{"text":")","kind":"text"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/buildingDidBecomeUnfocused(building:in:)","title":"buildingDidBecomeUnfocused(building:in:)","type":"topic","required":true,"url":"\/documentation\/maplayr\/mapviewdelegate\/buildingdidbecomeunfocused(building:in:)"},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate/mapViewDidBeginTransitioningLayers(_:)":{"required":true,"url":"\/documentation\/maplayr\/mapviewdelegate\/mapviewdidbegintransitioninglayers(_:)","type":"topic","defaultImplementations":1,"fragments":[{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"mapViewDidBeginTransitioningLayers","kind":"identifier"},{"text":"(","kind":"text"},{"preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView","text":"MapView","kind":"typeIdentifier"},{"text":")","kind":"text"}],"kind":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidBeginTransitioningLayers(_:)","abstract":[{"type":"text","text":"Tells the delegate that the layer transitioning animation has begun."}],"role":"symbol","title":"mapViewDidBeginTransitioningLayers(_:)"},"doc://com.applayr.MapLayr/documentation/MapLayr/MapView":{"fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"MapView"}],"type":"topic","role":"symbol","abstract":[{"type":"text","text":"A view which displays interactive map content."}],"title":"MapView","url":"\/documentation\/maplayr\/mapview","navigatorTitle":[{"kind":"identifier","text":"MapView"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView","kind":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate/mapViewDidChangeCameraOrientationProvider(_:orientationProvider:oldProvider:)":{"fragments":[{"kind":"keyword","text":"func"},{"kind":"text","text":" "},{"kind":"identifier","text":"mapViewDidChangeCameraOrientationProvider"},{"kind":"text","text":"("},{"kind":"typeIdentifier","preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView","text":"MapView"},{"kind":"text","text":", "},{"kind":"externalParam","text":"orientationProvider"},{"kind":"text","text":": (any "},{"kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal25CameraOrientationProviderP","text":"CameraOrientationProvider"},{"kind":"text","text":")?, "},{"kind":"externalParam","text":"oldProvider"},{"kind":"text","text":": (any "},{"kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal25CameraOrientationProviderP","text":"CameraOrientationProvider"},{"kind":"text","text":")?)"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidChangeCameraOrientationProvider(_:orientationProvider:oldProvider:)","required":true,"role":"symbol","abstract":[{"text":"Tells the delegate that the camera position provider changed.","type":"text"}],"type":"topic","url":"\/documentation\/maplayr\/mapviewdelegate\/mapviewdidchangecameraorientationprovider(_:orientationprovider:oldprovider:)","title":"mapViewDidChangeCameraOrientationProvider(_:orientationProvider:oldProvider:)","kind":"symbol","defaultImplementations":1},"doc://com.applayr.MapLayr/documentation/MapLayr/Map":{"kind":"symbol","fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"Map"}],"navigatorTitle":[{"kind":"identifier","text":"Map"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map","role":"symbol","abstract":[{"text":"An updatable map.","type":"text"}],"url":"\/documentation\/maplayr\/map","title":"Map","type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate/mapViewDidChangeCameraPositionProvider(_:positionProvider:oldProvider:)":{"fragments":[{"kind":"keyword","text":"func"},{"kind":"text","text":" "},{"kind":"identifier","text":"mapViewDidChangeCameraPositionProvider"},{"kind":"text","text":"("},{"kind":"typeIdentifier","text":"MapView","preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView"},{"kind":"text","text":", "},{"kind":"externalParam","text":"positionProvider"},{"kind":"text","text":": (any "},{"kind":"typeIdentifier","text":"CameraPositionProvider","preciseIdentifier":"s:15MapLayrInternal22CameraPositionProviderP"},{"kind":"text","text":")?, "},{"kind":"externalParam","text":"oldProvider"},{"kind":"text","text":": (any "},{"kind":"typeIdentifier","text":"CameraPositionProvider","preciseIdentifier":"s:15MapLayrInternal22CameraPositionProviderP"},{"kind":"text","text":")?)"}],"url":"\/documentation\/maplayr\/mapviewdelegate\/mapviewdidchangecamerapositionprovider(_:positionprovider:oldprovider:)","title":"mapViewDidChangeCameraPositionProvider(_:positionProvider:oldProvider:)","type":"topic","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidChangeCameraPositionProvider(_:positionProvider:oldProvider:)","required":true,"role":"symbol","kind":"symbol","abstract":[{"text":"Tells the delegate that the camera position provider changed.","type":"text"}],"defaultImplementations":1},"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate/mapViewDidEndTransitioningLayers(_:)":{"title":"mapViewDidEndTransitioningLayers(_:)","fragments":[{"kind":"keyword","text":"func"},{"kind":"text","text":" "},{"kind":"identifier","text":"mapViewDidEndTransitioningLayers"},{"kind":"text","text":"("},{"preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView","kind":"typeIdentifier","text":"MapView"},{"kind":"text","text":")"}],"defaultImplementations":1,"required":true,"abstract":[{"type":"text","text":"Tells the delegate that the layer transitioning animation has ended."}],"type":"topic","url":"\/documentation\/maplayr\/mapviewdelegate\/mapviewdidendtransitioninglayers(_:)","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidEndTransitioningLayers(_:)","kind":"symbol","role":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate/buildingDidBecomeFocused(building:in:)":{"abstract":[{"type":"text","text":"Tells the delegate that the camera has moved into the given building’s area of influence."}],"type":"topic","title":"buildingDidBecomeFocused(building:in:)","fragments":[{"kind":"keyword","text":"func"},{"kind":"text","text":" "},{"kind":"identifier","text":"buildingDidBecomeFocused"},{"kind":"text","text":"("},{"kind":"externalParam","text":"building"},{"kind":"text","text":": "},{"kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal8BuildingC","text":"Building"},{"kind":"text","text":", "},{"kind":"externalParam","text":"in"},{"kind":"text","text":": "},{"kind":"typeIdentifier","preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView","text":"MapView"},{"kind":"text","text":")"}],"url":"\/documentation\/maplayr\/mapviewdelegate\/buildingdidbecomefocused(building:in:)","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/buildingDidBecomeFocused(building:in:)","kind":"symbol","required":true,"role":"symbol","defaultImplementations":1},"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate/mapViewDidMove(_:)":{"defaultImplementations":1,"role":"symbol","title":"mapViewDidMove(_:)","abstract":[{"type":"text","text":"Tells the delegate that the map view panned, rotated or zoomed."}],"url":"\/documentation\/maplayr\/mapviewdelegate\/mapviewdidmove(_:)","fragments":[{"kind":"keyword","text":"func"},{"kind":"text","text":" "},{"kind":"identifier","text":"mapViewDidMove"},{"kind":"text","text":"("},{"kind":"typeIdentifier","text":"MapView","preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView"},{"kind":"text","text":")"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidMove(_:)","type":"topic","kind":"symbol","required":true}}}
+{
+  "abstract" : [
+    {
+      "text" : "A protocol that defines methods for receiving map view updates and events.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal0A12ViewDelegateP",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "protocol"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "MapViewDelegate"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "MapViewDelegate"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Protocol",
+    "symbolKind" : "protocol",
+    "title" : "MapViewDelegate"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "protocol"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "MapViewDelegate"
+            },
+            {
+              "kind" : "text",
+              "text" : " : AnyObject"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "The map view delegate is notified when significant changes occur in the map view, such as camera movements, building focus changes, and layer transitions.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Essential-Types",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView"
+      ],
+      "title" : "Essential Types"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/buildingDidBecomeFocused(building:in:)",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/buildingDidBecomeUnfocused(building:in:)",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidBeginTransitioningLayers(_:)",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidChangeCameraOrientationProvider(_:orientationProvider:oldProvider:)",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidChangeCameraPositionProvider(_:positionProvider:oldProvider:)",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidEndTransitioningLayers(_:)",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidMove(_:)"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/mapviewdelegate"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Map": {
+  "abstract" : [
+    {
+      "text" : "An updatable map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Map"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Map"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Map",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/map"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapView": {
+  "abstract" : [
+    {
+      "text" : "A view which displays interactive map content.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MapView"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MapView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapView",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapview"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate": {
+  "abstract" : [
+    {
+      "text" : "A protocol that defines methods for receiving map view updates and events.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MapViewDelegate"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MapViewDelegate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapViewDelegate",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapviewdelegate"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate/buildingDidBecomeFocused(building:in:)": {
+  "abstract" : [
+    {
+      "text" : "Tells the delegate that the camera has moved into the given building’s area of influence.",
+      "type" : "text"
+    }
+  ],
+  "defaultImplementations" : 1,
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "buildingDidBecomeFocused"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "building"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal8BuildingC",
+      "text" : "Building"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+      "text" : "MapView"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/buildingDidBecomeFocused(building:in:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "buildingDidBecomeFocused(building:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapviewdelegate\/buildingdidbecomefocused(building:in:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate/buildingDidBecomeUnfocused(building:in:)": {
+  "abstract" : [
+    {
+      "text" : "Tells the delegate that the camera has left the given building’s area of influence.",
+      "type" : "text"
+    }
+  ],
+  "defaultImplementations" : 1,
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "buildingDidBecomeUnfocused"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "building"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal8BuildingC",
+      "text" : "Building"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+      "text" : "MapView"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/buildingDidBecomeUnfocused(building:in:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "buildingDidBecomeUnfocused(building:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapviewdelegate\/buildingdidbecomeunfocused(building:in:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate/mapViewDidBeginTransitioningLayers(_:)": {
+  "abstract" : [
+    {
+      "text" : "Tells the delegate that the layer transitioning animation has begun.",
+      "type" : "text"
+    }
+  ],
+  "defaultImplementations" : 1,
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "mapViewDidBeginTransitioningLayers"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+      "text" : "MapView"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidBeginTransitioningLayers(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "mapViewDidBeginTransitioningLayers(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapviewdelegate\/mapviewdidbegintransitioninglayers(_:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate/mapViewDidChangeCameraOrientationProvider(_:orientationProvider:oldProvider:)": {
+  "abstract" : [
+    {
+      "text" : "Tells the delegate that the camera position provider changed.",
+      "type" : "text"
+    }
+  ],
+  "defaultImplementations" : 1,
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "mapViewDidChangeCameraOrientationProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+      "text" : "MapView"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "orientationProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal25CameraOrientationProviderP",
+      "text" : "CameraOrientationProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "oldProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal25CameraOrientationProviderP",
+      "text" : "CameraOrientationProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?)"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidChangeCameraOrientationProvider(_:orientationProvider:oldProvider:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "mapViewDidChangeCameraOrientationProvider(_:orientationProvider:oldProvider:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapviewdelegate\/mapviewdidchangecameraorientationprovider(_:orientationprovider:oldprovider:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate/mapViewDidChangeCameraPositionProvider(_:positionProvider:oldProvider:)": {
+  "abstract" : [
+    {
+      "text" : "Tells the delegate that the camera position provider changed.",
+      "type" : "text"
+    }
+  ],
+  "defaultImplementations" : 1,
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "mapViewDidChangeCameraPositionProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+      "text" : "MapView"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "positionProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal22CameraPositionProviderP",
+      "text" : "CameraPositionProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "oldProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal22CameraPositionProviderP",
+      "text" : "CameraPositionProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?)"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidChangeCameraPositionProvider(_:positionProvider:oldProvider:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "mapViewDidChangeCameraPositionProvider(_:positionProvider:oldProvider:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapviewdelegate\/mapviewdidchangecamerapositionprovider(_:positionprovider:oldprovider:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate/mapViewDidEndTransitioningLayers(_:)": {
+  "abstract" : [
+    {
+      "text" : "Tells the delegate that the layer transitioning animation has ended.",
+      "type" : "text"
+    }
+  ],
+  "defaultImplementations" : 1,
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "mapViewDidEndTransitioningLayers"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+      "text" : "MapView"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidEndTransitioningLayers(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "mapViewDidEndTransitioningLayers(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapviewdelegate\/mapviewdidendtransitioninglayers(_:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapViewDelegate/mapViewDidMove(_:)": {
+  "abstract" : [
+    {
+      "text" : "Tells the delegate that the map view panned, rotated or zoomed.",
+      "type" : "text"
+    }
+  ],
+  "defaultImplementations" : 1,
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "mapViewDidMove"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+      "text" : "MapView"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapViewDelegate\/mapViewDidMove(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "mapViewDidMove(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapviewdelegate\/mapviewdidmove(_:)"
+}
+}
+}

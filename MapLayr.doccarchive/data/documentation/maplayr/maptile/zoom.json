@@ -1,1 +1,202 @@
-{"sections":[],"kind":"symbol","identifier":{"interfaceLanguage":"swift","url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapTile\/zoom"},"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapTile"]]},"variants":[{"traits":[{"interfaceLanguage":"swift"}],"paths":["\/documentation\/maplayr\/maptile\/zoom"]}],"metadata":{"role":"symbol","modules":[{"name":"MapLayr"}],"roleHeading":"Instance Property","fragments":[{"kind":"keyword","text":"let"},{"kind":"text","text":" "},{"kind":"identifier","text":"zoom"},{"kind":"text","text":": "},{"preciseIdentifier":"s:Si","kind":"typeIdentifier","text":"Int"}],"title":"zoom","symbolKind":"property","externalID":"s:11MapGeometry0A4TileV4zoomSivp"},"abstract":[{"type":"text","text":"How far in the tile is zoomed."}],"primaryContentSections":[{"kind":"declarations","declarations":[{"tokens":[{"kind":"keyword","text":"let"},{"kind":"text","text":" "},{"kind":"identifier","text":"zoom"},{"kind":"text","text":": "},{"kind":"typeIdentifier","text":"Int","preciseIdentifier":"s:Si"}],"languages":["swift"],"platforms":["iOS"]}]}],"schemaVersion":{"minor":3,"patch":0,"major":0},"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/MapTile":{"fragments":[{"text":"struct","kind":"keyword"},{"text":" ","kind":"text"},{"text":"MapTile","kind":"identifier"}],"role":"symbol","url":"\/documentation\/maplayr\/maptile","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapTile","kind":"symbol","type":"topic","navigatorTitle":[{"text":"MapTile","kind":"identifier"}],"title":"MapTile","abstract":[{"type":"text","text":"Represents the index of a square tile on a map."}]},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/MapTile/zoom":{"fragments":[{"kind":"keyword","text":"let"},{"kind":"text","text":" "},{"kind":"identifier","text":"zoom"},{"kind":"text","text":": "},{"kind":"typeIdentifier","preciseIdentifier":"s:Si","text":"Int"}],"abstract":[{"type":"text","text":"How far in the tile is zoomed."}],"url":"\/documentation\/maplayr\/maptile\/zoom","title":"zoom","kind":"symbol","role":"symbol","type":"topic","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapTile\/zoom"}}}
+{
+  "abstract" : [
+    {
+      "text" : "How far in the tile is zoomed.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapTile"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapTile\/zoom"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:11MapGeometry0A4TileV4zoomSivp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "zoom"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Si",
+        "text" : "Int"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "zoom"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "zoom"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Si",
+              "text" : "Int"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/maptile\/zoom"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapTile": {
+  "abstract" : [
+    {
+      "text" : "Represents the index of a square tile on a map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MapTile"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapTile",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MapTile"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapTile",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/maptile"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapTile/zoom": {
+  "abstract" : [
+    {
+      "text" : "How far in the tile is zoomed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "zoom"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapTile\/zoom",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "zoom",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/maptile\/zoom"
+}
+}
+}

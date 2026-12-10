@@ -1,1 +1,319 @@
-{"schemaVersion":{"minor":3,"patch":0,"major":0},"abstract":[{"text":"The management delegate, which can be used to customise the behaviour of loading managed maps.","type":"text"}],"variants":[{"traits":[{"interfaceLanguage":"swift"}],"paths":["\/documentation\/maplayr\/map\/managementdelegate-swift.type.property"]}],"identifier":{"interfaceLanguage":"swift","url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/managementDelegate-swift.type.property"},"metadata":{"symbolKind":"property","modules":[{"name":"MapLayr"}],"fragments":[{"text":"static","kind":"keyword"},{"text":" ","kind":"text"},{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"managementDelegate","kind":"identifier"},{"text":": (any ","kind":"text"},{"text":"Map","preciseIdentifier":"s:15MapLayrInternal0A0C","kind":"typeIdentifier"},{"text":".","kind":"text"},{"text":"ManagementDelegate","preciseIdentifier":"s:15MapLayrInternal0A0C18ManagementDelegateP","kind":"typeIdentifier"},{"text":")?","kind":"text"}],"role":"symbol","externalID":"s:15MapLayrInternal0A0C18managementDelegateAC010ManagementE0_pSgvpZ","roleHeading":"Type Property","title":"managementDelegate"},"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map"]]},"sections":[],"primaryContentSections":[{"declarations":[{"tokens":[{"text":"@","kind":"attribute"},{"preciseIdentifier":"s:ScM","text":"MainActor","kind":"attribute"},{"text":" ","kind":"text"},{"text":"weak","kind":"keyword"},{"text":" ","kind":"text"},{"text":"static","kind":"keyword"},{"text":" ","kind":"text"},{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"managementDelegate","kind":"identifier"},{"text":": (any ","kind":"text"},{"preciseIdentifier":"s:15MapLayrInternal0A0C","kind":"typeIdentifier","text":"Map","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map"},{"kind":"text","text":"."},{"preciseIdentifier":"s:15MapLayrInternal0A0C18ManagementDelegateP","kind":"typeIdentifier","text":"ManagementDelegate","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol"},{"kind":"text","text":")?"}],"platforms":["iOS"],"languages":["swift"]}],"kind":"declarations"}],"kind":"symbol","references":{"doc://com.applayr.MapLayr/documentation/MapLayr/Map":{"kind":"symbol","fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"Map"}],"navigatorTitle":[{"kind":"identifier","text":"Map"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map","role":"symbol","abstract":[{"text":"An updatable map.","type":"text"}],"url":"\/documentation\/maplayr\/map","title":"Map","type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/Map/ManagementDelegate-swift.protocol":{"title":"Map.ManagementDelegate","role":"symbol","abstract":[],"navigatorTitle":[{"text":"ManagementDelegate","kind":"identifier"}],"kind":"symbol","fragments":[{"text":"protocol","kind":"keyword"},{"text":" ","kind":"text"},{"text":"ManagementDelegate","kind":"identifier"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol","url":"\/documentation\/maplayr\/map\/managementdelegate-swift.protocol","type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/Map/managementDelegate-swift.type.property":{"url":"\/documentation\/maplayr\/map\/managementdelegate-swift.type.property","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/managementDelegate-swift.type.property","type":"topic","kind":"symbol","title":"managementDelegate","role":"symbol","abstract":[{"text":"The management delegate, which can be used to customise the behaviour of loading managed maps.","type":"text"}],"fragments":[{"text":"static","kind":"keyword"},{"text":" ","kind":"text"},{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"managementDelegate","kind":"identifier"},{"text":": (any ","kind":"text"},{"text":"Map","kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal0A0C"},{"text":".","kind":"text"},{"text":"ManagementDelegate","kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal0A0C18ManagementDelegateP"},{"text":")?","kind":"text"}]},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]}}}
+{
+  "abstract" : [
+    {
+      "text" : "The management delegate, which can be used to customise the behaviour of loading managed maps.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/managementDelegate-swift.type.property"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal0A0C18managementDelegateAC010ManagementE0_pSgvpZ",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "static"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "managementDelegate"
+      },
+      {
+        "kind" : "text",
+        "text" : ": (any "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15MapLayrInternal0A0C",
+        "text" : "Map"
+      },
+      {
+        "kind" : "text",
+        "text" : "."
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15MapLayrInternal0A0C18ManagementDelegateP",
+        "text" : "ManagementDelegate"
+      },
+      {
+        "kind" : "text",
+        "text" : ")?"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Type Property",
+    "symbolKind" : "property",
+    "title" : "managementDelegate"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "weak"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "static"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "managementDelegate"
+            },
+            {
+              "kind" : "text",
+              "text" : ": (any "
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15MapLayrInternal0A0C",
+              "text" : "Map"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15MapLayrInternal0A0C18ManagementDelegateP",
+              "text" : "ManagementDelegate"
+            },
+            {
+              "kind" : "text",
+              "text" : ")?"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/map\/managementdelegate-swift.type.property"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Map": {
+  "abstract" : [
+    {
+      "text" : "An updatable map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Map"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Map"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Map",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/map"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Map/ManagementDelegate-swift.protocol": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ManagementDelegate"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ManagementDelegate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Map.ManagementDelegate",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/map\/managementdelegate-swift.protocol"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Map/managementDelegate-swift.type.property": {
+  "abstract" : [
+    {
+      "text" : "The management delegate, which can be used to customise the behaviour of loading managed maps.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "managementDelegate"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal0A0C",
+      "text" : "Map"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal0A0C18ManagementDelegateP",
+      "text" : "ManagementDelegate"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/managementDelegate-swift.type.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "managementDelegate",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/map\/managementdelegate-swift.type.property"
+}
+}
+}

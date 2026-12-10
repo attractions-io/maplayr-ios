@@ -1,1 +1,237 @@
-{"schemaVersion":{"major":0,"patch":0,"minor":3},"metadata":{"roleHeading":"Instance Property","symbolKind":"property","fragments":[{"kind":"keyword","text":"let"},{"kind":"text","text":" "},{"kind":"identifier","text":"path"},{"kind":"text","text":": "},{"kind":"typeIdentifier","text":"Path","preciseIdentifier":"s:15MapLayrInternal4PathV"}],"title":"path","externalID":"s:15MapLayrInternal5RouteV4pathAA4PathVvp","role":"symbol","modules":[{"name":"MapLayr"}]},"variants":[{"traits":[{"interfaceLanguage":"swift"}],"paths":["\/documentation\/maplayr\/route\/path"]}],"sections":[],"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route"]]},"identifier":{"url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route\/path","interfaceLanguage":"swift"},"primaryContentSections":[{"kind":"declarations","declarations":[{"languages":["swift"],"tokens":[{"kind":"keyword","text":"let"},{"kind":"text","text":" "},{"kind":"identifier","text":"path"},{"kind":"text","text":": "},{"kind":"typeIdentifier","text":"Path","preciseIdentifier":"s:15MapLayrInternal4PathV","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Path"}],"platforms":["iOS"]}]}],"abstract":[{"type":"text","text":"The route’s path, which can be added to a shape to display it inside a map view."}],"kind":"symbol","references":{"doc://com.applayr.MapLayr/documentation/MapLayr/Path":{"abstract":[{"type":"text","text":"A geometric path composed of one or more connected subpaths that can be drawn on the map."}],"navigatorTitle":[{"text":"Path","kind":"identifier"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Path","title":"Path","type":"topic","url":"\/documentation\/maplayr\/path","role":"symbol","fragments":[{"text":"struct","kind":"keyword"},{"text":" ","kind":"text"},{"text":"Path","kind":"identifier"}],"kind":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/Route/path":{"fragments":[{"text":"let","kind":"keyword"},{"text":" ","kind":"text"},{"text":"path","kind":"identifier"},{"text":": ","kind":"text"},{"text":"Path","kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal4PathV"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route\/path","role":"symbol","abstract":[{"type":"text","text":"The route’s path, which can be added to a shape to display it inside a map view."}],"kind":"symbol","title":"path","url":"\/documentation\/maplayr\/route\/path","type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/Route":{"navigatorTitle":[{"text":"Route","kind":"identifier"}],"fragments":[{"text":"struct","kind":"keyword"},{"text":" ","kind":"text"},{"text":"Route","kind":"identifier"}],"url":"\/documentation\/maplayr\/route","title":"Route","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route","role":"symbol","kind":"symbol","type":"topic","abstract":[{"type":"text","text":"A route on the map, typically as returned by the shortest path network."}]}}}
+{
+  "abstract" : [
+    {
+      "text" : "The route’s path, which can be added to a shape to display it inside a map view.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route\/path"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal5RouteV4pathAA4PathVvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "path"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15MapLayrInternal4PathV",
+        "text" : "Path"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "path"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "path"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Path",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15MapLayrInternal4PathV",
+              "text" : "Path"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/route\/path"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Path": {
+  "abstract" : [
+    {
+      "text" : "A geometric path composed of one or more connected subpaths that can be drawn on the map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Path"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Path",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Path"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Path",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/path"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Route": {
+  "abstract" : [
+    {
+      "text" : "A route on the map, typically as returned by the shortest path network.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Route"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Route"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Route",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/route"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Route/path": {
+  "abstract" : [
+    {
+      "text" : "The route’s path, which can be added to a shape to display it inside a map view.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "path"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal4PathV",
+      "text" : "Path"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route\/path",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "path",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/route\/path"
+}
+}
+}

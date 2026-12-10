@@ -1,1 +1,306 @@
-{"identifier":{"interfaceLanguage":"swift","url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/lightsModeOverride"},"kind":"symbol","sections":[],"schemaVersion":{"major":0,"patch":0,"minor":3},"metadata":{"roleHeading":"Instance Property","modules":[{"name":"MapLayr"}],"fragments":[{"kind":"keyword","text":"var"},{"kind":"text","text":" "},{"kind":"identifier","text":"lightsModeOverride"},{"kind":"text","text":": "},{"kind":"typeIdentifier","preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView","text":"MapView"},{"kind":"text","text":"."},{"kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal0A4ViewC10LightsModeO","text":"LightsMode"},{"kind":"text","text":"?"}],"role":"symbol","title":"lightsModeOverride","externalID":"s:15MapLayrInternal0A4ViewC18lightsModeOverrideAC06LightsF0OSgvp","symbolKind":"property"},"abstract":[{"type":"text","text":"Override the lighting effects mode from the map."}],"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView"]]},"primaryContentSections":[{"declarations":[{"languages":["swift"],"tokens":[{"text":"@","kind":"attribute"},{"text":"MainActor","preciseIdentifier":"s:ScM","kind":"attribute"},{"text":" ","kind":"text"},{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"lightsModeOverride","kind":"identifier"},{"text":": ","kind":"text"},{"text":"MapView","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView","preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView","kind":"typeIdentifier"},{"text":".","kind":"text"},{"text":"LightsMode","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/LightsMode-swift.enum","preciseIdentifier":"s:15MapLayrInternal0A4ViewC10LightsModeO","kind":"typeIdentifier"},{"text":"? { ","kind":"text"},{"text":"get","kind":"keyword"},{"text":" ","kind":"text"},{"text":"set","kind":"keyword"},{"text":" }","kind":"text"}],"platforms":["iOS"]}],"kind":"declarations"}],"variants":[{"traits":[{"interfaceLanguage":"swift"}],"paths":["\/documentation\/maplayr\/mapview\/lightsmodeoverride"]}],"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/MapView/lightsModeOverride":{"role":"symbol","abstract":[{"type":"text","text":"Override the lighting effects mode from the map."}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/lightsModeOverride","kind":"symbol","type":"topic","title":"lightsModeOverride","fragments":[{"text":"var","kind":"keyword"},{"kind":"text","text":" "},{"kind":"identifier","text":"lightsModeOverride"},{"kind":"text","text":": "},{"kind":"typeIdentifier","preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView","text":"MapView"},{"kind":"text","text":"."},{"kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal0A4ViewC10LightsModeO","text":"LightsMode"},{"kind":"text","text":"?"}],"url":"\/documentation\/maplayr\/mapview\/lightsmodeoverride"},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/MapView/LightsMode-swift.enum":{"navigatorTitle":[{"text":"LightsMode","kind":"identifier"}],"url":"\/documentation\/maplayr\/mapview\/lightsmode-swift.enum","abstract":[{"text":"The possible mode of the lighting effects.","type":"text"}],"role":"symbol","type":"topic","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/LightsMode-swift.enum","kind":"symbol","title":"MapView.LightsMode","fragments":[{"text":"enum","kind":"keyword"},{"text":" ","kind":"text"},{"text":"LightsMode","kind":"identifier"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/MapView":{"fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"MapView"}],"type":"topic","role":"symbol","abstract":[{"type":"text","text":"A view which displays interactive map content."}],"title":"MapView","url":"\/documentation\/maplayr\/mapview","navigatorTitle":[{"kind":"identifier","text":"MapView"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView","kind":"symbol"}}}
+{
+  "abstract" : [
+    {
+      "text" : "Override the lighting effects mode from the map.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/lightsModeOverride"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal0A4ViewC18lightsModeOverrideAC06LightsF0OSgvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "lightsModeOverride"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+        "text" : "MapView"
+      },
+      {
+        "kind" : "text",
+        "text" : "."
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15MapLayrInternal0A4ViewC10LightsModeO",
+        "text" : "LightsMode"
+      },
+      {
+        "kind" : "text",
+        "text" : "?"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "lightsModeOverride"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "lightsModeOverride"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+              "text" : "MapView"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/LightsMode-swift.enum",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15MapLayrInternal0A4ViewC10LightsModeO",
+              "text" : "LightsMode"
+            },
+            {
+              "kind" : "text",
+              "text" : "? { "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "get"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "set"
+            },
+            {
+              "kind" : "text",
+              "text" : " }"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/mapview\/lightsmodeoverride"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapView": {
+  "abstract" : [
+    {
+      "text" : "A view which displays interactive map content.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MapView"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MapView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapView",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapview"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapView/LightsMode-swift.enum": {
+  "abstract" : [
+    {
+      "text" : "The possible mode of the lighting effects.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "LightsMode"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/LightsMode-swift.enum",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "LightsMode"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapView.LightsMode",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapview\/lightsmode-swift.enum"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapView/lightsModeOverride": {
+  "abstract" : [
+    {
+      "text" : "Override the lighting effects mode from the map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "lightsModeOverride"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+      "text" : "MapView"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal0A4ViewC10LightsModeO",
+      "text" : "LightsMode"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/lightsModeOverride",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "lightsModeOverride",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapview\/lightsmodeoverride"
+}
+}
+}

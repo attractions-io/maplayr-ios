@@ -1,1 +1,293 @@
-{"sections":[],"kind":"symbol","schemaVersion":{"major":0,"patch":0,"minor":3},"identifier":{"interfaceLanguage":"swift","url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError"},"abstract":[{"text":"Errors that can occur when decoding a map region from data.","type":"text"}],"topicSections":[{"anchor":"Enumeration-Cases","title":"Enumeration Cases","identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError\/unknownType"],"generated":true},{"anchor":"Default-Implementations","title":"Default Implementations","identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError\/Equatable-Implementations","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError\/Error-Implementations"],"generated":true}],"variants":[{"traits":[{"interfaceLanguage":"swift"}],"paths":["\/documentation\/maplayr\/mapregion\/decodeerror"]}],"metadata":{"externalID":"s:15MapLayrInternal0A6RegionO11DecodeErrorO","roleHeading":"Enumeration","symbolKind":"enum","extendedModule":"MapLayrInternal","modules":[{"name":"MapLayr","relatedModules":["MapLayrInternal"]}],"navigatorTitle":[{"text":"DecodeError","kind":"identifier"}],"fragments":[{"text":"enum","kind":"keyword"},{"text":" ","kind":"text"},{"text":"DecodeError","kind":"identifier"}],"title":"MapRegion.DecodeError","role":"symbol"},"relationshipsSections":[{"type":"conformsTo","title":"Conforms To","identifiers":["doc:\/\/com.applayr.MapLayr\/SQ","doc:\/\/com.applayr.MapLayr\/s5ErrorP","doc:\/\/com.applayr.MapLayr\/SH","doc:\/\/com.applayr.MapLayr\/s8SendableP"],"kind":"relationships"}],"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion"]]},"primaryContentSections":[{"declarations":[{"tokens":[{"text":"enum","kind":"keyword"},{"text":" ","kind":"text"},{"text":"DecodeError","kind":"identifier"}],"platforms":["iOS"],"languages":["swift"]}],"kind":"declarations"}],"references":{"doc://com.applayr.MapLayr/s5ErrorP":{"identifier":"doc:\/\/com.applayr.MapLayr\/s5ErrorP","title":"Swift.Error","type":"unresolvable"},"doc://com.applayr.MapLayr/s8SendableP":{"identifier":"doc:\/\/com.applayr.MapLayr\/s8SendableP","title":"Swift.Sendable","type":"unresolvable"},"doc://com.applayr.MapLayr/documentation/MapLayr/MapRegion/DecodeError":{"title":"MapRegion.DecodeError","url":"\/documentation\/maplayr\/mapregion\/decodeerror","type":"topic","abstract":[{"text":"Errors that can occur when decoding a map region from data.","type":"text"}],"kind":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError","role":"symbol","fragments":[{"text":"enum","kind":"keyword"},{"text":" ","kind":"text"},{"text":"DecodeError","kind":"identifier"}],"navigatorTitle":[{"text":"DecodeError","kind":"identifier"}]},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/MapRegion/DecodeError/Equatable-Implementations":{"role":"collectionGroup","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError\/Equatable-Implementations","type":"topic","abstract":[],"url":"\/documentation\/maplayr\/mapregion\/decodeerror\/equatable-implementations","kind":"article","title":"Equatable Implementations"},"doc://com.applayr.MapLayr/documentation/MapLayr/MapRegion/DecodeError/Error-Implementations":{"role":"collectionGroup","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError\/Error-Implementations","type":"topic","abstract":[],"url":"\/documentation\/maplayr\/mapregion\/decodeerror\/error-implementations","kind":"article","title":"Error Implementations"},"doc://com.applayr.MapLayr/documentation/MapLayr/MapRegion/DecodeError/unknownType":{"role":"symbol","title":"MapRegion.DecodeError.unknownType","url":"\/documentation\/maplayr\/mapregion\/decodeerror\/unknowntype","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError\/unknownType","abstract":[{"text":"The region type specified in the data is not recognized.","type":"text"}],"kind":"symbol","type":"topic","fragments":[{"text":"case","kind":"keyword"},{"text":" ","kind":"text"},{"text":"unknownType","kind":"identifier"}]},"doc://com.applayr.MapLayr/SQ":{"identifier":"doc:\/\/com.applayr.MapLayr\/SQ","title":"Swift.Equatable","type":"unresolvable"},"doc://com.applayr.MapLayr/SH":{"identifier":"doc:\/\/com.applayr.MapLayr\/SH","title":"Swift.Hashable","type":"unresolvable"},"doc://com.applayr.MapLayr/documentation/MapLayr/MapRegion":{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion","navigatorTitle":[{"text":"MapRegion","kind":"identifier"}],"title":"MapRegion","url":"\/documentation\/maplayr\/mapregion","fragments":[{"text":"enum","kind":"keyword"},{"text":" ","kind":"text"},{"text":"MapRegion","kind":"identifier"}],"role":"symbol","kind":"symbol","abstract":[{"type":"text","text":"A geometric region on a map that can be used for spatial queries and hit testing."}],"type":"topic"}}}
+{
+  "abstract" : [
+    {
+      "text" : "Errors that can occur when decoding a map region from data.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "extendedModule" : "MapLayrInternal",
+    "externalID" : "s:15MapLayrInternal0A6RegionO11DecodeErrorO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DecodeError"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr",
+        "relatedModules" : [
+          "MapLayrInternal"
+        ]
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DecodeError"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "MapRegion.DecodeError"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DecodeError"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/SQ",
+        "doc:\/\/com.applayr.MapLayr\/s5ErrorP",
+        "doc:\/\/com.applayr.MapLayr\/SH",
+        "doc:\/\/com.applayr.MapLayr\/s8SendableP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError\/unknownType"
+      ],
+      "title" : "Enumeration Cases"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError\/Equatable-Implementations",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError\/Error-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/mapregion\/decodeerror"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/SH": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/SQ": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapRegion": {
+  "abstract" : [
+    {
+      "text" : "A geometric region on a map that can be used for spatial queries and hit testing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MapRegion"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MapRegion"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapRegion",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapregion"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapRegion/DecodeError": {
+  "abstract" : [
+    {
+      "text" : "Errors that can occur when decoding a map region from data.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DecodeError"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DecodeError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapRegion.DecodeError",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapregion\/decodeerror"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapRegion/DecodeError/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapregion\/decodeerror\/equatable-implementations"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapRegion/DecodeError/Error-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError\/Error-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Error Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapregion\/decodeerror\/error-implementations"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapRegion/DecodeError/unknownType": {
+  "abstract" : [
+    {
+      "text" : "The region type specified in the data is not recognized.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "unknownType"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion\/DecodeError\/unknownType",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "MapRegion.DecodeError.unknownType",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapregion\/decodeerror\/unknowntype"
+},
+"doc://com.applayr.MapLayr/s5ErrorP": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/s5ErrorP",
+  "title" : "Swift.Error",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/s8SendableP": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

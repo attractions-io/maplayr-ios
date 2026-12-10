@@ -1,1 +1,805 @@
-{"metadata":{"modules":[{"name":"MapLayr"}],"role":"symbol","navigatorTitle":[{"kind":"identifier","text":"UserLocationMarker"}],"fragments":[{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"UserLocationMarker","kind":"identifier"}],"roleHeading":"Class","externalID":"c:@M@MapLayrInternal@objc(cs)UserLocationMarker","title":"UserLocationMarker","symbolKind":"class"},"identifier":{"url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker","interfaceLanguage":"swift"},"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr"]]},"sections":[],"kind":"symbol","abstract":[{"type":"text","text":"A marker that can represent the user’s location and orientation."}],"seeAlsoSections":[{"title":"Showing the User’s Location","generated":true,"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/User-Location","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Position","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Heading"],"anchor":"Showing-the-Users-Location"}],"schemaVersion":{"major":0,"minor":3,"patch":0},"primaryContentSections":[{"kind":"declarations","declarations":[{"tokens":[{"text":"final","kind":"keyword"},{"text":" ","kind":"text"},{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"UserLocationMarker","kind":"identifier"}],"platforms":["iOS"],"languages":["swift"]}]},{"kind":"content","content":[{"text":"Overview","anchor":"overview","level":2,"type":"heading"},{"inlineContent":[{"text":"A single marker can be created and added to the map with the default configuration to represent the user’s location on the map: it will automatically update its position and orientation accordingly.","type":"text"}],"type":"paragraph"},{"inlineContent":[{"text":"Add a user location marker to a map view using ","type":"text"},{"isActive":true,"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/addUserLocationMarker(_:)","type":"reference"},{"text":".","type":"text"}],"type":"paragraph"}]}],"topicSections":[{"title":"Override Properties","identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/overrideLocation","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/overrideHeading"],"anchor":"Override-Properties"},{"title":"Customising the Appearance","identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/tintColor"],"anchor":"Customising-the-Appearance"},{"title":"Initializers","generated":true,"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/init(location:heading:)"],"anchor":"Initializers"},{"title":"Instance Properties","generated":true,"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/cameraOrientationProvider","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/cameraPositionProvider","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/coordinatesProvider","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/location"],"anchor":"Instance-Properties"}],"relationshipsSections":[{"title":"Inherits From","kind":"relationships","type":"inheritsFrom","identifiers":["doc:\/\/com.applayr.MapLayr\/objc(cs)NSObject"]},{"title":"Conforms To","kind":"relationships","type":"conformsTo","identifiers":["doc:\/\/com.applayr.MapLayr\/objc(pl)CLLocationManagerDelegate","doc:\/\/com.applayr.MapLayr\/objc(pl)NSObject","doc:\/\/com.applayr.MapLayr\/s7CVarArgP","doc:\/\/com.applayr.MapLayr\/s28CustomDebugStringConvertibleP","doc:\/\/com.applayr.MapLayr\/s23CustomStringConvertibleP","doc:\/\/com.applayr.MapLayr\/SQ","doc:\/\/com.applayr.MapLayr\/SH"]}],"variants":[{"traits":[{"interfaceLanguage":"swift"}],"paths":["\/documentation\/maplayr\/userlocationmarker"]}],"references":{"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/coordinatesProvider":{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/coordinatesProvider","role":"symbol","fragments":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"coordinatesProvider","kind":"identifier"},{"text":": ","kind":"text"},{"text":"some","kind":"keyword"},{"text":" ","kind":"text"},{"preciseIdentifier":"s:15MapLayrInternal8ProviderP","text":"Provider","kind":"typeIdentifier"},{"text":"<","kind":"text"},{"preciseIdentifier":"s:Sq","text":"Optional","kind":"typeIdentifier"},{"text":"<","kind":"text"},{"preciseIdentifier":"s:15MapLayrInternal21MultilevelCoordinatesV","text":"MultilevelCoordinates","kind":"typeIdentifier"},{"text":">>","kind":"text"}],"title":"coordinatesProvider","kind":"symbol","type":"topic","abstract":[{"type":"text","text":"A provider of the user location marker’s current multilevel coordinates."}],"url":"\/documentation\/maplayr\/userlocationmarker\/coordinatesprovider"},"doc://com.applayr.MapLayr/documentation/MapLayr/MapView/addUserLocationMarker(_:)":{"fragments":[{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"addUserLocationMarker","kind":"identifier"},{"text":"(","kind":"text"},{"text":"UserLocationMarker","preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)UserLocationMarker","kind":"typeIdentifier"},{"text":")","kind":"text"}],"abstract":[{"type":"text","text":"Adds the given user location marker to the map."}],"kind":"symbol","type":"topic","role":"symbol","url":"\/documentation\/maplayr\/mapview\/adduserlocationmarker(_:)","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/addUserLocationMarker(_:)","title":"addUserLocationMarker(_:)"},"doc://com.applayr.MapLayr/documentation/MapLayr/User-Location":{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/User-Location","type":"topic","title":"Showing the User’s Location","role":"article","url":"\/documentation\/maplayr\/user-location","kind":"article","abstract":[{"text":"Display and track the user’s current location on your map.","type":"text"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/cameraPositionProvider":{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/cameraPositionProvider","role":"symbol","fragments":[{"kind":"keyword","text":"var"},{"kind":"text","text":" "},{"kind":"identifier","text":"cameraPositionProvider"},{"kind":"text","text":": "},{"kind":"keyword","text":"some"},{"kind":"text","text":" "},{"kind":"typeIdentifier","text":"CameraPositionProvider","preciseIdentifier":"s:15MapLayrInternal22CameraPositionProviderP"}],"url":"\/documentation\/maplayr\/userlocationmarker\/camerapositionprovider","title":"cameraPositionProvider","kind":"symbol","abstract":[{"type":"text","text":"A camera position provider which reflects the camera’s position."}],"type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker":{"title":"UserLocationMarker","abstract":[{"type":"text","text":"A marker that can represent the user’s location and orientation."}],"role":"symbol","navigatorTitle":[{"text":"UserLocationMarker","kind":"identifier"}],"fragments":[{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"UserLocationMarker","kind":"identifier"}],"url":"\/documentation\/maplayr\/userlocationmarker","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker","kind":"symbol","type":"topic"},"doc://com.applayr.MapLayr/SH":{"identifier":"doc:\/\/com.applayr.MapLayr\/SH","type":"unresolvable","title":"Swift.Hashable"},"doc://com.applayr.MapLayr/documentation/MapLayr/Position":{"fragments":[{"kind":"keyword","text":"struct"},{"kind":"text","text":" "},{"kind":"identifier","text":"Position"}],"url":"\/documentation\/maplayr\/position","navigatorTitle":[{"kind":"identifier","text":"Position"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Position","abstract":[{"type":"text","text":"Sensor-derived multilevel coordinates."}],"type":"topic","kind":"symbol","role":"symbol","title":"Position"},"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/init(location:heading:)":{"url":"\/documentation\/maplayr\/userlocationmarker\/init(location:heading:)","abstract":[{"text":"Creates a user location layer with optional overridden location and heading.","type":"text"}],"type":"topic","kind":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/init(location:heading:)","role":"symbol","fragments":[{"text":"init","kind":"identifier"},{"text":"(","kind":"text"},{"text":"location","kind":"externalParam"},{"text":": ","kind":"text"},{"text":"Position","kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal8PositionV"},{"text":"?, ","kind":"text"},{"text":"heading","kind":"externalParam"},{"text":": ","kind":"text"},{"text":"Heading","kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal7HeadingV"},{"text":"?)","kind":"text"}],"title":"init(location:heading:)"},"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/cameraOrientationProvider":{"title":"cameraOrientationProvider","kind":"symbol","role":"symbol","url":"\/documentation\/maplayr\/userlocationmarker\/cameraorientationprovider","fragments":[{"kind":"keyword","text":"var"},{"kind":"text","text":" "},{"kind":"identifier","text":"cameraOrientationProvider"},{"kind":"text","text":": "},{"kind":"keyword","text":"some"},{"kind":"text","text":" "},{"kind":"typeIdentifier","text":"CameraOrientationProvider","preciseIdentifier":"s:15MapLayrInternal25CameraOrientationProviderP"}],"type":"topic","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/cameraOrientationProvider","abstract":[{"text":"A camera orientation provider which reflects the camera’s orientation.","type":"text"}]},"doc://com.applayr.MapLayr/SQ":{"identifier":"doc:\/\/com.applayr.MapLayr\/SQ","type":"unresolvable","title":"Swift.Equatable"},"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/location":{"abstract":[{"type":"text","text":"The location that the user location marker is currently using."}],"title":"location","role":"symbol","kind":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/location","url":"\/documentation\/maplayr\/userlocationmarker\/location","fragments":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"location","kind":"identifier"},{"text":": ","kind":"text"},{"preciseIdentifier":"s:15MapLayrInternal8PositionV","text":"Position","kind":"typeIdentifier"},{"text":"?","kind":"text"}],"type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/Heading":{"abstract":[],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Heading","role":"symbol","navigatorTitle":[{"text":"Heading","kind":"identifier"}],"url":"\/documentation\/maplayr\/heading","fragments":[{"text":"struct","kind":"keyword"},{"text":" ","kind":"text"},{"text":"Heading","kind":"identifier"}],"title":"Heading","kind":"symbol","type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/tintColor":{"role":"symbol","title":"tintColor","type":"topic","url":"\/documentation\/maplayr\/userlocationmarker\/tintcolor","abstract":[{"type":"text","text":"The location marker’s colour."}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/tintColor","fragments":[{"kind":"keyword","text":"var"},{"kind":"text","text":" "},{"kind":"identifier","text":"tintColor"},{"kind":"text","text":": "},{"kind":"typeIdentifier","text":"UIColor","preciseIdentifier":"c:objc(cs)UIColor"}],"kind":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/overrideHeading":{"title":"overrideHeading","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/overrideHeading","role":"symbol","type":"topic","url":"\/documentation\/maplayr\/userlocationmarker\/overrideheading","abstract":[{"type":"text","text":"An optional heading to use instead of the one retrieved through the location manager."}],"kind":"symbol","fragments":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"overrideHeading","kind":"identifier"},{"text":": ","kind":"text"},{"text":"Heading","kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal7HeadingV"},{"text":"?","kind":"text"}]},"doc://com.applayr.MapLayr/objc(pl)NSObject":{"identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)NSObject","type":"unresolvable","title":"ObjectiveC.NSObjectProtocol"},"doc://com.applayr.MapLayr/s7CVarArgP":{"identifier":"doc:\/\/com.applayr.MapLayr\/s7CVarArgP","type":"unresolvable","title":"Swift.CVarArg"},"doc://com.applayr.MapLayr/objc(cs)NSObject":{"identifier":"doc:\/\/com.applayr.MapLayr\/objc(cs)NSObject","type":"unresolvable","title":"ObjectiveC.NSObject"},"doc://com.applayr.MapLayr/s23CustomStringConvertibleP":{"identifier":"doc:\/\/com.applayr.MapLayr\/s23CustomStringConvertibleP","type":"unresolvable","title":"Swift.CustomStringConvertible"},"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/overrideLocation":{"title":"overrideLocation","fragments":[{"kind":"keyword","text":"var"},{"kind":"text","text":" "},{"kind":"identifier","text":"overrideLocation"},{"kind":"text","text":": "},{"preciseIdentifier":"s:15MapLayrInternal8PositionV","kind":"typeIdentifier","text":"Position"},{"kind":"text","text":"?"}],"type":"topic","abstract":[{"type":"text","text":"An optional location to use instead of the one retrieved through the location manager."}],"kind":"symbol","role":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/overrideLocation","url":"\/documentation\/maplayr\/userlocationmarker\/overridelocation"},"doc://com.applayr.MapLayr/objc(pl)CLLocationManagerDelegate":{"identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)CLLocationManagerDelegate","type":"unresolvable","title":"CoreLocation.CLLocationManagerDelegate"},"doc://com.applayr.MapLayr/s28CustomDebugStringConvertibleP":{"identifier":"doc:\/\/com.applayr.MapLayr\/s28CustomDebugStringConvertibleP","type":"unresolvable","title":"Swift.CustomDebugStringConvertible"}}}
+{
+  "abstract" : [
+    {
+      "text" : "A marker that can represent the user’s location and orientation.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "c:@M@MapLayrInternal@objc(cs)UserLocationMarker",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "UserLocationMarker"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "UserLocationMarker"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "UserLocationMarker"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "UserLocationMarker"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "A single marker can be created and added to the map with the default configuration to represent the user’s location on the map: it will automatically update its position and orientation accordingly.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Add a user location marker to a map view using ",
+              "type" : "text"
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/addUserLocationMarker(_:)",
+              "isActive" : true,
+              "type" : "reference"
+            },
+            {
+              "text" : ".",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/objc(cs)NSObject"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    },
+    {
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)CLLocationManagerDelegate",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)NSObject",
+        "doc:\/\/com.applayr.MapLayr\/s7CVarArgP",
+        "doc:\/\/com.applayr.MapLayr\/s28CustomDebugStringConvertibleP",
+        "doc:\/\/com.applayr.MapLayr\/s23CustomStringConvertibleP",
+        "doc:\/\/com.applayr.MapLayr\/SQ",
+        "doc:\/\/com.applayr.MapLayr\/SH"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Showing-the-Users-Location",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/User-Location",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Position",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Heading"
+      ],
+      "title" : "Showing the User’s Location"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Override-Properties",
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/overrideLocation",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/overrideHeading"
+      ],
+      "title" : "Override Properties"
+    },
+    {
+      "anchor" : "Customising-the-Appearance",
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/tintColor"
+      ],
+      "title" : "Customising the Appearance"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/init(location:heading:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/cameraOrientationProvider",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/cameraPositionProvider",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/coordinatesProvider",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/location"
+      ],
+      "title" : "Instance Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/userlocationmarker"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/SH": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/SQ": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Heading": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Heading"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Heading",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Heading"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Heading",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/heading"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapView/addUserLocationMarker(_:)": {
+  "abstract" : [
+    {
+      "text" : "Adds the given user location marker to the map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "addUserLocationMarker"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)UserLocationMarker",
+      "text" : "UserLocationMarker"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/addUserLocationMarker(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "addUserLocationMarker(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapview\/adduserlocationmarker(_:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Position": {
+  "abstract" : [
+    {
+      "text" : "Sensor-derived multilevel coordinates.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Position"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Position",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Position"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Position",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/position"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/User-Location": {
+  "abstract" : [
+    {
+      "text" : "Display and track the user’s current location on your map.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/User-Location",
+  "kind" : "article",
+  "role" : "article",
+  "title" : "Showing the User’s Location",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/user-location"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker": {
+  "abstract" : [
+    {
+      "text" : "A marker that can represent the user’s location and orientation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "UserLocationMarker"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "UserLocationMarker"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "UserLocationMarker",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/userlocationmarker"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/cameraOrientationProvider": {
+  "abstract" : [
+    {
+      "text" : "A camera orientation provider which reflects the camera’s orientation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cameraOrientationProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "some"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal25CameraOrientationProviderP",
+      "text" : "CameraOrientationProvider"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/cameraOrientationProvider",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cameraOrientationProvider",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/userlocationmarker\/cameraorientationprovider"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/cameraPositionProvider": {
+  "abstract" : [
+    {
+      "text" : "A camera position provider which reflects the camera’s position.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cameraPositionProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "some"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal22CameraPositionProviderP",
+      "text" : "CameraPositionProvider"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/cameraPositionProvider",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cameraPositionProvider",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/userlocationmarker\/camerapositionprovider"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/coordinatesProvider": {
+  "abstract" : [
+    {
+      "text" : "A provider of the user location marker’s current multilevel coordinates.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "coordinatesProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "some"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal8ProviderP",
+      "text" : "Provider"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sq",
+      "text" : "Optional"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal21MultilevelCoordinatesV",
+      "text" : "MultilevelCoordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : ">>"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/coordinatesProvider",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "coordinatesProvider",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/userlocationmarker\/coordinatesprovider"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/init(location:heading:)": {
+  "abstract" : [
+    {
+      "text" : "Creates a user location layer with optional overridden location and heading.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "location"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal8PositionV",
+      "text" : "Position"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "heading"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal7HeadingV",
+      "text" : "Heading"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/init(location:heading:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(location:heading:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/userlocationmarker\/init(location:heading:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/location": {
+  "abstract" : [
+    {
+      "text" : "The location that the user location marker is currently using.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "location"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal8PositionV",
+      "text" : "Position"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/location",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "location",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/userlocationmarker\/location"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/overrideHeading": {
+  "abstract" : [
+    {
+      "text" : "An optional heading to use instead of the one retrieved through the location manager.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "overrideHeading"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal7HeadingV",
+      "text" : "Heading"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/overrideHeading",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "overrideHeading",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/userlocationmarker\/overrideheading"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/overrideLocation": {
+  "abstract" : [
+    {
+      "text" : "An optional location to use instead of the one retrieved through the location manager.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "overrideLocation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal8PositionV",
+      "text" : "Position"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/overrideLocation",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "overrideLocation",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/userlocationmarker\/overridelocation"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker/tintColor": {
+  "abstract" : [
+    {
+      "text" : "The location marker’s colour.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tintColor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(cs)UIColor",
+      "text" : "UIColor"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker\/tintColor",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "tintColor",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/userlocationmarker\/tintcolor"
+},
+"doc://com.applayr.MapLayr/objc(cs)NSObject": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(cs)NSObject",
+  "title" : "ObjectiveC.NSObject",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)CLLocationManagerDelegate": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)CLLocationManagerDelegate",
+  "title" : "CoreLocation.CLLocationManagerDelegate",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)NSObject": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)NSObject",
+  "title" : "ObjectiveC.NSObjectProtocol",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/s23CustomStringConvertibleP": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/s23CustomStringConvertibleP",
+  "title" : "Swift.CustomStringConvertible",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/s28CustomDebugStringConvertibleP": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/s28CustomDebugStringConvertibleP",
+  "title" : "Swift.CustomDebugStringConvertible",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/s7CVarArgP": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/s7CVarArgP",
+  "title" : "Swift.CVarArg",
+  "type" : "unresolvable"
+}
+}
+}

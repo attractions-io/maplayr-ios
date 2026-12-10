@@ -1,1 +1,294 @@
-{"variants":[{"paths":["\/documentation\/maplayr\/labeledannotationicon\/didposition(inside:)"],"traits":[{"interfaceLanguage":"swift"}]}],"schemaVersion":{"patch":0,"major":0,"minor":3},"sections":[],"kind":"symbol","metadata":{"roleHeading":"Instance Method","role":"symbol","title":"didPosition(inside:)","fragments":[{"kind":"keyword","text":"func"},{"text":" ","kind":"text"},{"text":"didPosition","kind":"identifier"},{"text":"(","kind":"text"},{"text":"inside","kind":"externalParam"},{"text":": ","kind":"text"},{"text":"MapView","preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView","kind":"typeIdentifier"},{"text":")","kind":"text"}],"modules":[{"name":"MapLayr"}],"externalID":"s:15MapLayrInternal21LabeledAnnotationIconC11didPosition6insideyAA0A4ViewC_tF","symbolKind":"method"},"identifier":{"url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/didPosition(inside:)","interfaceLanguage":"swift"},"abstract":[{"type":"text","text":"Called when the annotation view’s position has been updated within the map view’s coordinate space."}],"primaryContentSections":[{"kind":"declarations","declarations":[{"languages":["swift"],"tokens":[{"text":"@","kind":"attribute"},{"text":"MainActor","preciseIdentifier":"s:ScM","kind":"attribute"},{"text":" ","kind":"text"},{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"didPosition","kind":"identifier"},{"text":"(","kind":"text"},{"text":"inside","kind":"externalParam"},{"text":" ","kind":"text"},{"text":"mapView","kind":"internalParam"},{"text":": ","kind":"text"},{"preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView","text":"MapView","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView","kind":"typeIdentifier"},{"text":")","kind":"text"}],"platforms":["iOS"]}]}],"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon"]]},"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/didPosition(inside:)":{"url":"\/documentation\/maplayr\/labeledannotationicon\/didposition(inside:)","kind":"symbol","type":"topic","fragments":[{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"didPosition","kind":"identifier"},{"text":"(","kind":"text"},{"text":"inside","kind":"externalParam"},{"text":": ","kind":"text"},{"text":"MapView","preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView","kind":"typeIdentifier"},{"text":")","kind":"text"}],"role":"symbol","abstract":[{"type":"text","text":"Called when the annotation view’s position has been updated within the map view’s coordinate space."}],"title":"didPosition(inside:)","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/didPosition(inside:)"},"doc://com.applayr.MapLayr/documentation/MapLayr/MapView":{"fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"MapView"}],"type":"topic","role":"symbol","abstract":[{"type":"text","text":"A view which displays interactive map content."}],"title":"MapView","url":"\/documentation\/maplayr\/mapview","navigatorTitle":[{"kind":"identifier","text":"MapView"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView","kind":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon":{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon","url":"\/documentation\/maplayr\/labeledannotationicon","fragments":[{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"LabeledAnnotationIcon","kind":"identifier"}],"title":"LabeledAnnotationIcon","kind":"symbol","navigatorTitle":[{"text":"LabeledAnnotationIcon","kind":"identifier"}],"abstract":[{"text":"A coordinate annotation view which displays an icon and\/or label.","type":"text"}],"type":"topic","role":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]}}}
+{
+  "abstract" : [
+    {
+      "text" : "Called when the annotation view’s position has been updated within the map view’s coordinate space.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/didPosition(inside:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal21LabeledAnnotationIconC11didPosition6insideyAA0A4ViewC_tF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "didPosition"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "inside"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+        "text" : "MapView"
+      },
+      {
+        "kind" : "text",
+        "text" : ")"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "didPosition(inside:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "didPosition"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "inside"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "mapView"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+              "text" : "MapView"
+            },
+            {
+              "kind" : "text",
+              "text" : ")"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/labeledannotationicon\/didposition(inside:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon": {
+  "abstract" : [
+    {
+      "text" : "A coordinate annotation view which displays an icon and\/or label.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "LabeledAnnotationIcon"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "LabeledAnnotationIcon"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "LabeledAnnotationIcon",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/labeledannotationicon"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/didPosition(inside:)": {
+  "abstract" : [
+    {
+      "text" : "Called when the annotation view’s position has been updated within the map view’s coordinate space.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "didPosition"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "inside"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+      "text" : "MapView"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/didPosition(inside:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "didPosition(inside:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/labeledannotationicon\/didposition(inside:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapView": {
+  "abstract" : [
+    {
+      "text" : "A view which displays interactive map content.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MapView"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MapView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapView",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapview"
+}
+}
+}

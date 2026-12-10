@@ -1,1 +1,467 @@
-{"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView"]]},"identifier":{"interfaceLanguage":"swift","url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/setProvider(position:orientation:animated:)"},"sections":[],"metadata":{"modules":[{"name":"MapLayr"}],"externalID":"s:15MapLayrInternal0A4ViewC11setProvider8position11orientation8animatedyAA014CameraPositionF0_pSg_AA0j11OrientationF0_pSgSbtF","roleHeading":"Instance Method","fragments":[{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"setProvider","kind":"identifier"},{"text":"(","kind":"text"},{"text":"position","kind":"externalParam"},{"text":": (any ","kind":"text"},{"text":"CameraPositionProvider","preciseIdentifier":"s:15MapLayrInternal22CameraPositionProviderP","kind":"typeIdentifier"},{"text":")?, ","kind":"text"},{"text":"orientation","kind":"externalParam"},{"text":": (any ","kind":"text"},{"text":"CameraOrientationProvider","preciseIdentifier":"s:15MapLayrInternal25CameraOrientationProviderP","kind":"typeIdentifier"},{"text":")?, ","kind":"text"},{"text":"animated","kind":"externalParam"},{"text":": ","kind":"text"},{"text":"Bool","preciseIdentifier":"s:Sb","kind":"typeIdentifier"},{"text":")","kind":"text"}],"symbolKind":"method","role":"symbol","title":"setProvider(position:orientation:animated:)"},"abstract":[{"type":"text","text":"Sets one or more of the camera state providers, optionally animating the transition."}],"primaryContentSections":[{"declarations":[{"tokens":[{"text":"@","kind":"attribute"},{"preciseIdentifier":"s:ScM","text":"MainActor","kind":"attribute"},{"text":" ","kind":"text"},{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"setProvider","kind":"identifier"},{"text":"(","kind":"text"},{"text":"position","kind":"externalParam"},{"text":": (any ","kind":"text"},{"preciseIdentifier":"s:15MapLayrInternal22CameraPositionProviderP","text":"CameraPositionProvider","kind":"typeIdentifier","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CameraPositionProvider"},{"text":")? = nil, ","kind":"text"},{"kind":"externalParam","text":"orientation"},{"kind":"text","text":": (any "},{"kind":"typeIdentifier","text":"CameraOrientationProvider","preciseIdentifier":"s:15MapLayrInternal25CameraOrientationProviderP","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CameraOrientationProvider"},{"kind":"text","text":")? = nil, "},{"kind":"externalParam","text":"animated"},{"kind":"text","text":": "},{"kind":"typeIdentifier","text":"Bool","preciseIdentifier":"s:Sb"},{"kind":"text","text":")"}],"languages":["swift"],"platforms":["iOS"]}],"kind":"declarations"},{"content":[{"type":"heading","level":2,"text":"Discussion","anchor":"discussion"},{"type":"paragraph","inlineContent":[{"text":"Note that passing a value of ","type":"text"},{"code":"nil","type":"codeVoice"},{"text":" (or leaving it out) does not unset the provider.","type":"text"}]}],"kind":"content"}],"variants":[{"paths":["\/documentation\/maplayr\/mapview\/setprovider(position:orientation:animated:)"],"traits":[{"interfaceLanguage":"swift"}]}],"kind":"symbol","schemaVersion":{"minor":3,"major":0,"patch":0},"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/MapView":{"fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"MapView"}],"type":"topic","role":"symbol","abstract":[{"type":"text","text":"A view which displays interactive map content."}],"title":"MapView","url":"\/documentation\/maplayr\/mapview","navigatorTitle":[{"kind":"identifier","text":"MapView"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView","kind":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/CameraPositionProvider":{"role":"symbol","title":"CameraPositionProvider","navigatorTitle":[{"text":"CameraPositionProvider","kind":"identifier"}],"type":"topic","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CameraPositionProvider","kind":"symbol","fragments":[{"text":"protocol","kind":"keyword"},{"text":" ","kind":"text"},{"text":"CameraPositionProvider","kind":"identifier"}],"abstract":[{"type":"text","text":"Protocol for types which can provide a position for the camera. When assigned to a "},{"type":"codeVoice","code":"MapView"},{"type":"text","text":", the camera will following the position specified by the provider."}],"url":"\/documentation\/maplayr\/camerapositionprovider"},"doc://com.applayr.MapLayr/documentation/MapLayr/MapView/setProvider(position:orientation:animated:)":{"abstract":[{"type":"text","text":"Sets one or more of the camera state providers, optionally animating the transition."}],"role":"symbol","type":"topic","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/setProvider(position:orientation:animated:)","fragments":[{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"setProvider","kind":"identifier"},{"text":"(","kind":"text"},{"text":"position","kind":"externalParam"},{"text":": (any ","kind":"text"},{"text":"CameraPositionProvider","preciseIdentifier":"s:15MapLayrInternal22CameraPositionProviderP","kind":"typeIdentifier"},{"text":")?, ","kind":"text"},{"text":"orientation","kind":"externalParam"},{"text":": (any ","kind":"text"},{"text":"CameraOrientationProvider","preciseIdentifier":"s:15MapLayrInternal25CameraOrientationProviderP","kind":"typeIdentifier"},{"text":")?, ","kind":"text"},{"text":"animated","kind":"externalParam"},{"text":": ","kind":"text"},{"text":"Bool","preciseIdentifier":"s:Sb","kind":"typeIdentifier"},{"text":")","kind":"text"}],"kind":"symbol","title":"setProvider(position:orientation:animated:)","url":"\/documentation\/maplayr\/mapview\/setprovider(position:orientation:animated:)"},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/CameraOrientationProvider":{"fragments":[{"text":"protocol","kind":"keyword"},{"text":" ","kind":"text"},{"text":"CameraOrientationProvider","kind":"identifier"}],"type":"topic","url":"\/documentation\/maplayr\/cameraorientationprovider","title":"CameraOrientationProvider","abstract":[{"type":"text","text":"Protocol for types which can provide an orientation for the camera. When assigned to a "},{"type":"codeVoice","code":"MapView"},{"type":"text","text":", the camera’s orientation will follow the orientation specified by the provider."}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CameraOrientationProvider","kind":"symbol","role":"symbol","navigatorTitle":[{"kind":"identifier","text":"CameraOrientationProvider"}]}}}
+{
+  "abstract" : [
+    {
+      "text" : "Sets one or more of the camera state providers, optionally animating the transition.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/setProvider(position:orientation:animated:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal0A4ViewC11setProvider8position11orientation8animatedyAA014CameraPositionF0_pSg_AA0j11OrientationF0_pSgSbtF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "setProvider"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "position"
+      },
+      {
+        "kind" : "text",
+        "text" : ": (any "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15MapLayrInternal22CameraPositionProviderP",
+        "text" : "CameraPositionProvider"
+      },
+      {
+        "kind" : "text",
+        "text" : ")?, "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "orientation"
+      },
+      {
+        "kind" : "text",
+        "text" : ": (any "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15MapLayrInternal25CameraOrientationProviderP",
+        "text" : "CameraOrientationProvider"
+      },
+      {
+        "kind" : "text",
+        "text" : ")?, "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "animated"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sb",
+        "text" : "Bool"
+      },
+      {
+        "kind" : "text",
+        "text" : ")"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "setProvider(position:orientation:animated:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "setProvider"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "position"
+            },
+            {
+              "kind" : "text",
+              "text" : ": (any "
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CameraPositionProvider",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15MapLayrInternal22CameraPositionProviderP",
+              "text" : "CameraPositionProvider"
+            },
+            {
+              "kind" : "text",
+              "text" : ")? = nil, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "orientation"
+            },
+            {
+              "kind" : "text",
+              "text" : ": (any "
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CameraOrientationProvider",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15MapLayrInternal25CameraOrientationProviderP",
+              "text" : "CameraOrientationProvider"
+            },
+            {
+              "kind" : "text",
+              "text" : ")? = nil, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "animated"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sb",
+              "text" : "Bool"
+            },
+            {
+              "kind" : "text",
+              "text" : ")"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "discussion",
+          "level" : 2,
+          "text" : "Discussion",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Note that passing a value of ",
+              "type" : "text"
+            },
+            {
+              "code" : "nil",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " (or leaving it out) does not unset the provider.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/mapview\/setprovider(position:orientation:animated:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/CameraOrientationProvider": {
+  "abstract" : [
+    {
+      "text" : "Protocol for types which can provide an orientation for the camera. When assigned to a ",
+      "type" : "text"
+    },
+    {
+      "code" : "MapView",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", the camera’s orientation will follow the orientation specified by the provider.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "CameraOrientationProvider"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CameraOrientationProvider",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "CameraOrientationProvider"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "CameraOrientationProvider",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/cameraorientationprovider"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/CameraPositionProvider": {
+  "abstract" : [
+    {
+      "text" : "Protocol for types which can provide a position for the camera. When assigned to a ",
+      "type" : "text"
+    },
+    {
+      "code" : "MapView",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", the camera will following the position specified by the provider.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "CameraPositionProvider"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CameraPositionProvider",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "CameraPositionProvider"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "CameraPositionProvider",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/camerapositionprovider"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapView": {
+  "abstract" : [
+    {
+      "text" : "A view which displays interactive map content.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MapView"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MapView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapView",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapview"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapView/setProvider(position:orientation:animated:)": {
+  "abstract" : [
+    {
+      "text" : "Sets one or more of the camera state providers, optionally animating the transition.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "position"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal22CameraPositionProviderP",
+      "text" : "CameraPositionProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "orientation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal25CameraOrientationProviderP",
+      "text" : "CameraOrientationProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "animated"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/setProvider(position:orientation:animated:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setProvider(position:orientation:animated:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapview\/setprovider(position:orientation:animated:)"
+}
+}
+}

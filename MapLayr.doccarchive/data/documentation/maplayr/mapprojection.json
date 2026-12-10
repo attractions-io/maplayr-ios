@@ -1,1 +1,778 @@
-{"sections":[],"kind":"symbol","metadata":{"externalID":"s:11MapGeometry0A10ProjectionV","fragments":[{"kind":"keyword","text":"struct"},{"kind":"text","text":" "},{"kind":"identifier","text":"MapProjection"}],"navigatorTitle":[{"kind":"identifier","text":"MapProjection"}],"role":"symbol","roleHeading":"Structure","modules":[{"name":"MapLayr"}],"symbolKind":"struct","title":"MapProjection"},"schemaVersion":{"patch":0,"minor":3,"major":0},"abstract":[{"type":"text","text":"Represents a method of projecting some coordinates onto a map and vice versa."}],"identifier":{"interfaceLanguage":"swift","url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection"},"variants":[{"traits":[{"interfaceLanguage":"swift"}],"paths":["\/documentation\/maplayr\/mapprojection"]}],"topicSections":[{"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/init(mapPointFromCoordinates:mapPointFromCoordinatesDerivative:coordinatesFromMapPoint:)"],"generated":true,"anchor":"Initializers","title":"Initializers"},{"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/coordinates(from:)","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/mapPoint(from:)","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/scale(at:)"],"generated":true,"anchor":"Instance-Methods","title":"Instance Methods"},{"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/webMercator"],"generated":true,"anchor":"Type-Properties","title":"Type Properties"}],"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr"]]},"seeAlsoSections":[{"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Coordinates","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapPoint","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapVector","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRect","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapTile","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Direction","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Distance"],"generated":true,"anchor":"Map-Coordinates-and-Geometry","title":"Map Coordinates and Geometry"}],"primaryContentSections":[{"kind":"declarations","declarations":[{"languages":["swift"],"tokens":[{"text":"struct","kind":"keyword"},{"text":" ","kind":"text"},{"text":"MapProjection","kind":"identifier"}],"platforms":["iOS"]}]}],"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/MapTile":{"fragments":[{"text":"struct","kind":"keyword"},{"text":" ","kind":"text"},{"text":"MapTile","kind":"identifier"}],"role":"symbol","url":"\/documentation\/maplayr\/maptile","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapTile","kind":"symbol","type":"topic","navigatorTitle":[{"text":"MapTile","kind":"identifier"}],"title":"MapTile","abstract":[{"type":"text","text":"Represents the index of a square tile on a map."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/MapVector":{"type":"topic","role":"symbol","navigatorTitle":[{"text":"MapVector","kind":"identifier"}],"url":"\/documentation\/maplayr\/mapvector","kind":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapVector","title":"MapVector","abstract":[{"text":"Represents a vector in the map coordinate system.","type":"text"}],"fragments":[{"text":"struct","kind":"keyword"},{"text":" ","kind":"text"},{"text":"MapVector","kind":"identifier"}]},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/Direction":{"navigatorTitle":[{"text":"Direction","kind":"identifier"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Direction","title":"Direction","role":"symbol","kind":"symbol","url":"\/documentation\/maplayr\/direction","abstract":[{"type":"text","text":"An azimuth measured in degrees relative to true north."}],"type":"topic","fragments":[{"text":"typealias","kind":"keyword"},{"text":" ","kind":"text"},{"text":"Direction","kind":"identifier"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection/init(mapPointFromCoordinates:mapPointFromCoordinatesDerivative:coordinatesFromMapPoint:)":{"type":"topic","kind":"symbol","url":"\/documentation\/maplayr\/mapprojection\/init(mappointfromcoordinates:mappointfromcoordinatesderivative:coordinatesfrommappoint:)","abstract":[{"type":"text","text":"Creates the projection with the given conversion functions."}],"title":"init(mapPointFromCoordinates:mapPointFromCoordinatesDerivative:coordinatesFromMapPoint:)","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/init(mapPointFromCoordinates:mapPointFromCoordinatesDerivative:coordinatesFromMapPoint:)","role":"symbol","fragments":[{"kind":"identifier","text":"init"},{"kind":"text","text":"("},{"kind":"externalParam","text":"mapPointFromCoordinates"},{"kind":"text","text":": ("},{"kind":"typeIdentifier","text":"Coordinates","preciseIdentifier":"s:11MapGeometry11CoordinatesV"},{"kind":"text","text":") -> "},{"kind":"typeIdentifier","text":"MapPoint","preciseIdentifier":"s:11MapGeometry0A5PointV"},{"kind":"text","text":", "},{"kind":"externalParam","text":"mapPointFromCoordinatesDerivative"},{"kind":"text","text":": ("},{"kind":"typeIdentifier","text":"Coordinates","preciseIdentifier":"s:11MapGeometry11CoordinatesV"},{"kind":"text","text":") -> "},{"kind":"typeIdentifier","text":"MapVector","preciseIdentifier":"s:11MapGeometry0A6VectorV"},{"kind":"text","text":", "},{"kind":"externalParam","text":"coordinatesFromMapPoint"},{"kind":"text","text":": ("},{"kind":"typeIdentifier","text":"MapPoint","preciseIdentifier":"s:11MapGeometry0A5PointV"},{"kind":"text","text":") -> "},{"kind":"typeIdentifier","text":"Coordinates","preciseIdentifier":"s:11MapGeometry11CoordinatesV"},{"kind":"text","text":")"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection/mapPoint(from:)":{"url":"\/documentation\/maplayr\/mapprojection\/mappoint(from:)","kind":"symbol","type":"topic","abstract":[{"type":"text","text":"Projects the given coordinates onto the map."}],"role":"symbol","title":"mapPoint(from:)","fragments":[{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"mapPoint","kind":"identifier"},{"text":"(","kind":"text"},{"text":"from","kind":"externalParam"},{"text":": ","kind":"text"},{"preciseIdentifier":"s:11MapGeometry11CoordinatesV","text":"Coordinates","kind":"typeIdentifier"},{"text":") -> ","kind":"text"},{"preciseIdentifier":"s:11MapGeometry0A5PointV","text":"MapPoint","kind":"typeIdentifier"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/mapPoint(from:)"},"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection/coordinates(from:)":{"abstract":[{"text":"Returns the coordinates represented by the given map point.","type":"text"}],"role":"symbol","type":"topic","title":"coordinates(from:)","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/coordinates(from:)","kind":"symbol","url":"\/documentation\/maplayr\/mapprojection\/coordinates(from:)","fragments":[{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"coordinates","kind":"identifier"},{"text":"(","kind":"text"},{"text":"from","kind":"externalParam"},{"text":": ","kind":"text"},{"text":"MapPoint","preciseIdentifier":"s:11MapGeometry0A5PointV","kind":"typeIdentifier"},{"text":") -> ","kind":"text"},{"text":"Coordinates","preciseIdentifier":"s:11MapGeometry11CoordinatesV","kind":"typeIdentifier"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/MapRect":{"url":"\/documentation\/maplayr\/maprect","abstract":[{"text":"Represents a rectangular region on a map described by its centre and size.","type":"text"}],"role":"symbol","type":"topic","navigatorTitle":[{"kind":"identifier","text":"MapRect"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRect","kind":"symbol","title":"MapRect","fragments":[{"kind":"keyword","text":"struct"},{"kind":"text","text":" "},{"kind":"identifier","text":"MapRect"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection":{"kind":"symbol","abstract":[{"type":"text","text":"Represents a method of projecting some coordinates onto a map and vice versa."}],"fragments":[{"kind":"keyword","text":"struct"},{"kind":"text","text":" "},{"kind":"identifier","text":"MapProjection"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection","title":"MapProjection","url":"\/documentation\/maplayr\/mapprojection","type":"topic","role":"symbol","navigatorTitle":[{"kind":"identifier","text":"MapProjection"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/Distance":{"type":"topic","title":"Distance","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Distance","navigatorTitle":[{"kind":"identifier","text":"Distance"}],"abstract":[{"type":"text","text":"A distance measurement measured in metres."}],"role":"symbol","kind":"symbol","url":"\/documentation\/maplayr\/distance","fragments":[{"kind":"keyword","text":"typealias"},{"kind":"text","text":" "},{"kind":"identifier","text":"Distance"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/Coordinates":{"abstract":[{"text":"The latitude and longitude associated with a location, based on WGS 84.","type":"text"}],"url":"\/documentation\/maplayr\/coordinates","navigatorTitle":[{"text":"Coordinates","kind":"identifier"}],"role":"symbol","kind":"symbol","title":"Coordinates","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Coordinates","fragments":[{"text":"struct","kind":"keyword"},{"text":" ","kind":"text"},{"text":"Coordinates","kind":"identifier"}],"type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection/webMercator":{"role":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/webMercator","title":"webMercator","abstract":[{"type":"text","text":"The standard Web Mercator projection."}],"type":"topic","url":"\/documentation\/maplayr\/mapprojection\/webmercator","kind":"symbol","fragments":[{"kind":"keyword","text":"static"},{"kind":"text","text":" "},{"kind":"keyword","text":"let"},{"kind":"text","text":" "},{"kind":"identifier","text":"webMercator"},{"kind":"text","text":": "},{"preciseIdentifier":"s:11MapGeometry0A10ProjectionV","kind":"typeIdentifier","text":"MapProjection"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection/scale(at:)":{"type":"topic","kind":"symbol","url":"\/documentation\/maplayr\/mapprojection\/scale(at:)","abstract":[{"type":"text","text":"Returns a map vector where each dimension is the length of a metre at the map point the given coordinates project into."}],"title":"scale(at:)","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/scale(at:)","role":"symbol","fragments":[{"kind":"keyword","text":"func"},{"kind":"text","text":" "},{"kind":"identifier","text":"scale"},{"kind":"text","text":"("},{"kind":"externalParam","text":"at"},{"kind":"text","text":": "},{"kind":"typeIdentifier","text":"Coordinates","preciseIdentifier":"s:11MapGeometry11CoordinatesV"},{"kind":"text","text":") -> "},{"kind":"typeIdentifier","text":"MapVector","preciseIdentifier":"s:11MapGeometry0A6VectorV"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/MapPoint":{"navigatorTitle":[{"text":"MapPoint","kind":"identifier"}],"kind":"symbol","abstract":[{"text":"A point in the map’s coordinate system.","type":"text"}],"fragments":[{"kind":"keyword","text":"struct"},{"text":" ","kind":"text"},{"text":"MapPoint","kind":"identifier"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapPoint","role":"symbol","url":"\/documentation\/maplayr\/mappoint","title":"MapPoint","type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/MapRegion":{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion","navigatorTitle":[{"text":"MapRegion","kind":"identifier"}],"title":"MapRegion","url":"\/documentation\/maplayr\/mapregion","fragments":[{"text":"enum","kind":"keyword"},{"text":" ","kind":"text"},{"text":"MapRegion","kind":"identifier"}],"role":"symbol","kind":"symbol","abstract":[{"type":"text","text":"A geometric region on a map that can be used for spatial queries and hit testing."}],"type":"topic"}}}
+{
+  "abstract" : [
+    {
+      "text" : "Represents a method of projecting some coordinates onto a map and vice versa.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:11MapGeometry0A10ProjectionV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "MapProjection"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "MapProjection"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "MapProjection"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "MapProjection"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Map-Coordinates-and-Geometry",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Coordinates",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapPoint",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapVector",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRect",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapTile",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Direction",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Distance"
+      ],
+      "title" : "Map Coordinates and Geometry"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/init(mapPointFromCoordinates:mapPointFromCoordinatesDerivative:coordinatesFromMapPoint:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/coordinates(from:)",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/mapPoint(from:)",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/scale(at:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/webMercator"
+      ],
+      "title" : "Type Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/mapprojection"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Coordinates": {
+  "abstract" : [
+    {
+      "text" : "The latitude and longitude associated with a location, based on WGS 84.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Coordinates"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Coordinates",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Coordinates"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Coordinates",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/coordinates"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Direction": {
+  "abstract" : [
+    {
+      "text" : "An azimuth measured in degrees relative to true north.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Direction"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Direction",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Direction"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Direction",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/direction"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Distance": {
+  "abstract" : [
+    {
+      "text" : "A distance measurement measured in metres.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Distance"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Distance",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Distance"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Distance",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/distance"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapPoint": {
+  "abstract" : [
+    {
+      "text" : "A point in the map’s coordinate system.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MapPoint"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapPoint",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MapPoint"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapPoint",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mappoint"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection": {
+  "abstract" : [
+    {
+      "text" : "Represents a method of projecting some coordinates onto a map and vice versa.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MapProjection"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MapProjection"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapProjection",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapprojection"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection/coordinates(from:)": {
+  "abstract" : [
+    {
+      "text" : "Returns the coordinates represented by the given map point.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "coordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry0A5PointV",
+      "text" : "MapPoint"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry11CoordinatesV",
+      "text" : "Coordinates"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/coordinates(from:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "coordinates(from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapprojection\/coordinates(from:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection/init(mapPointFromCoordinates:mapPointFromCoordinatesDerivative:coordinatesFromMapPoint:)": {
+  "abstract" : [
+    {
+      "text" : "Creates the projection with the given conversion functions.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "mapPointFromCoordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry11CoordinatesV",
+      "text" : "Coordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry0A5PointV",
+      "text" : "MapPoint"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "mapPointFromCoordinatesDerivative"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry11CoordinatesV",
+      "text" : "Coordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry0A6VectorV",
+      "text" : "MapVector"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "coordinatesFromMapPoint"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry0A5PointV",
+      "text" : "MapPoint"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry11CoordinatesV",
+      "text" : "Coordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/init(mapPointFromCoordinates:mapPointFromCoordinatesDerivative:coordinatesFromMapPoint:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(mapPointFromCoordinates:mapPointFromCoordinatesDerivative:coordinatesFromMapPoint:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapprojection\/init(mappointfromcoordinates:mappointfromcoordinatesderivative:coordinatesfrommappoint:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection/mapPoint(from:)": {
+  "abstract" : [
+    {
+      "text" : "Projects the given coordinates onto the map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "mapPoint"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry11CoordinatesV",
+      "text" : "Coordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry0A5PointV",
+      "text" : "MapPoint"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/mapPoint(from:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "mapPoint(from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapprojection\/mappoint(from:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection/scale(at:)": {
+  "abstract" : [
+    {
+      "text" : "Returns a map vector where each dimension is the length of a metre at the map point the given coordinates project into.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scale"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry11CoordinatesV",
+      "text" : "Coordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry0A6VectorV",
+      "text" : "MapVector"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/scale(at:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scale(at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapprojection\/scale(at:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection/webMercator": {
+  "abstract" : [
+    {
+      "text" : "The standard Web Mercator projection.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "webMercator"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry0A10ProjectionV",
+      "text" : "MapProjection"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/webMercator",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "webMercator",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapprojection\/webmercator"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapRect": {
+  "abstract" : [
+    {
+      "text" : "Represents a rectangular region on a map described by its centre and size.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MapRect"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRect",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MapRect"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapRect",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/maprect"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapRegion": {
+  "abstract" : [
+    {
+      "text" : "A geometric region on a map that can be used for spatial queries and hit testing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MapRegion"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapRegion",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MapRegion"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapRegion",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapregion"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapTile": {
+  "abstract" : [
+    {
+      "text" : "Represents the index of a square tile on a map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MapTile"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapTile",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MapTile"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapTile",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/maptile"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapVector": {
+  "abstract" : [
+    {
+      "text" : "Represents a vector in the map coordinate system.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MapVector"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapVector",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MapVector"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapVector",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapvector"
+}
+}
+}

@@ -1,1 +1,249 @@
-{"kind":"symbol","metadata":{"role":"symbol","fragments":[{"text":"let","kind":"keyword"},{"text":" ","kind":"text"},{"text":"auxiliaryTextures","kind":"identifier"},{"text":": ","kind":"text"},{"text":"String","preciseIdentifier":"s:SS","kind":"typeIdentifier"},{"text":"?","kind":"text"}],"title":"auxiliaryTextures","externalID":"s:15MapLayrInternal8BuildingC5LevelC17auxiliaryTexturesSSSgvp","symbolKind":"property","modules":[{"name":"MapLayr"}],"roleHeading":"Instance Property"},"variants":[{"paths":["\/documentation\/maplayr\/building\/level\/auxiliarytextures"],"traits":[{"interfaceLanguage":"swift"}]}],"sections":[],"schemaVersion":{"minor":3,"patch":0,"major":0},"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Building","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Building\/Level"]]},"abstract":[{"text":"The identifier for the texture set used to render this level’s floor plan, or nil to use the base map textures for ground level.","type":"text"}],"identifier":{"url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Building\/Level\/auxiliaryTextures","interfaceLanguage":"swift"},"primaryContentSections":[{"declarations":[{"languages":["swift"],"tokens":[{"text":"let","kind":"keyword"},{"text":" ","kind":"text"},{"text":"auxiliaryTextures","kind":"identifier"},{"text":": ","kind":"text"},{"text":"String","kind":"typeIdentifier","preciseIdentifier":"s:SS"},{"text":"?","kind":"text"}],"platforms":["iOS"]}],"kind":"declarations"}],"references":{"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/Building/Level":{"fragments":[{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"Level","kind":"identifier"}],"abstract":[{"type":"text","text":"A distinct floor or storey within a building that can be displayed on the map."}],"kind":"symbol","url":"\/documentation\/maplayr\/building\/level","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Building\/Level","title":"Building.Level","type":"topic","role":"symbol","navigatorTitle":[{"text":"Level","kind":"identifier"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/Building":{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Building","title":"Building","fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"Building"}],"type":"topic","navigatorTitle":[{"kind":"identifier","text":"Building"}],"abstract":[{"type":"text","text":"A multi-level structure on the map that can be focused and explored by users."}],"role":"symbol","url":"\/documentation\/maplayr\/building","kind":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/Building/Level/auxiliaryTextures":{"url":"\/documentation\/maplayr\/building\/level\/auxiliarytextures","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Building\/Level\/auxiliaryTextures","kind":"symbol","abstract":[{"type":"text","text":"The identifier for the texture set used to render this level’s floor plan, or nil to use the base map textures for ground level."}],"title":"auxiliaryTextures","fragments":[{"kind":"keyword","text":"let"},{"kind":"text","text":" "},{"kind":"identifier","text":"auxiliaryTextures"},{"kind":"text","text":": "},{"kind":"typeIdentifier","preciseIdentifier":"s:SS","text":"String"},{"kind":"text","text":"?"}],"role":"symbol","type":"topic"}}}
+{
+  "abstract" : [
+    {
+      "text" : "The identifier for the texture set used to render this level’s floor plan, or nil to use the base map textures for ground level.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Building",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Building\/Level"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Building\/Level\/auxiliaryTextures"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal8BuildingC5LevelC17auxiliaryTexturesSSSgvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "auxiliaryTextures"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:SS",
+        "text" : "String"
+      },
+      {
+        "kind" : "text",
+        "text" : "?"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "auxiliaryTextures"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "auxiliaryTextures"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:SS",
+              "text" : "String"
+            },
+            {
+              "kind" : "text",
+              "text" : "?"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/building\/level\/auxiliarytextures"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Building": {
+  "abstract" : [
+    {
+      "text" : "A multi-level structure on the map that can be focused and explored by users.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Building"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Building",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Building"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Building",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/building"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Building/Level": {
+  "abstract" : [
+    {
+      "text" : "A distinct floor or storey within a building that can be displayed on the map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Level"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Building\/Level",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Level"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Building.Level",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/building\/level"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Building/Level/auxiliaryTextures": {
+  "abstract" : [
+    {
+      "text" : "The identifier for the texture set used to render this level’s floor plan, or nil to use the base map textures for ground level.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "auxiliaryTextures"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Building\/Level\/auxiliaryTextures",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "auxiliaryTextures",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/building\/level\/auxiliarytextures"
+}
+}
+}

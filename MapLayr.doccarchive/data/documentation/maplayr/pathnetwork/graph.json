@@ -1,1 +1,237 @@
-{"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork"]]},"metadata":{"externalID":"s:15MapLayrInternal11PathNetworkC5graphAA0D5GraphCvp","title":"graph","symbolKind":"property","roleHeading":"Instance Property","role":"symbol","fragments":[{"text":"let","kind":"keyword"},{"text":" ","kind":"text"},{"text":"graph","kind":"identifier"},{"text":": ","kind":"text"},{"text":"PathGraph","preciseIdentifier":"s:15MapLayrInternal9PathGraphC","kind":"typeIdentifier"}],"modules":[{"name":"MapLayr"}]},"sections":[],"primaryContentSections":[{"declarations":[{"tokens":[{"kind":"keyword","text":"let"},{"kind":"text","text":" "},{"kind":"identifier","text":"graph"},{"kind":"text","text":": "},{"kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal9PathGraphC","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathGraph","text":"PathGraph"}],"platforms":["iOS"],"languages":["swift"]}],"kind":"declarations"}],"kind":"symbol","schemaVersion":{"patch":0,"major":0,"minor":3},"variants":[{"traits":[{"interfaceLanguage":"swift"}],"paths":["\/documentation\/maplayr\/pathnetwork\/graph"]}],"abstract":[{"text":"The raw graph, which contains the individual vertices and edges of the path network.","type":"text"}],"identifier":{"url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/graph","interfaceLanguage":"swift"},"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork/graph":{"abstract":[{"type":"text","text":"The raw graph, which contains the individual vertices and edges of the path network."}],"url":"\/documentation\/maplayr\/pathnetwork\/graph","kind":"symbol","type":"topic","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/graph","role":"symbol","fragments":[{"text":"let","kind":"keyword"},{"text":" ","kind":"text"},{"text":"graph","kind":"identifier"},{"text":": ","kind":"text"},{"preciseIdentifier":"s:15MapLayrInternal9PathGraphC","text":"PathGraph","kind":"typeIdentifier"}],"title":"graph"},"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork":{"fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"PathNetwork"}],"type":"topic","navigatorTitle":[{"kind":"identifier","text":"PathNetwork"}],"kind":"symbol","abstract":[{"type":"text","text":"A network of paths on a map."}],"role":"symbol","url":"\/documentation\/maplayr\/pathnetwork","title":"PathNetwork","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork"},"doc://com.applayr.MapLayr/documentation/MapLayr/PathGraph":{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathGraph","fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"PathGraph"}],"navigatorTitle":[{"kind":"identifier","text":"PathGraph"}],"role":"symbol","title":"PathGraph","abstract":[{"text":"A graph structure representing a network of interconnected paths that can be used for route calculation.","type":"text"}],"type":"topic","url":"\/documentation\/maplayr\/pathgraph","kind":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]}}}
+{
+  "abstract" : [
+    {
+      "text" : "The raw graph, which contains the individual vertices and edges of the path network.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/graph"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal11PathNetworkC5graphAA0D5GraphCvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "graph"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15MapLayrInternal9PathGraphC",
+        "text" : "PathGraph"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "graph"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "graph"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathGraph",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15MapLayrInternal9PathGraphC",
+              "text" : "PathGraph"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/pathnetwork\/graph"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/PathGraph": {
+  "abstract" : [
+    {
+      "text" : "A graph structure representing a network of interconnected paths that can be used for route calculation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PathGraph"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathGraph",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PathGraph"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PathGraph",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/pathgraph"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork": {
+  "abstract" : [
+    {
+      "text" : "A network of paths on a map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PathNetwork"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PathNetwork"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PathNetwork",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/pathnetwork"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork/graph": {
+  "abstract" : [
+    {
+      "text" : "The raw graph, which contains the individual vertices and edges of the path network.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "graph"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal9PathGraphC",
+      "text" : "PathGraph"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/graph",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "graph",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/pathnetwork\/graph"
+}
+}
+}

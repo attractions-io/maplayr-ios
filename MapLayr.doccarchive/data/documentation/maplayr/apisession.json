@@ -1,1 +1,506 @@
-{"primaryContentSections":[{"declarations":[{"platforms":["iOS"],"tokens":[{"kind":"keyword","text":"final"},{"kind":"text","text":" "},{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"APISession"}],"languages":["swift"]}],"kind":"declarations"},{"content":[{"level":2,"text":"Overview","anchor":"overview","type":"heading"},{"inlineContent":[{"text":"You typically use the shared static ","type":"text"},{"type":"reference","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/default","isActive":true},{"text":" session, which attempts to initialise itself automatically using values from the app’s Info.plist file. Alternatively, you can override the default configuration using ","type":"text"},{"type":"reference","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/setDefaultConfiguration(_:)","isActive":true},{"text":" before the default session is accessed.","type":"text"}],"type":"paragraph"},{"style":"note","content":[{"inlineContent":[{"text":"","type":"text"},{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/Configuration-swift.struct","isActive":true,"type":"reference"},{"text":" for session configuration options.","type":"text"}],"type":"paragraph"}],"name":"See Also","type":"aside"}],"kind":"content"}],"kind":"symbol","sections":[],"abstract":[{"text":"A session for communicating with the API.","type":"text"}],"topicSections":[{"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/Configuration-swift.struct"],"title":"Structures","generated":true,"anchor":"Structures"},{"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/init(configuration:)"],"title":"Initializers","generated":true,"anchor":"Initializers"},{"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/configuration-swift.property"],"title":"Instance Properties","generated":true,"anchor":"Instance-Properties"},{"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/default"],"title":"Type Properties","generated":true,"anchor":"Type-Properties"},{"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/setDefaultConfiguration(_:)"],"title":"Type Methods","generated":true,"anchor":"Type-Methods"}],"variants":[{"paths":["\/documentation\/maplayr\/apisession"],"traits":[{"interfaceLanguage":"swift"}]}],"metadata":{"externalID":"s:15MapLayrInternal10APISessionC","role":"symbol","navigatorTitle":[{"text":"APISession","kind":"identifier"}],"roleHeading":"Class","modules":[{"name":"MapLayr"}],"fragments":[{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"APISession","kind":"identifier"}],"title":"APISession","symbolKind":"class"},"identifier":{"url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession","interfaceLanguage":"swift"},"schemaVersion":{"major":0,"minor":3,"patch":0},"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr"]]},"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/APISession/Configuration-swift.struct":{"kind":"symbol","fragments":[{"kind":"keyword","text":"struct"},{"kind":"text","text":" "},{"kind":"identifier","text":"Configuration"}],"type":"topic","navigatorTitle":[{"kind":"identifier","text":"Configuration"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/Configuration-swift.struct","title":"APISession.Configuration","url":"\/documentation\/maplayr\/apisession\/configuration-swift.struct","abstract":[{"text":"Configuration settings that control how an API session communicates with the server.","type":"text"}],"role":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/APISession/setDefaultConfiguration(_:)":{"abstract":[{"type":"text","text":"Configures the default API session."}],"url":"\/documentation\/maplayr\/apisession\/setdefaultconfiguration(_:)","kind":"symbol","type":"topic","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/setDefaultConfiguration(_:)","role":"symbol","fragments":[{"text":"static","kind":"keyword"},{"text":" ","kind":"text"},{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"setDefaultConfiguration","kind":"identifier"},{"text":"(","kind":"text"},{"text":"APISession","kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal10APISessionC"},{"text":".","kind":"text"},{"text":"Configuration","kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal10APISessionC13ConfigurationV"},{"text":")","kind":"text"}],"title":"setDefaultConfiguration(_:)"},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/APISession":{"url":"\/documentation\/maplayr\/apisession","kind":"symbol","navigatorTitle":[{"text":"APISession","kind":"identifier"}],"type":"topic","fragments":[{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"APISession","kind":"identifier"}],"role":"symbol","abstract":[{"text":"A session for communicating with the API.","type":"text"}],"title":"APISession","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession"},"doc://com.applayr.MapLayr/documentation/MapLayr/APISession/configuration-swift.property":{"title":"configuration","kind":"symbol","url":"\/documentation\/maplayr\/apisession\/configuration-swift.property","abstract":[{"type":"text","text":"The configuration that the session uses."}],"type":"topic","role":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/configuration-swift.property","fragments":[{"text":"let","kind":"keyword"},{"text":" ","kind":"text"},{"text":"configuration","kind":"identifier"},{"text":": ","kind":"text"},{"text":"APISession","preciseIdentifier":"s:15MapLayrInternal10APISessionC","kind":"typeIdentifier"},{"text":".","kind":"text"},{"text":"Configuration","preciseIdentifier":"s:15MapLayrInternal10APISessionC13ConfigurationV","kind":"typeIdentifier"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/APISession/init(configuration:)":{"role":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/init(configuration:)","url":"\/documentation\/maplayr\/apisession\/init(configuration:)","fragments":[{"text":"init","kind":"identifier"},{"text":"(","kind":"text"},{"text":"configuration","kind":"externalParam"},{"text":": ","kind":"text"},{"text":"APISession","preciseIdentifier":"s:15MapLayrInternal10APISessionC","kind":"typeIdentifier"},{"text":".","kind":"text"},{"text":"Configuration","preciseIdentifier":"s:15MapLayrInternal10APISessionC13ConfigurationV","kind":"typeIdentifier"},{"text":")","kind":"text"}],"kind":"symbol","title":"init(configuration:)","abstract":[{"text":"Creates a new ","type":"text"},{"type":"codeVoice","code":"APISession"},{"text":" with the provided configuration.","type":"text"}],"type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/APISession/default":{"url":"\/documentation\/maplayr\/apisession\/default","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/default","title":"default","type":"topic","kind":"symbol","role":"symbol","fragments":[{"kind":"keyword","text":"static"},{"kind":"text","text":" "},{"kind":"keyword","text":"let"},{"kind":"text","text":" "},{"kind":"identifier","text":"`default`"},{"kind":"text","text":": "},{"preciseIdentifier":"s:15MapLayrInternal10APISessionC","kind":"typeIdentifier","text":"APISession"}],"abstract":[{"type":"text","text":"Retrieves the default API session."}]}}}
+{
+  "abstract" : [
+    {
+      "text" : "A session for communicating with the API.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal10APISessionC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "APISession"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "APISession"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "APISession"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "APISession"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "You typically use the shared static ",
+              "type" : "text"
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/default",
+              "isActive" : true,
+              "type" : "reference"
+            },
+            {
+              "text" : " session, which attempts to initialise itself automatically using values from the app’s Info.plist file. Alternatively, you can override the default configuration using ",
+              "type" : "text"
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/setDefaultConfiguration(_:)",
+              "isActive" : true,
+              "type" : "reference"
+            },
+            {
+              "text" : " before the default session is accessed.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        },
+        {
+          "content" : [
+            {
+              "inlineContent" : [
+                {
+                  "text" : "",
+                  "type" : "text"
+                },
+                {
+                  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/Configuration-swift.struct",
+                  "isActive" : true,
+                  "type" : "reference"
+                },
+                {
+                  "text" : " for session configuration options.",
+                  "type" : "text"
+                }
+              ],
+              "type" : "paragraph"
+            }
+          ],
+          "name" : "See Also",
+          "style" : "note",
+          "type" : "aside"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Structures",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/Configuration-swift.struct"
+      ],
+      "title" : "Structures"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/init(configuration:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/configuration-swift.property"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/default"
+      ],
+      "title" : "Type Properties"
+    },
+    {
+      "anchor" : "Type-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/setDefaultConfiguration(_:)"
+      ],
+      "title" : "Type Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/apisession"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/APISession": {
+  "abstract" : [
+    {
+      "text" : "A session for communicating with the API.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "APISession"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "APISession"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "APISession",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/apisession"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/APISession/Configuration-swift.struct": {
+  "abstract" : [
+    {
+      "text" : "Configuration settings that control how an API session communicates with the server.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Configuration"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/Configuration-swift.struct",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Configuration"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "APISession.Configuration",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/apisession\/configuration-swift.struct"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/APISession/configuration-swift.property": {
+  "abstract" : [
+    {
+      "text" : "The configuration that the session uses.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal10APISessionC",
+      "text" : "APISession"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal10APISessionC13ConfigurationV",
+      "text" : "Configuration"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/configuration-swift.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "configuration",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/apisession\/configuration-swift.property"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/APISession/default": {
+  "abstract" : [
+    {
+      "text" : "Retrieves the default API session.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "`default`"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal10APISessionC",
+      "text" : "APISession"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/default",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "default",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/apisession\/default"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/APISession/init(configuration:)": {
+  "abstract" : [
+    {
+      "text" : "Creates a new ",
+      "type" : "text"
+    },
+    {
+      "code" : "APISession",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " with the provided configuration.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal10APISessionC",
+      "text" : "APISession"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal10APISessionC13ConfigurationV",
+      "text" : "Configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/init(configuration:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(configuration:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/apisession\/init(configuration:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/APISession/setDefaultConfiguration(_:)": {
+  "abstract" : [
+    {
+      "text" : "Configures the default API session.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setDefaultConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal10APISessionC",
+      "text" : "APISession"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal10APISessionC13ConfigurationV",
+      "text" : "Configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession\/setDefaultConfiguration(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setDefaultConfiguration(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/apisession\/setdefaultconfiguration(_:)"
+}
+}
+}

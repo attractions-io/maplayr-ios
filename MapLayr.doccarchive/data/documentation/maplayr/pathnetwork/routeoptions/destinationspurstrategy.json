@@ -1,1 +1,328 @@
-{"variants":[{"traits":[{"interfaceLanguage":"swift"}],"paths":["\/documentation\/maplayr\/pathnetwork\/routeoptions\/destinationspurstrategy"]}],"schemaVersion":{"minor":3,"major":0,"patch":0},"kind":"symbol","sections":[],"identifier":{"url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/destinationSpurStrategy","interfaceLanguage":"swift"},"abstract":[{"text":"The mechanism to use to attach the route’s destination to the path network.","type":"text"}],"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions"]]},"metadata":{"fragments":[{"kind":"keyword","text":"var"},{"kind":"text","text":" "},{"kind":"identifier","text":"destinationSpurStrategy"},{"kind":"text","text":": "},{"kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal11PathNetworkC","text":"PathNetwork"},{"kind":"text","text":"."},{"kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal11PathNetworkC12RouteOptionsV","text":"RouteOptions"},{"kind":"text","text":"."},{"kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal11PathNetworkC12RouteOptionsV20EndpointSpurStrategyO","text":"EndpointSpurStrategy"}],"role":"symbol","modules":[{"name":"MapLayr"}],"externalID":"s:15MapLayrInternal11PathNetworkC12RouteOptionsV23destinationSpurStrategyAE08EndpointiJ0Ovp","roleHeading":"Instance Property","title":"destinationSpurStrategy","symbolKind":"property"},"primaryContentSections":[{"kind":"declarations","declarations":[{"platforms":["iOS"],"languages":["swift"],"tokens":[{"kind":"keyword","text":"var"},{"kind":"text","text":" "},{"kind":"identifier","text":"destinationSpurStrategy"},{"kind":"text","text":": "},{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork","preciseIdentifier":"s:15MapLayrInternal11PathNetworkC","kind":"typeIdentifier","text":"PathNetwork"},{"kind":"text","text":"."},{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions","preciseIdentifier":"s:15MapLayrInternal11PathNetworkC12RouteOptionsV","kind":"typeIdentifier","text":"RouteOptions"},{"kind":"text","text":"."},{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/EndpointSpurStrategy","preciseIdentifier":"s:15MapLayrInternal11PathNetworkC12RouteOptionsV20EndpointSpurStrategyO","kind":"typeIdentifier","text":"EndpointSpurStrategy"}]}]}],"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork/RouteOptions/EndpointSpurStrategy":{"abstract":[{"type":"text","text":"The possible strategies to use to attach a route endpoint to the path network."}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/EndpointSpurStrategy","type":"topic","url":"\/documentation\/maplayr\/pathnetwork\/routeoptions\/endpointspurstrategy","kind":"symbol","role":"symbol","fragments":[{"kind":"keyword","text":"enum"},{"kind":"text","text":" "},{"kind":"identifier","text":"EndpointSpurStrategy"}],"navigatorTitle":[{"kind":"identifier","text":"EndpointSpurStrategy"}],"title":"PathNetwork.RouteOptions.EndpointSpurStrategy"},"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork/RouteOptions/destinationSpurStrategy":{"title":"destinationSpurStrategy","fragments":[{"kind":"keyword","text":"var"},{"kind":"text","text":" "},{"kind":"identifier","text":"destinationSpurStrategy"},{"kind":"text","text":": "},{"kind":"typeIdentifier","text":"PathNetwork","preciseIdentifier":"s:15MapLayrInternal11PathNetworkC"},{"kind":"text","text":"."},{"kind":"typeIdentifier","text":"RouteOptions","preciseIdentifier":"s:15MapLayrInternal11PathNetworkC12RouteOptionsV"},{"kind":"text","text":"."},{"kind":"typeIdentifier","text":"EndpointSpurStrategy","preciseIdentifier":"s:15MapLayrInternal11PathNetworkC12RouteOptionsV20EndpointSpurStrategyO"}],"type":"topic","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/destinationSpurStrategy","url":"\/documentation\/maplayr\/pathnetwork\/routeoptions\/destinationspurstrategy","abstract":[{"text":"The mechanism to use to attach the route’s destination to the path network.","type":"text"}],"kind":"symbol","role":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork/RouteOptions":{"title":"PathNetwork.RouteOptions","abstract":[{"text":"Options that control how routes are calculated through the path network.","type":"text"}],"fragments":[{"kind":"keyword","text":"struct"},{"kind":"text","text":" "},{"kind":"identifier","text":"RouteOptions"}],"navigatorTitle":[{"kind":"identifier","text":"RouteOptions"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions","url":"\/documentation\/maplayr\/pathnetwork\/routeoptions","kind":"symbol","type":"topic","role":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork":{"fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"PathNetwork"}],"type":"topic","navigatorTitle":[{"kind":"identifier","text":"PathNetwork"}],"kind":"symbol","abstract":[{"type":"text","text":"A network of paths on a map."}],"role":"symbol","url":"\/documentation\/maplayr\/pathnetwork","title":"PathNetwork","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork"}}}
+{
+  "abstract" : [
+    {
+      "text" : "The mechanism to use to attach the route’s destination to the path network.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/destinationSpurStrategy"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal11PathNetworkC12RouteOptionsV23destinationSpurStrategyAE08EndpointiJ0Ovp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "destinationSpurStrategy"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15MapLayrInternal11PathNetworkC",
+        "text" : "PathNetwork"
+      },
+      {
+        "kind" : "text",
+        "text" : "."
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15MapLayrInternal11PathNetworkC12RouteOptionsV",
+        "text" : "RouteOptions"
+      },
+      {
+        "kind" : "text",
+        "text" : "."
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15MapLayrInternal11PathNetworkC12RouteOptionsV20EndpointSpurStrategyO",
+        "text" : "EndpointSpurStrategy"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "destinationSpurStrategy"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "destinationSpurStrategy"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15MapLayrInternal11PathNetworkC",
+              "text" : "PathNetwork"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15MapLayrInternal11PathNetworkC12RouteOptionsV",
+              "text" : "RouteOptions"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/EndpointSpurStrategy",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15MapLayrInternal11PathNetworkC12RouteOptionsV20EndpointSpurStrategyO",
+              "text" : "EndpointSpurStrategy"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/pathnetwork\/routeoptions\/destinationspurstrategy"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork": {
+  "abstract" : [
+    {
+      "text" : "A network of paths on a map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PathNetwork"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PathNetwork"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PathNetwork",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/pathnetwork"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork/RouteOptions": {
+  "abstract" : [
+    {
+      "text" : "Options that control how routes are calculated through the path network.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RouteOptions"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RouteOptions"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PathNetwork.RouteOptions",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/pathnetwork\/routeoptions"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork/RouteOptions/EndpointSpurStrategy": {
+  "abstract" : [
+    {
+      "text" : "The possible strategies to use to attach a route endpoint to the path network.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "EndpointSpurStrategy"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/EndpointSpurStrategy",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "EndpointSpurStrategy"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PathNetwork.RouteOptions.EndpointSpurStrategy",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/pathnetwork\/routeoptions\/endpointspurstrategy"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork/RouteOptions/destinationSpurStrategy": {
+  "abstract" : [
+    {
+      "text" : "The mechanism to use to attach the route’s destination to the path network.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "destinationSpurStrategy"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal11PathNetworkC",
+      "text" : "PathNetwork"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal11PathNetworkC12RouteOptionsV",
+      "text" : "RouteOptions"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal11PathNetworkC12RouteOptionsV20EndpointSpurStrategyO",
+      "text" : "EndpointSpurStrategy"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/destinationSpurStrategy",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "destinationSpurStrategy",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/pathnetwork\/routeoptions\/destinationspurstrategy"
+}
+}
+}

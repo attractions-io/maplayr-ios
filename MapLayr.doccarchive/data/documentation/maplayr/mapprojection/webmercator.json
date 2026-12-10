@@ -1,1 +1,231 @@
-{"variants":[{"paths":["\/documentation\/maplayr\/mapprojection\/webmercator"],"traits":[{"interfaceLanguage":"swift"}]}],"sections":[],"abstract":[{"type":"text","text":"The standard Web Mercator projection."}],"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection"]]},"identifier":{"interfaceLanguage":"swift","url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/webMercator"},"kind":"symbol","metadata":{"extendedModule":"MapGeometry","fragments":[{"text":"static","kind":"keyword"},{"text":" ","kind":"text"},{"text":"let","kind":"keyword"},{"text":" ","kind":"text"},{"text":"webMercator","kind":"identifier"},{"text":": ","kind":"text"},{"preciseIdentifier":"s:11MapGeometry0A10ProjectionV","text":"MapProjection","kind":"typeIdentifier"}],"modules":[{"name":"MapLayr","relatedModules":["MapGeometry"]}],"title":"webMercator","externalID":"s:11MapGeometry0A10ProjectionV11webMercatorACvpZ","roleHeading":"Type Property","role":"symbol","symbolKind":"property"},"schemaVersion":{"major":0,"minor":3,"patch":0},"primaryContentSections":[{"kind":"declarations","declarations":[{"tokens":[{"kind":"keyword","text":"static"},{"kind":"text","text":" "},{"kind":"keyword","text":"let"},{"kind":"text","text":" "},{"kind":"identifier","text":"webMercator"},{"kind":"text","text":": "},{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection","kind":"typeIdentifier","preciseIdentifier":"s:11MapGeometry0A10ProjectionV","text":"MapProjection"}],"languages":["swift"],"platforms":["iOS"]}]}],"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection/webMercator":{"role":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/webMercator","title":"webMercator","abstract":[{"type":"text","text":"The standard Web Mercator projection."}],"type":"topic","url":"\/documentation\/maplayr\/mapprojection\/webmercator","kind":"symbol","fragments":[{"kind":"keyword","text":"static"},{"kind":"text","text":" "},{"kind":"keyword","text":"let"},{"kind":"text","text":" "},{"kind":"identifier","text":"webMercator"},{"kind":"text","text":": "},{"preciseIdentifier":"s:11MapGeometry0A10ProjectionV","kind":"typeIdentifier","text":"MapProjection"}]},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection":{"kind":"symbol","abstract":[{"type":"text","text":"Represents a method of projecting some coordinates onto a map and vice versa."}],"fragments":[{"kind":"keyword","text":"struct"},{"kind":"text","text":" "},{"kind":"identifier","text":"MapProjection"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection","title":"MapProjection","url":"\/documentation\/maplayr\/mapprojection","type":"topic","role":"symbol","navigatorTitle":[{"kind":"identifier","text":"MapProjection"}]}}}
+{
+  "abstract" : [
+    {
+      "text" : "The standard Web Mercator projection.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/webMercator"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "extendedModule" : "MapGeometry",
+    "externalID" : "s:11MapGeometry0A10ProjectionV11webMercatorACvpZ",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "static"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "webMercator"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:11MapGeometry0A10ProjectionV",
+        "text" : "MapProjection"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr",
+        "relatedModules" : [
+          "MapGeometry"
+        ]
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Type Property",
+    "symbolKind" : "property",
+    "title" : "webMercator"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "static"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "webMercator"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:11MapGeometry0A10ProjectionV",
+              "text" : "MapProjection"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/mapprojection\/webmercator"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection": {
+  "abstract" : [
+    {
+      "text" : "Represents a method of projecting some coordinates onto a map and vice versa.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MapProjection"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MapProjection"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapProjection",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapprojection"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapProjection/webMercator": {
+  "abstract" : [
+    {
+      "text" : "The standard Web Mercator projection.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "webMercator"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry0A10ProjectionV",
+      "text" : "MapProjection"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapProjection\/webMercator",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "webMercator",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapprojection\/webmercator"
+}
+}
+}

@@ -1,1 +1,290 @@
-{"primaryContentSections":[{"kind":"declarations","declarations":[{"platforms":["iOS"],"tokens":[{"text":"@","kind":"attribute"},{"text":"MainActor","preciseIdentifier":"s:ScM","kind":"attribute"},{"text":" ","kind":"text"},{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"colorTransformationMode","kind":"identifier"},{"text":": ","kind":"text"},{"text":"MapView","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView","preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView","kind":"typeIdentifier"},{"text":".","kind":"text"},{"text":"ColorTransformationMode","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/ColorTransformationMode-swift.enum","preciseIdentifier":"s:15MapLayrInternal0A4ViewC23ColorTransformationModeO","kind":"typeIdentifier"},{"text":" { ","kind":"text"},{"text":"get","kind":"keyword"},{"text":" }","kind":"text"}],"languages":["swift"]}]}],"metadata":{"externalID":"s:15MapLayrInternal0A4ViewC23colorTransformationModeAC05ColorfG0Ovp","modules":[{"name":"MapLayr"}],"role":"symbol","title":"colorTransformationMode","roleHeading":"Instance Property","fragments":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"colorTransformationMode","kind":"identifier"},{"text":": ","kind":"text"},{"preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView","text":"MapView","kind":"typeIdentifier"},{"text":".","kind":"text"},{"preciseIdentifier":"s:15MapLayrInternal0A4ViewC23ColorTransformationModeO","text":"ColorTransformationMode","kind":"typeIdentifier"}],"symbolKind":"property"},"variants":[{"paths":["\/documentation\/maplayr\/mapview\/colortransformationmode-swift.property"],"traits":[{"interfaceLanguage":"swift"}]}],"kind":"symbol","sections":[],"abstract":[{"type":"text","text":"The resolved mode used for determining what the colour transformation phase should be."}],"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView"]]},"schemaVersion":{"patch":0,"major":0,"minor":3},"identifier":{"url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/colorTransformationMode-swift.property","interfaceLanguage":"swift"},"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/MapView/ColorTransformationMode-swift.enum":{"kind":"symbol","title":"MapView.ColorTransformationMode","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/ColorTransformationMode-swift.enum","type":"topic","url":"\/documentation\/maplayr\/mapview\/colortransformationmode-swift.enum","role":"symbol","fragments":[{"text":"enum","kind":"keyword"},{"text":" ","kind":"text"},{"text":"ColorTransformationMode","kind":"identifier"}],"navigatorTitle":[{"text":"ColorTransformationMode","kind":"identifier"}],"abstract":[{"text":"The possible modes for determining the colour transformation phase.","type":"text"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/MapView":{"fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"MapView"}],"type":"topic","role":"symbol","abstract":[{"type":"text","text":"A view which displays interactive map content."}],"title":"MapView","url":"\/documentation\/maplayr\/mapview","navigatorTitle":[{"kind":"identifier","text":"MapView"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView","kind":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/MapView/colorTransformationMode-swift.property":{"title":"colorTransformationMode","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/colorTransformationMode-swift.property","fragments":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"colorTransformationMode","kind":"identifier"},{"text":": ","kind":"text"},{"text":"MapView","preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView","kind":"typeIdentifier"},{"text":".","kind":"text"},{"text":"ColorTransformationMode","preciseIdentifier":"s:15MapLayrInternal0A4ViewC23ColorTransformationModeO","kind":"typeIdentifier"}],"abstract":[{"type":"text","text":"The resolved mode used for determining what the colour transformation phase should be."}],"type":"topic","role":"symbol","kind":"symbol","url":"\/documentation\/maplayr\/mapview\/colortransformationmode-swift.property"}}}
+{
+  "abstract" : [
+    {
+      "text" : "The resolved mode used for determining what the colour transformation phase should be.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/colorTransformationMode-swift.property"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal0A4ViewC23colorTransformationModeAC05ColorfG0Ovp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "colorTransformationMode"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+        "text" : "MapView"
+      },
+      {
+        "kind" : "text",
+        "text" : "."
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15MapLayrInternal0A4ViewC23ColorTransformationModeO",
+        "text" : "ColorTransformationMode"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "colorTransformationMode"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "colorTransformationMode"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+              "text" : "MapView"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/ColorTransformationMode-swift.enum",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15MapLayrInternal0A4ViewC23ColorTransformationModeO",
+              "text" : "ColorTransformationMode"
+            },
+            {
+              "kind" : "text",
+              "text" : " { "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "get"
+            },
+            {
+              "kind" : "text",
+              "text" : " }"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/mapview\/colortransformationmode-swift.property"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapView": {
+  "abstract" : [
+    {
+      "text" : "A view which displays interactive map content.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MapView"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MapView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapView",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapview"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapView/ColorTransformationMode-swift.enum": {
+  "abstract" : [
+    {
+      "text" : "The possible modes for determining the colour transformation phase.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ColorTransformationMode"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/ColorTransformationMode-swift.enum",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ColorTransformationMode"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MapView.ColorTransformationMode",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapview\/colortransformationmode-swift.enum"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MapView/colorTransformationMode-swift.property": {
+  "abstract" : [
+    {
+      "text" : "The resolved mode used for determining what the colour transformation phase should be.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "colorTransformationMode"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+      "text" : "MapView"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal0A4ViewC23ColorTransformationModeO",
+      "text" : "ColorTransformationMode"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MapView\/colorTransformationMode-swift.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "colorTransformationMode",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/mapview\/colortransformationmode-swift.property"
+}
+}
+}

@@ -1,1 +1,245 @@
-{"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/EndpointSpurStrategy"]]},"kind":"symbol","identifier":{"interfaceLanguage":"swift","url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/EndpointSpurStrategy\/straight"},"abstract":[{"text":"A straight line is inserted from the requested coordinates to the nearest path.","type":"text"}],"metadata":{"role":"symbol","roleHeading":"Case","externalID":"s:15MapLayrInternal11PathNetworkC12RouteOptionsV20EndpointSpurStrategyO8straightyA2GmF","symbolKind":"case","modules":[{"name":"MapLayr"}],"title":"PathNetwork.RouteOptions.EndpointSpurStrategy.straight","fragments":[{"kind":"keyword","text":"case"},{"kind":"text","text":" "},{"kind":"identifier","text":"straight"}]},"variants":[{"traits":[{"interfaceLanguage":"swift"}],"paths":["\/documentation\/maplayr\/pathnetwork\/routeoptions\/endpointspurstrategy\/straight"]}],"schemaVersion":{"patch":0,"major":0,"minor":3},"primaryContentSections":[{"declarations":[{"platforms":["iOS"],"languages":["swift"],"tokens":[{"text":"case","kind":"keyword"},{"text":" ","kind":"text"},{"text":"straight","kind":"identifier"}]}],"kind":"declarations"}],"sections":[],"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork/RouteOptions/EndpointSpurStrategy/straight":{"type":"topic","title":"PathNetwork.RouteOptions.EndpointSpurStrategy.straight","role":"symbol","url":"\/documentation\/maplayr\/pathnetwork\/routeoptions\/endpointspurstrategy\/straight","abstract":[{"text":"A straight line is inserted from the requested coordinates to the nearest path.","type":"text"}],"kind":"symbol","fragments":[{"text":"case","kind":"keyword"},{"text":" ","kind":"text"},{"text":"straight","kind":"identifier"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/EndpointSpurStrategy\/straight"},"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork/RouteOptions/EndpointSpurStrategy":{"abstract":[{"type":"text","text":"The possible strategies to use to attach a route endpoint to the path network."}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/EndpointSpurStrategy","type":"topic","url":"\/documentation\/maplayr\/pathnetwork\/routeoptions\/endpointspurstrategy","kind":"symbol","role":"symbol","fragments":[{"kind":"keyword","text":"enum"},{"kind":"text","text":" "},{"kind":"identifier","text":"EndpointSpurStrategy"}],"navigatorTitle":[{"kind":"identifier","text":"EndpointSpurStrategy"}],"title":"PathNetwork.RouteOptions.EndpointSpurStrategy"},"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork":{"fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"PathNetwork"}],"type":"topic","navigatorTitle":[{"kind":"identifier","text":"PathNetwork"}],"kind":"symbol","abstract":[{"type":"text","text":"A network of paths on a map."}],"role":"symbol","url":"\/documentation\/maplayr\/pathnetwork","title":"PathNetwork","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork"},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork/RouteOptions":{"title":"PathNetwork.RouteOptions","abstract":[{"text":"Options that control how routes are calculated through the path network.","type":"text"}],"fragments":[{"kind":"keyword","text":"struct"},{"kind":"text","text":" "},{"kind":"identifier","text":"RouteOptions"}],"navigatorTitle":[{"kind":"identifier","text":"RouteOptions"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions","url":"\/documentation\/maplayr\/pathnetwork\/routeoptions","kind":"symbol","type":"topic","role":"symbol"}}}
+{
+  "abstract" : [
+    {
+      "text" : "A straight line is inserted from the requested coordinates to the nearest path.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/EndpointSpurStrategy"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/EndpointSpurStrategy\/straight"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal11PathNetworkC12RouteOptionsV20EndpointSpurStrategyO8straightyA2GmF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "case"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "straight"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Case",
+    "symbolKind" : "case",
+    "title" : "PathNetwork.RouteOptions.EndpointSpurStrategy.straight"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "case"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "straight"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/pathnetwork\/routeoptions\/endpointspurstrategy\/straight"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork": {
+  "abstract" : [
+    {
+      "text" : "A network of paths on a map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PathNetwork"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PathNetwork"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PathNetwork",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/pathnetwork"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork/RouteOptions": {
+  "abstract" : [
+    {
+      "text" : "Options that control how routes are calculated through the path network.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RouteOptions"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RouteOptions"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PathNetwork.RouteOptions",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/pathnetwork\/routeoptions"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork/RouteOptions/EndpointSpurStrategy": {
+  "abstract" : [
+    {
+      "text" : "The possible strategies to use to attach a route endpoint to the path network.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "EndpointSpurStrategy"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/EndpointSpurStrategy",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "EndpointSpurStrategy"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PathNetwork.RouteOptions.EndpointSpurStrategy",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/pathnetwork\/routeoptions\/endpointspurstrategy"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork/RouteOptions/EndpointSpurStrategy/straight": {
+  "abstract" : [
+    {
+      "text" : "A straight line is inserted from the requested coordinates to the nearest path.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "straight"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork\/RouteOptions\/EndpointSpurStrategy\/straight",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PathNetwork.RouteOptions.EndpointSpurStrategy.straight",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/pathnetwork\/routeoptions\/endpointspurstrategy\/straight"
+}
+}
+}

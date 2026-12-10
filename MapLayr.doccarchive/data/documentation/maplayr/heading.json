@@ -1,1 +1,273 @@
-{"metadata":{"roleHeading":"Structure","fragments":[{"kind":"keyword","text":"struct"},{"kind":"text","text":" "},{"kind":"identifier","text":"Heading"}],"navigatorTitle":[{"text":"Heading","kind":"identifier"}],"role":"symbol","modules":[{"name":"MapLayr"}],"symbolKind":"struct","externalID":"s:15MapLayrInternal7HeadingV","title":"Heading"},"topicSections":[{"generated":true,"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Heading\/Equatable-Implementations"],"title":"Default Implementations","anchor":"Default-Implementations"}],"seeAlsoSections":[{"generated":true,"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/User-Location","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Position"],"anchor":"Showing-the-Users-Location","title":"Showing the User’s Location"}],"identifier":{"interfaceLanguage":"swift","url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Heading"},"kind":"symbol","primaryContentSections":[{"declarations":[{"tokens":[{"text":"struct","kind":"keyword"},{"text":" ","kind":"text"},{"text":"Heading","kind":"identifier"}],"languages":["swift"],"platforms":["iOS"]}],"kind":"declarations"}],"variants":[{"paths":["\/documentation\/maplayr\/heading"],"traits":[{"interfaceLanguage":"swift"}]}],"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr"]]},"relationshipsSections":[{"type":"conformsTo","kind":"relationships","identifiers":["doc:\/\/com.applayr.MapLayr\/SQ"],"title":"Conforms To"}],"schemaVersion":{"patch":0,"minor":3,"major":0},"sections":[],"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker":{"type":"topic","title":"UserLocationMarker","abstract":[{"text":"A marker that can represent the user’s location and orientation.","type":"text"}],"url":"\/documentation\/maplayr\/userlocationmarker","role":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker","navigatorTitle":[{"kind":"identifier","text":"UserLocationMarker"}],"kind":"symbol","fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"UserLocationMarker"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/Heading":{"abstract":[],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Heading","role":"symbol","navigatorTitle":[{"text":"Heading","kind":"identifier"}],"url":"\/documentation\/maplayr\/heading","fragments":[{"text":"struct","kind":"keyword"},{"text":" ","kind":"text"},{"text":"Heading","kind":"identifier"}],"title":"Heading","kind":"symbol","type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/Heading/Equatable-Implementations":{"type":"topic","abstract":[],"title":"Equatable Implementations","url":"\/documentation\/maplayr\/heading\/equatable-implementations","role":"collectionGroup","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Heading\/Equatable-Implementations","kind":"article"},"doc://com.applayr.MapLayr/documentation/MapLayr/Position":{"fragments":[{"kind":"keyword","text":"struct"},{"kind":"text","text":" "},{"kind":"identifier","text":"Position"}],"url":"\/documentation\/maplayr\/position","navigatorTitle":[{"kind":"identifier","text":"Position"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Position","abstract":[{"type":"text","text":"Sensor-derived multilevel coordinates."}],"type":"topic","kind":"symbol","role":"symbol","title":"Position"},"doc://com.applayr.MapLayr/documentation/MapLayr/User-Location":{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/User-Location","type":"topic","title":"Showing the User’s Location","role":"article","url":"\/documentation\/maplayr\/user-location","kind":"article","abstract":[{"text":"Display and track the user’s current location on your map.","type":"text"}]},"doc://com.applayr.MapLayr/SQ":{"identifier":"doc:\/\/com.applayr.MapLayr\/SQ","type":"unresolvable","title":"Swift.Equatable"}}}
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Heading"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal7HeadingV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "Heading"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "Heading"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "Heading"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "Heading"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/SQ"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Showing-the-Users-Location",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/User-Location",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Position"
+      ],
+      "title" : "Showing the User’s Location"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Heading\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/heading"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/SQ": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Heading": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Heading"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Heading",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Heading"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Heading",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/heading"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Heading/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Heading\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/heading\/equatable-implementations"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Position": {
+  "abstract" : [
+    {
+      "text" : "Sensor-derived multilevel coordinates.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Position"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Position",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Position"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Position",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/position"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/User-Location": {
+  "abstract" : [
+    {
+      "text" : "Display and track the user’s current location on your map.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/User-Location",
+  "kind" : "article",
+  "role" : "article",
+  "title" : "Showing the User’s Location",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/user-location"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/UserLocationMarker": {
+  "abstract" : [
+    {
+      "text" : "A marker that can represent the user’s location and orientation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "UserLocationMarker"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/UserLocationMarker",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "UserLocationMarker"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "UserLocationMarker",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/userlocationmarker"
+}
+}
+}

@@ -2,7 +2,32 @@
 
 Notable changes to MapLayr for iOS will be kept in this file. MapLayr uses semantic versioning: expect breaking changes before 1.0.
 
-## 0.15
+## [0.16.0]
+
+### Added
+
+- Maps can now display 3D models included in the map bundle.
+- Added `TileSet.modelSource` and `TileSet.ModelResult`, which give a tile's glTF models: `positionedAssets` are placed on the map, and `referencedAssets` are the meshes and textures they share.
+- Added `MapView.playAnimation(named:)`, which plays a loaded animation.
+- Added `showWireframeModels`, which draws 3D models as wireframes.
+- Added `ReactiveRoute.LocationType.coordinates(_:)` and `mapPoint(_:)` functions, which take a `Coordinates` or `MapPoint` without a level.
+
+### Changed
+
+- MapLayr now requires iOS 15 or later.
+- `TileSet.Result` has been renamed to `TileSet.TileResult`, which `TileSet.tileSource` now returns.
+- `TileSet`'s initialiser has a new `modelSource` parameter.
+
+### Removed
+
+- Removed `TileSet.reload()`.
+- Removed `MapData`'s public initialisers.
+
+### Fixed
+
+- The CocoaPods pod compiles the `MapLayr` module's Swift files, and stops when a framework download fails.
+
+## [0.15]
 
 ### Breaking Changes
 

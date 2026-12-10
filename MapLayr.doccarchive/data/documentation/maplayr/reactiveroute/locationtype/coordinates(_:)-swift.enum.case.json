@@ -1,0 +1,327 @@
+{
+  "abstract" : [
+    {
+      "text" : "The location is some static multilevel coordinates.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/LocationType"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/LocationType\/coordinates(_:)-swift.enum.case"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal13ReactiveRouteC12LocationTypeO11coordinatesyAeA21MultilevelCoordinatesVcAEmF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "case"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "coordinates"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15MapLayrInternal21MultilevelCoordinatesV",
+        "text" : "MultilevelCoordinates"
+      },
+      {
+        "kind" : "text",
+        "text" : ")"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Case",
+    "symbolKind" : "case",
+    "title" : "ReactiveRoute.LocationType.coordinates(_:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "case"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "coordinates"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MultilevelCoordinates",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15MapLayrInternal21MultilevelCoordinatesV",
+              "text" : "MultilevelCoordinates"
+            },
+            {
+              "kind" : "text",
+              "text" : ")"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/reactiveroute\/locationtype\/coordinates(_:)-swift.enum.case"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/MultilevelCoordinates": {
+  "abstract" : [
+    {
+      "text" : "A latitude and longitude pair, along with an optional level ID to indicate what level the coordinates correspond to.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MultilevelCoordinates"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/MultilevelCoordinates",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MultilevelCoordinates"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MultilevelCoordinates",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/multilevelcoordinates"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute": {
+  "abstract" : [
+    {
+      "text" : "A wrapper for a ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : " which can update based on the route calculation parameters.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ReactiveRoute"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ReactiveRoute"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ReactiveRoute",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/LocationType": {
+  "abstract" : [
+    {
+      "text" : "The type of the route origin or destinations.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "LocationType"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/LocationType",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "LocationType"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ReactiveRoute.LocationType",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute\/locationtype"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/LocationType/coordinates(_:)-swift.enum.case": {
+  "abstract" : [
+    {
+      "text" : "The location is some static multilevel coordinates.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "coordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal21MultilevelCoordinatesV",
+      "text" : "MultilevelCoordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/LocationType\/coordinates(_:)-swift.enum.case",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ReactiveRoute.LocationType.coordinates(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute\/locationtype\/coordinates(_:)-swift.enum.case"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Route": {
+  "abstract" : [
+    {
+      "text" : "A route on the map, typically as returned by the shortest path network.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Route"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Route"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Route",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/route"
+}
+}
+}

@@ -1,1 +1,1242 @@
-{"variants":[{"paths":["\/documentation\/maplayr\/labeledannotationicon"],"traits":[{"interfaceLanguage":"swift"}]}],"relationshipsSections":[{"kind":"relationships","identifiers":["doc:\/\/com.applayr.MapLayr\/objc(cs)UIView"],"title":"Inherits From","type":"inheritsFrom"},{"kind":"relationships","identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationView","doc:\/\/com.applayr.MapLayr\/objc(pl)NSCoding","doc:\/\/com.applayr.MapLayr\/objc(pl)NSObject","doc:\/\/com.applayr.MapLayr\/objc(pl)CALayerDelegate","doc:\/\/com.applayr.MapLayr\/s7CVarArgP","doc:\/\/com.applayr.MapLayr\/s28CustomDebugStringConvertibleP","doc:\/\/com.applayr.MapLayr\/s23CustomStringConvertibleP","doc:\/\/com.applayr.MapLayr\/SQ","doc:\/\/com.applayr.MapLayr\/SH","doc:\/\/com.applayr.MapLayr\/objc(pl)UIAccessibilityIdentification","doc:\/\/com.applayr.MapLayr\/objc(pl)UIActivityItemsConfigurationProviding","doc:\/\/com.applayr.MapLayr\/objc(pl)UIAppearance","doc:\/\/com.applayr.MapLayr\/objc(pl)UIAppearanceContainer","doc:\/\/com.applayr.MapLayr\/objc(pl)UICoordinateSpace","doc:\/\/com.applayr.MapLayr\/objc(pl)UIDynamicItem","doc:\/\/com.applayr.MapLayr\/objc(pl)UIFocusEnvironment","doc:\/\/com.applayr.MapLayr\/objc(pl)UIFocusItem","doc:\/\/com.applayr.MapLayr\/objc(pl)UIFocusItemContainer","doc:\/\/com.applayr.MapLayr\/objc(pl)UILargeContentViewerItem","doc:\/\/com.applayr.MapLayr\/objc(pl)UIPasteConfigurationSupporting","doc:\/\/com.applayr.MapLayr\/objc(pl)UIPopoverPresentationControllerSourceItem","doc:\/\/com.applayr.MapLayr\/objc(pl)UIResponderStandardEditActions","doc:\/\/com.applayr.MapLayr\/5UIKit23UITraitChangeObservableP","doc:\/\/com.applayr.MapLayr\/objc(pl)UITraitEnvironment","doc:\/\/com.applayr.MapLayr\/objc(pl)UIUserActivityRestoring"],"title":"Conforms To","type":"conformsTo"}],"topicSections":[{"generated":true,"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/init(coder:)","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/init(icon:text:)"],"title":"Initializers","anchor":"Initializers"},{"generated":true,"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/imageView","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/isHighlighted","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/isSelectable","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/label","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/maxLabelWidth","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/spacing"],"title":"Instance Properties","anchor":"Instance-Properties"},{"generated":true,"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/didPosition(inside:)","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/didUpdateSelection(isSelected:)","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/layoutSubviews()","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/point(inside:with:)"],"title":"Instance Methods","anchor":"Instance-Methods"}],"kind":"symbol","schemaVersion":{"major":0,"minor":3,"patch":0},"identifier":{"url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon","interfaceLanguage":"swift"},"sections":[],"metadata":{"symbolKind":"class","modules":[{"name":"MapLayr"}],"roleHeading":"Class","externalID":"c:@M@MapLayrInternal@objc(cs)LabeledAnnotationIcon","role":"symbol","title":"LabeledAnnotationIcon","fragments":[{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"LabeledAnnotationIcon","kind":"identifier"}],"navigatorTitle":[{"text":"LabeledAnnotationIcon","kind":"identifier"}]},"abstract":[{"type":"text","text":"A coordinate annotation view which displays an icon and\/or label."}],"seeAlsoSections":[{"generated":true,"identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Annotations","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayer","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayerDelegate","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationView","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/AnnotationLabel","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/computeSmallestCircle(coordinates:)-6fzx3","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/computeSmallestCircle(coordinates:)-2cpff"],"title":"Adding Annotations","anchor":"Adding-Annotations"}],"primaryContentSections":[{"kind":"declarations","declarations":[{"platforms":["iOS"],"tokens":[{"text":"@","kind":"attribute"},{"preciseIdentifier":"s:ScM","text":"MainActor","kind":"attribute"},{"text":" ","kind":"text"},{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"LabeledAnnotationIcon","kind":"identifier"}],"languages":["swift"]}]},{"kind":"content","content":[{"level":2,"anchor":"overview","text":"Overview","type":"heading"},{"inlineContent":[{"type":"text","text":"If an icon is specified, the centrepoint of the icon appears over the coordinates, with an optional label appearing below. If only a label is available, the centrepoint of the label appears over the coordinates instead."}],"type":"paragraph"},{"inlineContent":[{"type":"text","text":"The hit area of the annotation icon doesn’t include the label, unless an icon wasn’t provided. Subclasses can override "},{"type":"reference","isActive":true,"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/point(inside:with:)"},{"type":"text","text":" to alter this behaviour."}],"type":"paragraph"}]}],"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr"]]},"references":{"doc://com.applayr.MapLayr/objc(pl)UICoordinateSpace":{"identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)UICoordinateSpace","title":"UIKit.UICoordinateSpace","type":"unresolvable"},"doc://com.applayr.MapLayr/objc(pl)UILargeContentViewerItem":{"identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)UILargeContentViewerItem","type":"unresolvable","title":"UIKit.UILargeContentViewerItem"},"doc://com.applayr.MapLayr/objc(pl)UIUserActivityRestoring":{"identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)UIUserActivityRestoring","title":"UIKit.UIUserActivityRestoring","type":"unresolvable"},"doc://com.applayr.MapLayr/SQ":{"identifier":"doc:\/\/com.applayr.MapLayr\/SQ","type":"unresolvable","title":"Swift.Equatable"},"doc://com.applayr.MapLayr/objc(pl)UIAccessibilityIdentification":{"identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)UIAccessibilityIdentification","title":"UIKit.UIAccessibilityIdentification","type":"unresolvable"},"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/isSelectable":{"title":"isSelectable","abstract":[{"text":"Determines whether the annotation view can be selected by user interaction.","type":"text"}],"type":"topic","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/isSelectable","fragments":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"isSelectable","kind":"identifier"},{"text":": ","kind":"text"},{"text":"Bool","kind":"typeIdentifier","preciseIdentifier":"s:Sb"}],"kind":"symbol","role":"symbol","url":"\/documentation\/maplayr\/labeledannotationicon\/isselectable"},"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/isHighlighted":{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/isHighlighted","fragments":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"isHighlighted","kind":"identifier"},{"text":": ","kind":"text"},{"text":"Bool","kind":"typeIdentifier","preciseIdentifier":"s:Sb"}],"kind":"symbol","role":"symbol","url":"\/documentation\/maplayr\/labeledannotationicon\/ishighlighted","abstract":[{"type":"text","text":"Whether the annotation is drawn with a highlight."}],"title":"isHighlighted","type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/imageView":{"title":"imageView","role":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/imageView","url":"\/documentation\/maplayr\/labeledannotationicon\/imageview","abstract":[{"text":"The image view use to render the icon.","type":"text"}],"kind":"symbol","fragments":[{"kind":"keyword","text":"let"},{"kind":"text","text":" "},{"kind":"identifier","text":"imageView"},{"kind":"text","text":": "},{"kind":"typeIdentifier","preciseIdentifier":"c:objc(cs)UIImageView","text":"UIImageView"}],"type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/point(inside:with:)":{"kind":"symbol","url":"\/documentation\/maplayr\/labeledannotationicon\/point(inside:with:)","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/point(inside:with:)","abstract":[],"type":"topic","title":"point(inside:with:)","fragments":[{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"point","kind":"identifier"},{"text":"(","kind":"text"},{"text":"inside","kind":"externalParam"},{"text":": ","kind":"text"},{"preciseIdentifier":"c:@S@CGPoint","text":"CGPoint","kind":"typeIdentifier"},{"text":", ","kind":"text"},{"text":"with","kind":"externalParam"},{"text":": ","kind":"text"},{"preciseIdentifier":"c:objc(cs)UIEvent","text":"UIEvent","kind":"typeIdentifier"},{"text":"?) -> ","kind":"text"},{"preciseIdentifier":"s:Sb","text":"Bool","kind":"typeIdentifier"}],"role":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/didPosition(inside:)":{"url":"\/documentation\/maplayr\/labeledannotationicon\/didposition(inside:)","kind":"symbol","type":"topic","fragments":[{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"didPosition","kind":"identifier"},{"text":"(","kind":"text"},{"text":"inside","kind":"externalParam"},{"text":": ","kind":"text"},{"text":"MapView","preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)MapView","kind":"typeIdentifier"},{"text":")","kind":"text"}],"role":"symbol","abstract":[{"type":"text","text":"Called when the annotation view’s position has been updated within the map view’s coordinate space."}],"title":"didPosition(inside:)","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/didPosition(inside:)"},"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/maxLabelWidth":{"type":"topic","url":"\/documentation\/maplayr\/labeledannotationicon\/maxlabelwidth","title":"maxLabelWidth","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/maxLabelWidth","fragments":[{"kind":"keyword","text":"var"},{"kind":"text","text":" "},{"kind":"identifier","text":"maxLabelWidth"},{"kind":"text","text":": "},{"kind":"typeIdentifier","text":"CGFloat","preciseIdentifier":"s:14CoreFoundation7CGFloatV"}],"kind":"symbol","abstract":[{"type":"text","text":"The maximum width of a label"}],"role":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/CoordinateAnnotationView":{"url":"\/documentation\/maplayr\/coordinateannotationview","type":"topic","title":"CoordinateAnnotationView","kind":"symbol","fragments":[{"kind":"keyword","text":"protocol"},{"kind":"text","text":" "},{"kind":"identifier","text":"CoordinateAnnotationView"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationView","navigatorTitle":[{"kind":"identifier","text":"CoordinateAnnotationView"}],"role":"symbol","abstract":[{"text":"A protocol that defines a view which can be displayed at specific coordinates on the map.","type":"text"}]},"doc://com.applayr.MapLayr/objc(cs)UIView":{"identifier":"doc:\/\/com.applayr.MapLayr\/objc(cs)UIView","type":"unresolvable","title":"UIKit.UIView"},"doc://com.applayr.MapLayr/objc(pl)UIResponderStandardEditActions":{"identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)UIResponderStandardEditActions","title":"UIKit.UIResponderStandardEditActions","type":"unresolvable"},"doc://com.applayr.MapLayr/objc(pl)UIPopoverPresentationControllerSourceItem":{"identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)UIPopoverPresentationControllerSourceItem","type":"unresolvable","title":"UIKit.UIPopoverPresentationControllerSourceItem"},"doc://com.applayr.MapLayr/s7CVarArgP":{"identifier":"doc:\/\/com.applayr.MapLayr\/s7CVarArgP","title":"Swift.CVarArg","type":"unresolvable"},"doc://com.applayr.MapLayr/objc(pl)UIFocusItemContainer":{"title":"UIKit.UIFocusItemContainer","type":"unresolvable","identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)UIFocusItemContainer"},"doc://com.applayr.MapLayr/objc(pl)UIPasteConfigurationSupporting":{"identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)UIPasteConfigurationSupporting","title":"UIKit.UIPasteConfigurationSupporting","type":"unresolvable"},"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/init(icon:text:)":{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/init(icon:text:)","type":"topic","abstract":[{"type":"text","text":"Creates a labeled annotation icon."}],"title":"init(icon:text:)","role":"symbol","url":"\/documentation\/maplayr\/labeledannotationicon\/init(icon:text:)","fragments":[{"kind":"identifier","text":"init"},{"kind":"text","text":"("},{"kind":"externalParam","text":"icon"},{"kind":"text","text":": "},{"preciseIdentifier":"c:objc(cs)UIImage","kind":"typeIdentifier","text":"UIImage"},{"kind":"text","text":"?, "},{"kind":"externalParam","text":"text"},{"kind":"text","text":": "},{"preciseIdentifier":"s:SS","kind":"typeIdentifier","text":"String"},{"kind":"text","text":"?)"}],"kind":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/CoordinateAnnotationLayerDelegate":{"fragments":[{"kind":"keyword","text":"protocol"},{"kind":"text","text":" "},{"kind":"identifier","text":"CoordinateAnnotationLayerDelegate"}],"navigatorTitle":[{"kind":"identifier","text":"CoordinateAnnotationLayerDelegate"}],"url":"\/documentation\/maplayr\/coordinateannotationlayerdelegate","role":"symbol","title":"CoordinateAnnotationLayerDelegate","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayerDelegate","abstract":[{"type":"text","text":"A protocol that defines methods for responding to selection events in a coordinate annotation layer."}],"type":"topic","kind":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/didUpdateSelection(isSelected:)":{"abstract":[{"type":"text","text":"Called when the annotation’s selection state changes, allowing the view to update its appearance accordingly."}],"role":"symbol","kind":"symbol","url":"\/documentation\/maplayr\/labeledannotationicon\/didupdateselection(isselected:)","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/didUpdateSelection(isSelected:)","type":"topic","title":"didUpdateSelection(isSelected:)","fragments":[{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"didUpdateSelection","kind":"identifier"},{"text":"(","kind":"text"},{"text":"isSelected","kind":"externalParam"},{"text":": ","kind":"text"},{"text":"Bool","preciseIdentifier":"s:Sb","kind":"typeIdentifier"},{"text":")","kind":"text"}]},"doc://com.applayr.MapLayr/s28CustomDebugStringConvertibleP":{"title":"Swift.CustomDebugStringConvertible","type":"unresolvable","identifier":"doc:\/\/com.applayr.MapLayr\/s28CustomDebugStringConvertibleP"},"doc://com.applayr.MapLayr/objc(pl)UIDynamicItem":{"identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)UIDynamicItem","title":"UIKit.UIDynamicItem","type":"unresolvable"},"doc://com.applayr.MapLayr/objc(pl)NSCoding":{"title":"Foundation.NSCoding","type":"unresolvable","identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)NSCoding"},"doc://com.applayr.MapLayr/objc(pl)UIFocusEnvironment":{"identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)UIFocusEnvironment","title":"UIKit.UIFocusEnvironment","type":"unresolvable"},"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/layoutSubviews()":{"abstract":[],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/layoutSubviews()","url":"\/documentation\/maplayr\/labeledannotationicon\/layoutsubviews()","type":"topic","title":"layoutSubviews()","fragments":[{"kind":"keyword","text":"func"},{"kind":"text","text":" "},{"kind":"identifier","text":"layoutSubviews"},{"kind":"text","text":"()"}],"kind":"symbol","role":"symbol"},"doc://com.applayr.MapLayr/objc(pl)UIActivityItemsConfigurationProviding":{"title":"UIKit.UIActivityItemsConfigurationProviding","identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)UIActivityItemsConfigurationProviding","type":"unresolvable"},"doc://com.applayr.MapLayr/objc(pl)CALayerDelegate":{"title":"QuartzCore.CALayerDelegate","identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)CALayerDelegate","type":"unresolvable"},"doc://com.applayr.MapLayr/documentation/MapLayr/computeSmallestCircle(coordinates:)-6fzx3":{"title":"computeSmallestCircle(coordinates:)","abstract":[{"text":"Returns the smallest circle which covers the given coordinates.","type":"text"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/computeSmallestCircle(coordinates:)-6fzx3","fragments":[{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"computeSmallestCircle","kind":"identifier"},{"text":"(","kind":"text"},{"text":"coordinates","kind":"externalParam"},{"text":": [","kind":"text"},{"preciseIdentifier":"s:11MapGeometry11CoordinatesV","text":"Coordinates","kind":"typeIdentifier"},{"text":"]) -> (center","kind":"text"},{"text":": ","kind":"text"},{"preciseIdentifier":"s:11MapGeometry11CoordinatesV","text":"Coordinates","kind":"typeIdentifier"},{"text":", span","kind":"text"},{"text":": ","kind":"text"},{"preciseIdentifier":"s:11MapGeometry8Distancea","text":"Distance","kind":"typeIdentifier"},{"text":")?","kind":"text"}],"url":"\/documentation\/maplayr\/computesmallestcircle(coordinates:)-6fzx3","kind":"symbol","type":"topic","role":"symbol"},"doc://com.applayr.MapLayr/objc(pl)UIAppearance":{"title":"UIKit.UIAppearance","identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)UIAppearance","type":"unresolvable"},"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/init(coder:)":{"abstract":[],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/init(coder:)","url":"\/documentation\/maplayr\/labeledannotationicon\/init(coder:)","type":"topic","title":"init(coder:)","fragments":[{"text":"init","kind":"identifier"},{"text":"?(","kind":"text"},{"text":"coder","kind":"externalParam"},{"text":": ","kind":"text"},{"text":"NSCoder","kind":"typeIdentifier","preciseIdentifier":"c:objc(cs)NSCoder"},{"text":")","kind":"text"}],"kind":"symbol","role":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/computeSmallestCircle(coordinates:)-2cpff":{"type":"topic","abstract":[{"type":"text","text":"Returns the smallest circle which covers the given coordinates."}],"url":"\/documentation\/maplayr\/computesmallestcircle(coordinates:)-2cpff","role":"symbol","kind":"symbol","title":"computeSmallestCircle(coordinates:)","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/computeSmallestCircle(coordinates:)-2cpff","fragments":[{"kind":"keyword","text":"func"},{"kind":"text","text":" "},{"kind":"identifier","text":"computeSmallestCircle"},{"kind":"text","text":"("},{"kind":"externalParam","text":"coordinates"},{"kind":"text","text":": ["},{"kind":"typeIdentifier","text":"CLLocationCoordinate2D","preciseIdentifier":"c:@S@CLLocationCoordinate2D"},{"kind":"text","text":"]) -> (center"},{"kind":"text","text":": "},{"kind":"typeIdentifier","text":"CLLocationCoordinate2D","preciseIdentifier":"c:@S@CLLocationCoordinate2D"},{"kind":"text","text":", span"},{"kind":"text","text":": "},{"kind":"typeIdentifier","text":"CLLocationDistance","preciseIdentifier":"c:@T@CLLocationDistance"},{"kind":"text","text":")?"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon":{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon","url":"\/documentation\/maplayr\/labeledannotationicon","fragments":[{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"LabeledAnnotationIcon","kind":"identifier"}],"title":"LabeledAnnotationIcon","kind":"symbol","navigatorTitle":[{"text":"LabeledAnnotationIcon","kind":"identifier"}],"abstract":[{"text":"A coordinate annotation view which displays an icon and\/or label.","type":"text"}],"type":"topic","role":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/spacing":{"type":"topic","fragments":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"spacing","kind":"identifier"},{"text":": ","kind":"text"},{"preciseIdentifier":"s:14CoreFoundation7CGFloatV","text":"CGFloat","kind":"typeIdentifier"}],"role":"symbol","title":"spacing","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/spacing","abstract":[{"type":"text","text":"The spacing between the label and the image"}],"kind":"symbol","url":"\/documentation\/maplayr\/labeledannotationicon\/spacing"},"doc://com.applayr.MapLayr/objc(pl)UIFocusItem":{"title":"UIKit.UIFocusItem","identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)UIFocusItem","type":"unresolvable"},"doc://com.applayr.MapLayr/objc(pl)NSObject":{"title":"ObjectiveC.NSObjectProtocol","identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)NSObject","type":"unresolvable"},"doc://com.applayr.MapLayr/SH":{"title":"Swift.Hashable","identifier":"doc:\/\/com.applayr.MapLayr\/SH","type":"unresolvable"},"doc://com.applayr.MapLayr/objc(pl)UIAppearanceContainer":{"title":"UIKit.UIAppearanceContainer","identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)UIAppearanceContainer","type":"unresolvable"},"doc://com.applayr.MapLayr/objc(pl)UITraitEnvironment":{"title":"UIKit.UITraitEnvironment","identifier":"doc:\/\/com.applayr.MapLayr\/objc(pl)UITraitEnvironment","type":"unresolvable"},"doc://com.applayr.MapLayr/5UIKit23UITraitChangeObservableP":{"title":"UIKit.UITraitChangeObservable","identifier":"doc:\/\/com.applayr.MapLayr\/5UIKit23UITraitChangeObservableP","type":"unresolvable"},"doc://com.applayr.MapLayr/documentation/MapLayr/AnnotationLabel":{"navigatorTitle":[{"kind":"identifier","text":"AnnotationLabel"}],"type":"topic","title":"AnnotationLabel","fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"AnnotationLabel"}],"abstract":[{"type":"text","text":"A "},{"type":"codeVoice","code":"UILabel"},{"type":"text","text":" subclass which adds a text stroke."}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/AnnotationLabel","kind":"symbol","url":"\/documentation\/maplayr\/annotationlabel","role":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/label":{"title":"label","type":"topic","abstract":[{"text":"The label used to render the annotation’s label text.","type":"text"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/label","fragments":[{"text":"let","kind":"keyword"},{"text":" ","kind":"text"},{"text":"label","kind":"identifier"},{"text":": ","kind":"text"},{"text":"AnnotationLabel","kind":"typeIdentifier","preciseIdentifier":"c:@M@MapLayrInternal@objc(cs)AnnotationLabel"}],"kind":"symbol","role":"symbol","url":"\/documentation\/maplayr\/labeledannotationicon\/label"},"doc://com.applayr.MapLayr/s23CustomStringConvertibleP":{"title":"Swift.CustomStringConvertible","identifier":"doc:\/\/com.applayr.MapLayr\/s23CustomStringConvertibleP","type":"unresolvable"},"doc://com.applayr.MapLayr/documentation/MapLayr/Annotations":{"kind":"article","type":"topic","abstract":[{"text":"Display custom markers and points of interest on your map.","type":"text"}],"title":"Adding Annotations to Your Map","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Annotations","role":"article","url":"\/documentation\/maplayr\/annotations"},"doc://com.applayr.MapLayr/documentation/MapLayr/CoordinateAnnotationLayer":{"abstract":[{"text":"A layer for displaying annotations at single coordinates, where each coordinate is represented by a custom element.","type":"text"}],"kind":"symbol","fragments":[{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"CoordinateAnnotationLayer","kind":"identifier"}],"url":"\/documentation\/maplayr\/coordinateannotationlayer","type":"topic","title":"CoordinateAnnotationLayer","role":"symbol","navigatorTitle":[{"text":"CoordinateAnnotationLayer","kind":"identifier"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayer"}}}
+{
+  "abstract" : [
+    {
+      "text" : "A coordinate annotation view which displays an icon and\/or label.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "c:@M@MapLayrInternal@objc(cs)LabeledAnnotationIcon",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "LabeledAnnotationIcon"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "LabeledAnnotationIcon"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "LabeledAnnotationIcon"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "LabeledAnnotationIcon"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "If an icon is specified, the centrepoint of the icon appears over the coordinates, with an optional label appearing below. If only a label is available, the centrepoint of the label appears over the coordinates instead.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "The hit area of the annotation icon doesn’t include the label, unless an icon wasn’t provided. Subclasses can override ",
+              "type" : "text"
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/point(inside:with:)",
+              "isActive" : true,
+              "type" : "reference"
+            },
+            {
+              "text" : " to alter this behaviour.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/objc(cs)UIView"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    },
+    {
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationView",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)NSCoding",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)NSObject",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)CALayerDelegate",
+        "doc:\/\/com.applayr.MapLayr\/s7CVarArgP",
+        "doc:\/\/com.applayr.MapLayr\/s28CustomDebugStringConvertibleP",
+        "doc:\/\/com.applayr.MapLayr\/s23CustomStringConvertibleP",
+        "doc:\/\/com.applayr.MapLayr\/SQ",
+        "doc:\/\/com.applayr.MapLayr\/SH",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)UIAccessibilityIdentification",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)UIActivityItemsConfigurationProviding",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)UIAppearance",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)UIAppearanceContainer",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)UICoordinateSpace",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)UIDynamicItem",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)UIFocusEnvironment",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)UIFocusItem",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)UIFocusItemContainer",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)UILargeContentViewerItem",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)UIPasteConfigurationSupporting",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)UIPopoverPresentationControllerSourceItem",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)UIResponderStandardEditActions",
+        "doc:\/\/com.applayr.MapLayr\/5UIKit23UITraitChangeObservableP",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)UITraitEnvironment",
+        "doc:\/\/com.applayr.MapLayr\/objc(pl)UIUserActivityRestoring"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Adding-Annotations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Annotations",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayer",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayerDelegate",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationView",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/AnnotationLabel",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/computeSmallestCircle(coordinates:)-6fzx3",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/computeSmallestCircle(coordinates:)-2cpff"
+      ],
+      "title" : "Adding Annotations"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/init(coder:)",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/init(icon:text:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/imageView",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/isHighlighted",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/isSelectable",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/label",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/maxLabelWidth",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/spacing"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/didPosition(inside:)",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/didUpdateSelection(isSelected:)",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/layoutSubviews()",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/point(inside:with:)"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/labeledannotationicon"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/5UIKit23UITraitChangeObservableP": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/5UIKit23UITraitChangeObservableP",
+  "title" : "UIKit.UITraitChangeObservable",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/SH": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/SQ": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/AnnotationLabel": {
+  "abstract" : [
+    {
+      "text" : "A ",
+      "type" : "text"
+    },
+    {
+      "code" : "UILabel",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " subclass which adds a text stroke.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AnnotationLabel"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/AnnotationLabel",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AnnotationLabel"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "AnnotationLabel",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/annotationlabel"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Annotations": {
+  "abstract" : [
+    {
+      "text" : "Display custom markers and points of interest on your map.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Annotations",
+  "kind" : "article",
+  "role" : "article",
+  "title" : "Adding Annotations to Your Map",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/annotations"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/CoordinateAnnotationLayer": {
+  "abstract" : [
+    {
+      "text" : "A layer for displaying annotations at single coordinates, where each coordinate is represented by a custom element.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "CoordinateAnnotationLayer"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayer",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "CoordinateAnnotationLayer"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "CoordinateAnnotationLayer",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/coordinateannotationlayer"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/CoordinateAnnotationLayerDelegate": {
+  "abstract" : [
+    {
+      "text" : "A protocol that defines methods for responding to selection events in a coordinate annotation layer.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "CoordinateAnnotationLayerDelegate"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationLayerDelegate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "CoordinateAnnotationLayerDelegate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "CoordinateAnnotationLayerDelegate",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/coordinateannotationlayerdelegate"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/CoordinateAnnotationView": {
+  "abstract" : [
+    {
+      "text" : "A protocol that defines a view which can be displayed at specific coordinates on the map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "CoordinateAnnotationView"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/CoordinateAnnotationView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "CoordinateAnnotationView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "CoordinateAnnotationView",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/coordinateannotationview"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon": {
+  "abstract" : [
+    {
+      "text" : "A coordinate annotation view which displays an icon and\/or label.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "LabeledAnnotationIcon"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "LabeledAnnotationIcon"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "LabeledAnnotationIcon",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/labeledannotationicon"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/didPosition(inside:)": {
+  "abstract" : [
+    {
+      "text" : "Called when the annotation view’s position has been updated within the map view’s coordinate space.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "didPosition"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "inside"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)MapView",
+      "text" : "MapView"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/didPosition(inside:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "didPosition(inside:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/labeledannotationicon\/didposition(inside:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/didUpdateSelection(isSelected:)": {
+  "abstract" : [
+    {
+      "text" : "Called when the annotation’s selection state changes, allowing the view to update its appearance accordingly.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "didUpdateSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "isSelected"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/didUpdateSelection(isSelected:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "didUpdateSelection(isSelected:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/labeledannotationicon\/didupdateselection(isselected:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/imageView": {
+  "abstract" : [
+    {
+      "text" : "The image view use to render the icon.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "imageView"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(cs)UIImageView",
+      "text" : "UIImageView"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/imageView",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "imageView",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/labeledannotationicon\/imageview"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/init(coder:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "coder"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(cs)NSCoder",
+      "text" : "NSCoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/init(coder:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(coder:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/labeledannotationicon\/init(coder:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/init(icon:text:)": {
+  "abstract" : [
+    {
+      "text" : "Creates a labeled annotation icon.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "icon"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(cs)UIImage",
+      "text" : "UIImage"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "text"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/init(icon:text:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(icon:text:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/labeledannotationicon\/init(icon:text:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/isHighlighted": {
+  "abstract" : [
+    {
+      "text" : "Whether the annotation is drawn with a highlight.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isHighlighted"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/isHighlighted",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isHighlighted",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/labeledannotationicon\/ishighlighted"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/isSelectable": {
+  "abstract" : [
+    {
+      "text" : "Determines whether the annotation view can be selected by user interaction.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isSelectable"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/isSelectable",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isSelectable",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/labeledannotationicon\/isselectable"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/label": {
+  "abstract" : [
+    {
+      "text" : "The label used to render the annotation’s label text.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "label"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@M@MapLayrInternal@objc(cs)AnnotationLabel",
+      "text" : "AnnotationLabel"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/label",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "label",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/labeledannotationicon\/label"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/layoutSubviews()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "layoutSubviews"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/layoutSubviews()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "layoutSubviews()",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/labeledannotationicon\/layoutsubviews()"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/maxLabelWidth": {
+  "abstract" : [
+    {
+      "text" : "The maximum width of a label",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "maxLabelWidth"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:14CoreFoundation7CGFloatV",
+      "text" : "CGFloat"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/maxLabelWidth",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "maxLabelWidth",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/labeledannotationicon\/maxlabelwidth"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/point(inside:with:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "point"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "inside"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@S@CGPoint",
+      "text" : "CGPoint"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "with"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(cs)UIEvent",
+      "text" : "UIEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/point(inside:with:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "point(inside:with:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/labeledannotationicon\/point(inside:with:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/LabeledAnnotationIcon/spacing": {
+  "abstract" : [
+    {
+      "text" : "The spacing between the label and the image",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "spacing"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:14CoreFoundation7CGFloatV",
+      "text" : "CGFloat"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/LabeledAnnotationIcon\/spacing",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "spacing",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/labeledannotationicon\/spacing"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/computeSmallestCircle(coordinates:)-2cpff": {
+  "abstract" : [
+    {
+      "text" : "Returns the smallest circle which covers the given coordinates.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "computeSmallestCircle"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "coordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@S@CLLocationCoordinate2D",
+      "text" : "CLLocationCoordinate2D"
+    },
+    {
+      "kind" : "text",
+      "text" : "]) -> (center"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@S@CLLocationCoordinate2D",
+      "text" : "CLLocationCoordinate2D"
+    },
+    {
+      "kind" : "text",
+      "text" : ", span"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@T@CLLocationDistance",
+      "text" : "CLLocationDistance"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/computeSmallestCircle(coordinates:)-2cpff",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "computeSmallestCircle(coordinates:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/computesmallestcircle(coordinates:)-2cpff"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/computeSmallestCircle(coordinates:)-6fzx3": {
+  "abstract" : [
+    {
+      "text" : "Returns the smallest circle which covers the given coordinates.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "computeSmallestCircle"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "coordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry11CoordinatesV",
+      "text" : "Coordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : "]) -> (center"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry11CoordinatesV",
+      "text" : "Coordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : ", span"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry8Distancea",
+      "text" : "Distance"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/computeSmallestCircle(coordinates:)-6fzx3",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "computeSmallestCircle(coordinates:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/computesmallestcircle(coordinates:)-6fzx3"
+},
+"doc://com.applayr.MapLayr/objc(cs)UIView": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(cs)UIView",
+  "title" : "UIKit.UIView",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)CALayerDelegate": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)CALayerDelegate",
+  "title" : "QuartzCore.CALayerDelegate",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)NSCoding": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)NSCoding",
+  "title" : "Foundation.NSCoding",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)NSObject": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)NSObject",
+  "title" : "ObjectiveC.NSObjectProtocol",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)UIAccessibilityIdentification": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)UIAccessibilityIdentification",
+  "title" : "UIKit.UIAccessibilityIdentification",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)UIActivityItemsConfigurationProviding": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)UIActivityItemsConfigurationProviding",
+  "title" : "UIKit.UIActivityItemsConfigurationProviding",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)UIAppearance": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)UIAppearance",
+  "title" : "UIKit.UIAppearance",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)UIAppearanceContainer": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)UIAppearanceContainer",
+  "title" : "UIKit.UIAppearanceContainer",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)UICoordinateSpace": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)UICoordinateSpace",
+  "title" : "UIKit.UICoordinateSpace",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)UIDynamicItem": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)UIDynamicItem",
+  "title" : "UIKit.UIDynamicItem",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)UIFocusEnvironment": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)UIFocusEnvironment",
+  "title" : "UIKit.UIFocusEnvironment",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)UIFocusItem": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)UIFocusItem",
+  "title" : "UIKit.UIFocusItem",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)UIFocusItemContainer": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)UIFocusItemContainer",
+  "title" : "UIKit.UIFocusItemContainer",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)UILargeContentViewerItem": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)UILargeContentViewerItem",
+  "title" : "UIKit.UILargeContentViewerItem",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)UIPasteConfigurationSupporting": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)UIPasteConfigurationSupporting",
+  "title" : "UIKit.UIPasteConfigurationSupporting",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)UIPopoverPresentationControllerSourceItem": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)UIPopoverPresentationControllerSourceItem",
+  "title" : "UIKit.UIPopoverPresentationControllerSourceItem",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)UIResponderStandardEditActions": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)UIResponderStandardEditActions",
+  "title" : "UIKit.UIResponderStandardEditActions",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)UITraitEnvironment": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)UITraitEnvironment",
+  "title" : "UIKit.UITraitEnvironment",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/objc(pl)UIUserActivityRestoring": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/objc(pl)UIUserActivityRestoring",
+  "title" : "UIKit.UIUserActivityRestoring",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/s23CustomStringConvertibleP": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/s23CustomStringConvertibleP",
+  "title" : "Swift.CustomStringConvertible",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/s28CustomDebugStringConvertibleP": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/s28CustomDebugStringConvertibleP",
+  "title" : "Swift.CustomDebugStringConvertible",
+  "type" : "unresolvable"
+},
+"doc://com.applayr.MapLayr/s7CVarArgP": {
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/s7CVarArgP",
+  "title" : "Swift.CVarArg",
+  "type" : "unresolvable"
+}
+}
+}

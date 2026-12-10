@@ -1,1 +1,939 @@
-{"seeAlsoSections":[{"title":"Routing and Paths","identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Routing","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathGraph","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Path","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Shape"],"generated":true,"anchor":"Routing-and-Paths"}],"sections":[],"kind":"symbol","abstract":[{"type":"text","text":"A wrapper for a "},{"type":"reference","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route","isActive":true},{"type":"text","text":" which can update based on the route calculation parameters."}],"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr"]]},"primaryContentSections":[{"declarations":[{"platforms":["iOS"],"tokens":[{"text":"final","kind":"keyword"},{"text":" ","kind":"text"},{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"ReactiveRoute","kind":"identifier"}],"languages":["swift"]}],"kind":"declarations"},{"kind":"content","content":[{"text":"Overview","level":2,"anchor":"overview","type":"heading"},{"inlineContent":[{"type":"text","text":"A reactive route’s "},{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/origin","type":"reference","isActive":true},{"type":"text","text":" and "},{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/destinations","type":"reference","isActive":true},{"type":"text","text":" both support specifying location providers. The "},{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/current","type":"reference","isActive":true},{"type":"text","text":" route is automatically updated as any of the provided options change, either because they are a provider or because the option was updated manually."}],"type":"paragraph"}]}],"schemaVersion":{"major":0,"minor":3,"patch":0},"metadata":{"modules":[{"name":"MapLayr"}],"role":"symbol","fragments":[{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"ReactiveRoute","kind":"identifier"}],"title":"ReactiveRoute","navigatorTitle":[{"text":"ReactiveRoute","kind":"identifier"}],"symbolKind":"class","externalID":"s:15MapLayrInternal13ReactiveRouteC","roleHeading":"Class"},"topicSections":[{"title":"Instance Properties","identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/current","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/destinations","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/origin","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/pathNetwork","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/pathProvider","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/routeOptions","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/updates"],"generated":true,"anchor":"Instance-Properties"},{"title":"Enumerations","identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/LocationType","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/PathNetworkType"],"generated":true,"anchor":"Enumerations"}],"variants":[{"paths":["\/documentation\/maplayr\/reactiveroute"],"traits":[{"interfaceLanguage":"swift"}]}],"identifier":{"interfaceLanguage":"swift","url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute"},"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/Path":{"abstract":[{"type":"text","text":"A geometric path composed of one or more connected subpaths that can be drawn on the map."}],"navigatorTitle":[{"text":"Path","kind":"identifier"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Path","title":"Path","type":"topic","url":"\/documentation\/maplayr\/path","role":"symbol","fragments":[{"text":"struct","kind":"keyword"},{"text":" ","kind":"text"},{"text":"Path","kind":"identifier"}],"kind":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/current":{"fragments":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"current","kind":"identifier"},{"text":": ","kind":"text"},{"text":"Route","kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal5RouteV"},{"text":"?","kind":"text"}],"abstract":[{"type":"text","text":"The current route."}],"url":"\/documentation\/maplayr\/reactiveroute\/current","type":"topic","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/current","kind":"symbol","title":"current","role":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/Route":{"navigatorTitle":[{"text":"Route","kind":"identifier"}],"fragments":[{"text":"struct","kind":"keyword"},{"text":" ","kind":"text"},{"text":"Route","kind":"identifier"}],"url":"\/documentation\/maplayr\/route","title":"Route","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route","role":"symbol","kind":"symbol","type":"topic","abstract":[{"type":"text","text":"A route on the map, typically as returned by the shortest path network."}]},"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork":{"fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"PathNetwork"}],"type":"topic","navigatorTitle":[{"kind":"identifier","text":"PathNetwork"}],"kind":"symbol","abstract":[{"type":"text","text":"A network of paths on a map."}],"role":"symbol","url":"\/documentation\/maplayr\/pathnetwork","title":"PathNetwork","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork"},"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/PathNetworkType":{"role":"symbol","url":"\/documentation\/maplayr\/reactiveroute\/pathnetworktype","abstract":[{"type":"text","text":"A wrapper for a path network or a path network provider."}],"navigatorTitle":[{"text":"PathNetworkType","kind":"identifier"}],"kind":"symbol","title":"ReactiveRoute.PathNetworkType","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/PathNetworkType","type":"topic","fragments":[{"text":"enum","kind":"keyword"},{"text":" ","kind":"text"},{"text":"PathNetworkType","kind":"identifier"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/Shape":{"kind":"symbol","abstract":[{"text":"An outlined shape which can be drawn directly onto a terrain layer.","type":"text"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Shape","title":"Shape","type":"topic","role":"symbol","navigatorTitle":[{"text":"Shape","kind":"identifier"}],"fragments":[{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"Shape","kind":"identifier"}],"url":"\/documentation\/maplayr\/shape"},"doc://com.applayr.MapLayr/documentation/MapLayr/PathGraph":{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathGraph","fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"PathGraph"}],"navigatorTitle":[{"kind":"identifier","text":"PathGraph"}],"role":"symbol","title":"PathGraph","abstract":[{"text":"A graph structure representing a network of interconnected paths that can be used for route calculation.","type":"text"}],"type":"topic","url":"\/documentation\/maplayr\/pathgraph","kind":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/pathNetwork":{"title":"pathNetwork","abstract":[{"type":"text","text":"The path network to calculate the routes from."}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/pathNetwork","fragments":[{"kind":"keyword","text":"var"},{"kind":"text","text":" "},{"kind":"identifier","text":"pathNetwork"},{"kind":"text","text":": "},{"kind":"typeIdentifier","text":"ReactiveRoute","preciseIdentifier":"s:15MapLayrInternal13ReactiveRouteC"},{"kind":"text","text":"."},{"kind":"typeIdentifier","text":"PathNetworkType","preciseIdentifier":"s:15MapLayrInternal13ReactiveRouteC15PathNetworkTypeO"},{"kind":"text","text":"?"}],"url":"\/documentation\/maplayr\/reactiveroute\/pathnetwork","kind":"symbol","type":"topic","role":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/updates":{"role":"symbol","fragments":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"updates","kind":"identifier"},{"text":": ","kind":"text"},{"text":"some","kind":"keyword"},{"text":" ","kind":"text"},{"text":"Publisher","kind":"typeIdentifier","preciseIdentifier":"s:7Combine9PublisherP"},{"text":"<(), ","kind":"text"},{"text":"Never","kind":"typeIdentifier","preciseIdentifier":"s:s5NeverO"},{"text":">","kind":"text"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/updates","url":"\/documentation\/maplayr\/reactiveroute\/updates","kind":"symbol","title":"updates","type":"topic","abstract":[{"text":"A publisher which sends an update whenever the ","type":"text"},{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/current","isActive":true,"type":"reference"},{"text":" route might have changed.","type":"text"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute":{"fragments":[{"text":"class","kind":"keyword"},{"kind":"text","text":" "},{"kind":"identifier","text":"ReactiveRoute"}],"role":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute","abstract":[{"text":"A wrapper for a ","type":"text"},{"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route","isActive":true,"type":"reference"},{"text":" which can update based on the route calculation parameters.","type":"text"}],"kind":"symbol","title":"ReactiveRoute","navigatorTitle":[{"kind":"identifier","text":"ReactiveRoute"}],"type":"topic","url":"\/documentation\/maplayr\/reactiveroute"},"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/origin":{"url":"\/documentation\/maplayr\/reactiveroute\/origin","abstract":[{"type":"text","text":"The origin of the route."}],"type":"topic","kind":"symbol","role":"symbol","title":"origin","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/origin","fragments":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"origin","kind":"identifier"},{"text":": ","kind":"text"},{"text":"ReactiveRoute","preciseIdentifier":"s:15MapLayrInternal13ReactiveRouteC","kind":"typeIdentifier"},{"text":".","kind":"text"},{"text":"LocationType","preciseIdentifier":"s:15MapLayrInternal13ReactiveRouteC12LocationTypeO","kind":"typeIdentifier"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/Route/path":{"fragments":[{"text":"let","kind":"keyword"},{"text":" ","kind":"text"},{"text":"path","kind":"identifier"},{"text":": ","kind":"text"},{"text":"Path","kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal4PathV"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route\/path","role":"symbol","abstract":[{"type":"text","text":"The route’s path, which can be added to a shape to display it inside a map view."}],"kind":"symbol","title":"path","url":"\/documentation\/maplayr\/route\/path","type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/LocationType":{"type":"topic","url":"\/documentation\/maplayr\/reactiveroute\/locationtype","title":"ReactiveRoute.LocationType","fragments":[{"kind":"keyword","text":"enum"},{"kind":"text","text":" "},{"text":"LocationType","kind":"identifier"}],"kind":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/LocationType","abstract":[{"type":"text","text":"The type of the route origin or destinations."}],"navigatorTitle":[{"text":"LocationType","kind":"identifier"}],"role":"symbol"},"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/pathProvider":{"abstract":[{"type":"text","text":"A provider for the "},{"type":"reference","isActive":true,"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/current"},{"type":"text","text":" route’s "},{"type":"reference","isActive":true,"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route\/path"},{"type":"text","text":"."}],"kind":"symbol","type":"topic","title":"pathProvider","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/pathProvider","url":"\/documentation\/maplayr\/reactiveroute\/pathprovider","role":"symbol","fragments":[{"kind":"keyword","text":"var"},{"kind":"text","text":" "},{"kind":"identifier","text":"pathProvider"},{"kind":"text","text":": "},{"kind":"keyword","text":"some"},{"kind":"text","text":" "},{"kind":"typeIdentifier","text":"Provider","preciseIdentifier":"s:15MapLayrInternal8ProviderP"},{"kind":"text","text":"<"},{"kind":"typeIdentifier","text":"Optional","preciseIdentifier":"s:Sq"},{"kind":"text","text":"<"},{"kind":"typeIdentifier","text":"Path","preciseIdentifier":"s:15MapLayrInternal4PathV"},{"kind":"text","text":">>"}]},"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/destinations":{"fragments":[{"kind":"keyword","text":"var"},{"kind":"text","text":" "},{"kind":"identifier","text":"destinations"},{"kind":"text","text":": ["},{"kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal13ReactiveRouteC","text":"ReactiveRoute"},{"kind":"text","text":"."},{"kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal13ReactiveRouteC12LocationTypeO","text":"LocationType"},{"kind":"text","text":"]"}],"abstract":[{"type":"text","text":"The destination(s) of the route."}],"role":"symbol","type":"topic","url":"\/documentation\/maplayr\/reactiveroute\/destinations","kind":"symbol","title":"destinations","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/destinations"},"doc://com.applayr.MapLayr/documentation/MapLayr/Routing":{"kind":"article","url":"\/documentation\/maplayr\/routing","role":"article","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Routing","abstract":[{"text":"Calculate shortest paths between locations and display them on your map with automatic updates.","type":"text"}],"type":"topic","title":"Computing and Displaying Routes"},"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/routeOptions":{"kind":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/routeOptions","abstract":[{"type":"text","text":"The options associated with the route."}],"title":"routeOptions","url":"\/documentation\/maplayr\/reactiveroute\/routeoptions","type":"topic","role":"symbol","fragments":[{"text":"var","kind":"keyword"},{"text":" ","kind":"text"},{"text":"routeOptions","kind":"identifier"},{"text":": ","kind":"text"},{"text":"PathNetwork","kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal11PathNetworkC"},{"text":".","kind":"text"},{"text":"RouteOptions","kind":"typeIdentifier","preciseIdentifier":"s:15MapLayrInternal11PathNetworkC12RouteOptionsV"}]},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]}}}
+{
+  "abstract" : [
+    {
+      "text" : "A wrapper for a ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : " which can update based on the route calculation parameters.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal13ReactiveRouteC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ReactiveRoute"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ReactiveRoute"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "ReactiveRoute"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ReactiveRoute"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "A reactive route’s ",
+              "type" : "text"
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/origin",
+              "isActive" : true,
+              "type" : "reference"
+            },
+            {
+              "text" : " and ",
+              "type" : "text"
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/destinations",
+              "isActive" : true,
+              "type" : "reference"
+            },
+            {
+              "text" : " both support specifying location providers. The ",
+              "type" : "text"
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/current",
+              "isActive" : true,
+              "type" : "reference"
+            },
+            {
+              "text" : " route is automatically updated as any of the provided options change, either because they are a provider or because the option was updated manually.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Routing-and-Paths",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Routing",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathGraph",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Path",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Shape"
+      ],
+      "title" : "Routing and Paths"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/current",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/destinations",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/origin",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/pathNetwork",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/pathProvider",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/routeOptions",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/updates"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Enumerations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/LocationType",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/PathNetworkType"
+      ],
+      "title" : "Enumerations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/reactiveroute"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Path": {
+  "abstract" : [
+    {
+      "text" : "A geometric path composed of one or more connected subpaths that can be drawn on the map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Path"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Path",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Path"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Path",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/path"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/PathGraph": {
+  "abstract" : [
+    {
+      "text" : "A graph structure representing a network of interconnected paths that can be used for route calculation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PathGraph"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathGraph",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PathGraph"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PathGraph",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/pathgraph"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/PathNetwork": {
+  "abstract" : [
+    {
+      "text" : "A network of paths on a map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PathNetwork"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/PathNetwork",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PathNetwork"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PathNetwork",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/pathnetwork"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute": {
+  "abstract" : [
+    {
+      "text" : "A wrapper for a ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : " which can update based on the route calculation parameters.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ReactiveRoute"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ReactiveRoute"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ReactiveRoute",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/LocationType": {
+  "abstract" : [
+    {
+      "text" : "The type of the route origin or destinations.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "LocationType"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/LocationType",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "LocationType"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ReactiveRoute.LocationType",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute\/locationtype"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/PathNetworkType": {
+  "abstract" : [
+    {
+      "text" : "A wrapper for a path network or a path network provider.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PathNetworkType"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/PathNetworkType",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PathNetworkType"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ReactiveRoute.PathNetworkType",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute\/pathnetworktype"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/current": {
+  "abstract" : [
+    {
+      "text" : "The current route.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "current"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal5RouteV",
+      "text" : "Route"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/current",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "current",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute\/current"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/destinations": {
+  "abstract" : [
+    {
+      "text" : "The destination(s) of the route.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "destinations"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal13ReactiveRouteC",
+      "text" : "ReactiveRoute"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal13ReactiveRouteC12LocationTypeO",
+      "text" : "LocationType"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/destinations",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "destinations",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute\/destinations"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/origin": {
+  "abstract" : [
+    {
+      "text" : "The origin of the route.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "origin"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal13ReactiveRouteC",
+      "text" : "ReactiveRoute"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal13ReactiveRouteC12LocationTypeO",
+      "text" : "LocationType"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/origin",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "origin",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute\/origin"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/pathNetwork": {
+  "abstract" : [
+    {
+      "text" : "The path network to calculate the routes from.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "pathNetwork"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal13ReactiveRouteC",
+      "text" : "ReactiveRoute"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal13ReactiveRouteC15PathNetworkTypeO",
+      "text" : "PathNetworkType"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/pathNetwork",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "pathNetwork",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute\/pathnetwork"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/pathProvider": {
+  "abstract" : [
+    {
+      "text" : "A provider for the ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/current",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : " route’s ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route\/path",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "pathProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "some"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal8ProviderP",
+      "text" : "Provider"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sq",
+      "text" : "Optional"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal4PathV",
+      "text" : "Path"
+    },
+    {
+      "kind" : "text",
+      "text" : ">>"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/pathProvider",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "pathProvider",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute\/pathprovider"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/routeOptions": {
+  "abstract" : [
+    {
+      "text" : "The options associated with the route.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "routeOptions"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal11PathNetworkC",
+      "text" : "PathNetwork"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal11PathNetworkC12RouteOptionsV",
+      "text" : "RouteOptions"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/routeOptions",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "routeOptions",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute\/routeoptions"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/updates": {
+  "abstract" : [
+    {
+      "text" : "A publisher which sends an update whenever the ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/current",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : " route might have changed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "updates"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "some"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7Combine9PublisherP",
+      "text" : "Publisher"
+    },
+    {
+      "kind" : "text",
+      "text" : "<(), "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5NeverO",
+      "text" : "Never"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/updates",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "updates",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute\/updates"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Route": {
+  "abstract" : [
+    {
+      "text" : "A route on the map, typically as returned by the shortest path network.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Route"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Route"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Route",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/route"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Route/path": {
+  "abstract" : [
+    {
+      "text" : "The route’s path, which can be added to a shape to display it inside a map view.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "path"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal4PathV",
+      "text" : "Path"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route\/path",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "path",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/route\/path"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Routing": {
+  "abstract" : [
+    {
+      "text" : "Calculate shortest paths between locations and display them on your map with automatic updates.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Routing",
+  "kind" : "article",
+  "role" : "article",
+  "title" : "Computing and Displaying Routes",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/routing"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Shape": {
+  "abstract" : [
+    {
+      "text" : "An outlined shape which can be drawn directly onto a terrain layer.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Shape"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Shape",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Shape"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Shape",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/shape"
+}
+}
+}

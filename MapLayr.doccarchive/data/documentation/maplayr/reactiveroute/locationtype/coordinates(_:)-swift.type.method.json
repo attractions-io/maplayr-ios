@@ -1,0 +1,411 @@
+{
+  "abstract" : [
+    {
+      "text" : "The location is some static coordinates.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/LocationType"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/LocationType\/coordinates(_:)-swift.type.method"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal13ReactiveRouteC12LocationTypeO11coordinatesyAE0A8Geometry11CoordinatesVFZ",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "static"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "coordinates"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:11MapGeometry11CoordinatesV",
+        "text" : "Coordinates"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15MapLayrInternal13ReactiveRouteC",
+        "text" : "ReactiveRoute"
+      },
+      {
+        "kind" : "text",
+        "text" : "."
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15MapLayrInternal13ReactiveRouteC12LocationTypeO",
+        "text" : "LocationType"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Type Method",
+    "symbolKind" : "method",
+    "title" : "coordinates(_:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "static"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "coordinates"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "_"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "coordinates"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Coordinates",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:11MapGeometry11CoordinatesV",
+              "text" : "Coordinates"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15MapLayrInternal13ReactiveRouteC",
+              "text" : "ReactiveRoute"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/LocationType",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15MapLayrInternal13ReactiveRouteC12LocationTypeO",
+              "text" : "LocationType"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/reactiveroute\/locationtype\/coordinates(_:)-swift.type.method"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Coordinates": {
+  "abstract" : [
+    {
+      "text" : "The latitude and longitude associated with a location, based on WGS 84.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Coordinates"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Coordinates",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Coordinates"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Coordinates",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/coordinates"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute": {
+  "abstract" : [
+    {
+      "text" : "A wrapper for a ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : " which can update based on the route calculation parameters.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ReactiveRoute"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ReactiveRoute"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ReactiveRoute",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/LocationType": {
+  "abstract" : [
+    {
+      "text" : "The type of the route origin or destinations.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "LocationType"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/LocationType",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "LocationType"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ReactiveRoute.LocationType",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute\/locationtype"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/ReactiveRoute/LocationType/coordinates(_:)-swift.type.method": {
+  "abstract" : [
+    {
+      "text" : "The location is some static coordinates.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "coordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11MapGeometry11CoordinatesV",
+      "text" : "Coordinates"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal13ReactiveRouteC",
+      "text" : "ReactiveRoute"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal13ReactiveRouteC12LocationTypeO",
+      "text" : "LocationType"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/ReactiveRoute\/LocationType\/coordinates(_:)-swift.type.method",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "coordinates(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/reactiveroute\/locationtype\/coordinates(_:)-swift.type.method"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Route": {
+  "abstract" : [
+    {
+      "text" : "A route on the map, typically as returned by the shortest path network.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Route"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Route",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Route"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Route",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/route"
+}
+}
+}

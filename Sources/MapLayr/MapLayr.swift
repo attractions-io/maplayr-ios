@@ -22,7 +22,7 @@ let zipExtractor = { @Sendable (sourceZipFile: URL, targetDirectory: URL) in
 extension Map {
 	/// Returns a managed map with the given map ID.
 	///
-	/// Use this method if your map is managed by AppLayr and a copy is included in the application bundle. Map views using maps returned by this method will automatically update if new versions of the map become available.
+	/// Use this method if your map is managed by Attractions.io and a copy is included in the application bundle. Map views using maps returned by this method will automatically update if new versions of the map become available.
 	///
 	/// If a map with the same ID still exists which was previously returned from this method, that same map instance will be returned.
 	///
@@ -36,7 +36,7 @@ extension Map {
 	
 	/// Returns a managed map with the given map ID.
 	///
-	/// Use this method if your map is managed by AppLayr but a copy is *not* guaranteed to be included in the application bundle. If a local copy of the map isn't available, a full copy of the map will be downloaded first. Map views using maps returned by this method will automatically update if new versions of the map become available.
+	/// Use this method if your map is managed by Attractions.io but a copy is not guaranteed to be included in the application bundle. If a local copy of the map isn't available, a full copy of the map will be downloaded first. Map views using maps returned by this method will automatically update if new versions of the map become available.
 	///
 	/// If a map with the same ID still exists which was previously returned from this method, that same map instance will be returned.
 	///

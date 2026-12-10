@@ -1,1 +1,386 @@
-{"primaryContentSections":[{"declarations":[{"tokens":[{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"apiSessionForMap","kind":"identifier"},{"text":"(","kind":"text"},{"text":"id","kind":"externalParam"},{"text":": ","kind":"text"},{"text":"UUID","kind":"typeIdentifier","preciseIdentifier":"s:10Foundation4UUIDV"},{"text":") -> ","kind":"text"},{"text":"APISession","kind":"typeIdentifier","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession","preciseIdentifier":"s:15MapLayrInternal10APISessionC"}],"languages":["swift"],"platforms":["iOS"]}],"kind":"declarations"}],"hierarchy":{"paths":[["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map","doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol"]]},"metadata":{"roleHeading":"Instance Method","modules":[{"name":"MapLayr"}],"role":"symbol","fragments":[{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"text":"apiSessionForMap","kind":"identifier"},{"text":"(","kind":"text"},{"text":"id","kind":"externalParam"},{"text":": ","kind":"text"},{"text":"UUID","preciseIdentifier":"s:10Foundation4UUIDV","kind":"typeIdentifier"},{"text":") -> ","kind":"text"},{"text":"APISession","preciseIdentifier":"s:15MapLayrInternal10APISessionC","kind":"typeIdentifier"}],"externalID":"s:15MapLayrInternal0A0C18ManagementDelegateP013apiSessionForA02idAA10APISessionC10Foundation4UUIDV_tF","symbolKind":"method","title":"apiSessionForMap(id:)","required":true},"identifier":{"interfaceLanguage":"swift","url":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol\/apiSessionForMap(id:)"},"variants":[{"traits":[{"interfaceLanguage":"swift"}],"paths":["\/documentation\/maplayr\/map\/managementdelegate-swift.protocol\/apisessionformap(id:)"]}],"abstract":[{"text":"Returns the API session to use for the map with the given ID.","type":"text"}],"schemaVersion":{"patch":0,"major":0,"minor":3},"kind":"symbol","defaultImplementationsSections":[{"anchor":"MapManagementDelegate-Implementations","identifiers":["doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol\/apiSessionForMap(id:)-8y7p8"],"title":"Map.ManagementDelegate Implementations"}],"sections":[],"references":{"doc://com.applayr.MapLayr/documentation/MapLayr/Map/ManagementDelegate-swift.protocol/apiSessionForMap(id:)":{"type":"topic","role":"symbol","fragments":[{"text":"func","kind":"keyword"},{"text":" ","kind":"text"},{"kind":"identifier","text":"apiSessionForMap"},{"kind":"text","text":"("},{"kind":"externalParam","text":"id"},{"kind":"text","text":": "},{"kind":"typeIdentifier","text":"UUID","preciseIdentifier":"s:10Foundation4UUIDV"},{"kind":"text","text":") -> "},{"kind":"typeIdentifier","text":"APISession","preciseIdentifier":"s:15MapLayrInternal10APISessionC"}],"defaultImplementations":1,"kind":"symbol","abstract":[{"text":"Returns the API session to use for the map with the given ID.","type":"text"}],"required":true,"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol\/apiSessionForMap(id:)","url":"\/documentation\/maplayr\/map\/managementdelegate-swift.protocol\/apisessionformap(id:)","title":"apiSessionForMap(id:)"},"doc://com.applayr.MapLayr/documentation/MapLayr/Map":{"kind":"symbol","fragments":[{"kind":"keyword","text":"class"},{"kind":"text","text":" "},{"kind":"identifier","text":"Map"}],"navigatorTitle":[{"kind":"identifier","text":"Map"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map","role":"symbol","abstract":[{"text":"An updatable map.","type":"text"}],"url":"\/documentation\/maplayr\/map","title":"Map","type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/Map/ManagementDelegate-swift.protocol":{"title":"Map.ManagementDelegate","role":"symbol","abstract":[],"navigatorTitle":[{"text":"ManagementDelegate","kind":"identifier"}],"kind":"symbol","fragments":[{"text":"protocol","kind":"keyword"},{"text":" ","kind":"text"},{"text":"ManagementDelegate","kind":"identifier"}],"identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol","url":"\/documentation\/maplayr\/map\/managementdelegate-swift.protocol","type":"topic"},"doc://com.applayr.MapLayr/documentation/MapLayr/APISession":{"url":"\/documentation\/maplayr\/apisession","kind":"symbol","navigatorTitle":[{"text":"APISession","kind":"identifier"}],"type":"topic","fragments":[{"text":"class","kind":"keyword"},{"text":" ","kind":"text"},{"text":"APISession","kind":"identifier"}],"role":"symbol","abstract":[{"text":"A session for communicating with the API.","type":"text"}],"title":"APISession","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession"},"doc://com.applayr.MapLayr/documentation/MapLayr/Map/ManagementDelegate-swift.protocol/apiSessionForMap(id:)-8y7p8":{"abstract":[{"type":"text","text":"Returns the API session to use for the map with the given ID."}],"url":"\/documentation\/maplayr\/map\/managementdelegate-swift.protocol\/apisessionformap(id:)-8y7p8","title":"apiSessionForMap(id:)","role":"symbol","type":"topic","kind":"symbol","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol\/apiSessionForMap(id:)-8y7p8","fragments":[{"kind":"keyword","text":"func"},{"kind":"text","text":" "},{"kind":"identifier","text":"apiSessionForMap"},{"kind":"text","text":"("},{"kind":"externalParam","text":"id"},{"kind":"text","text":": "},{"kind":"typeIdentifier","text":"UUID","preciseIdentifier":"s:10Foundation4UUIDV"},{"kind":"text","text":") -> "},{"kind":"typeIdentifier","text":"APISession","preciseIdentifier":"s:15MapLayrInternal10APISessionC"}]},"doc://com.applayr.MapLayr/documentation/MapLayr":{"kind":"symbol","url":"\/documentation\/maplayr","type":"topic","title":"MapLayr","role":"collection","identifier":"doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr","abstract":[{"type":"text","text":"High performance map view for venue-specific maps."}]}}}
+{
+  "abstract" : [
+    {
+      "text" : "Returns the API session to use for the map with the given ID.",
+      "type" : "text"
+    }
+  ],
+  "defaultImplementationsSections" : [
+    {
+      "anchor" : "MapManagementDelegate-Implementations",
+      "identifiers" : [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol\/apiSessionForMap(id:)-8y7p8"
+      ],
+      "title" : "Map.ManagementDelegate Implementations"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map",
+        "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol\/apiSessionForMap(id:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15MapLayrInternal0A0C18ManagementDelegateP013apiSessionForA02idAA10APISessionC10Foundation4UUIDV_tF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "apiSessionForMap"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "id"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:10Foundation4UUIDV",
+        "text" : "UUID"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15MapLayrInternal10APISessionC",
+        "text" : "APISession"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MapLayr"
+      }
+    ],
+    "required" : true,
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "apiSessionForMap(id:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "iOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "apiSessionForMap"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "id"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:10Foundation4UUIDV",
+              "text" : "UUID"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15MapLayrInternal10APISessionC",
+              "text" : "APISession"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/maplayr\/map\/managementdelegate-swift.protocol\/apisessionformap(id:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://com.applayr.MapLayr/documentation/MapLayr": {
+  "abstract" : [
+    {
+      "text" : "High performance map view for venue-specific maps.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MapLayr",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/APISession": {
+  "abstract" : [
+    {
+      "text" : "A session for communicating with the API.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "APISession"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/APISession",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "APISession"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "APISession",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/apisession"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Map": {
+  "abstract" : [
+    {
+      "text" : "An updatable map.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Map"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Map"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Map",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/map"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Map/ManagementDelegate-swift.protocol": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ManagementDelegate"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ManagementDelegate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Map.ManagementDelegate",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/map\/managementdelegate-swift.protocol"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Map/ManagementDelegate-swift.protocol/apiSessionForMap(id:)": {
+  "abstract" : [
+    {
+      "text" : "Returns the API session to use for the map with the given ID.",
+      "type" : "text"
+    }
+  ],
+  "defaultImplementations" : 1,
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "apiSessionForMap"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "id"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10Foundation4UUIDV",
+      "text" : "UUID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal10APISessionC",
+      "text" : "APISession"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol\/apiSessionForMap(id:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "apiSessionForMap(id:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/map\/managementdelegate-swift.protocol\/apisessionformap(id:)"
+},
+"doc://com.applayr.MapLayr/documentation/MapLayr/Map/ManagementDelegate-swift.protocol/apiSessionForMap(id:)-8y7p8": {
+  "abstract" : [
+    {
+      "text" : "Returns the API session to use for the map with the given ID.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "apiSessionForMap"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "id"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10Foundation4UUIDV",
+      "text" : "UUID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15MapLayrInternal10APISessionC",
+      "text" : "APISession"
+    }
+  ],
+  "identifier" : "doc:\/\/com.applayr.MapLayr\/documentation\/MapLayr\/Map\/ManagementDelegate-swift.protocol\/apiSessionForMap(id:)-8y7p8",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "apiSessionForMap(id:)",
+  "type" : "topic",
+  "url" : "\/documentation\/maplayr\/map\/managementdelegate-swift.protocol\/apisessionformap(id:)-8y7p8"
+}
+}
+}
