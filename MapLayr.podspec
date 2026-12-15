@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
 	spec.name                = "MapLayr"
-	spec.version             = "0.16.0"
+	spec.version             = "0.16.1"
 	spec.summary             = "High performance mapping for venues."
 	spec.homepage            = "https://maplayr.com"
 	spec.author              = "AppLayr"
@@ -12,12 +12,13 @@ Pod::Spec.new do |spec|
 	spec.source_files        = "Sources/MapLayr/**/*.swift"
 	
 	spec.vendored_frameworks = ["MapLayrInternal.xcframework", "MapGeometry.xcframework"]
+	spec.preserve_paths      = "download-map"
 	
 	spec.prepare_command     = <<-CMD
 	                                set -e
 	                                rm -r MapLayrInternal.xcframework.zip MapLayrInternal.xcframework MapGeometry.xcframework.zip MapGeometry.xcframework || true
 	                                
-	                                curl -fL -o MapLayrInternal.xcframework.zip "https://cdn.attractions.io/frameworks/maplayr-ios/v0.16.0/MapLayrInternal.xcframework.zip"
+	                                curl -fL -o MapLayrInternal.xcframework.zip "https://cdn.attractions.io/frameworks/maplayr-ios/v0.16.1/MapLayrInternal.xcframework.zip"
 	                                unzip MapLayrInternal.xcframework.zip
                                     rm MapLayrInternal.xcframework.zip
 	                                

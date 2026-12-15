@@ -2,6 +2,12 @@
 
 Notable changes to MapLayr for iOS will be kept in this file. MapLayr uses semantic versioning: expect breaking changes before 1.0.
 
+## [0.16.1]
+
+### Fixed
+
+- The CocoaPods pod includes the `download-map` script, so apps can bundle maps at build time.
+
 ## [0.16.0]
 
 ### Added

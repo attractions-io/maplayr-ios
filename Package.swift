@@ -32,8 +32,8 @@ let package = Package(
 		),
 		.binaryTarget(
 			name: "MapLayrInternal",
-			url: "https://cdn.attractions.io/frameworks/maplayr-ios/v0.16.0/MapLayrInternal.xcframework.zip",
-			checksum: "9adb1ec2890c1009380718c2d4415e3025755a9146180dbbc6001300282cc31e"
+			url: "https://cdn.attractions.io/frameworks/maplayr-ios/v0.16.1/MapLayrInternal.xcframework.zip",
+			checksum: "b871204e84570ce0367e879ca1e5de32cf808e2543ef8b579ee8a02ecf4904f2"
 		),
 		.binaryTarget(
 			name: "MapGeometry",
